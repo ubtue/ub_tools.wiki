@@ -1,18 +1,19 @@
 # Installation
-Für die Installation von IxTheo oder KrimDok muss ein Arbeitsverzeichnis gewählt werden, welches nicht `/usr/local/vufind` ($VUFIND_HOME) ist.
+Für die Installation von IxTheo oder KrimDok muss ein Arbeitsverzeichnis gewählt werden, welches nicht `/usr/local/vufind` ($VUFIND_HOME) ist. In dieses Verzeichnis werden dann die Kopien von IxTheo und KrimDok in Unterordnern installiert.
 
-Die notwendigen Scripts sind in diesem Repository unter `install` zu finden.
+Die notwendigen Scripts zur Installation von IxTheo und VuFind sind in diesem Repository unter `install` zu finden.
 
-## Erstmalige Installation
-Es gibt Paketabhängigkeiten, die einmalig aufgelöst werden müssen:
+## Packetabhängigkeiten
+Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
 
->    install-vufind.sh -i
-
-Danach muss das Datenbanksystem MySQL eingerichtet werden ([viele Hilfestellungen findet man hier](http://www.linuxhomenetworking.com/wiki/index.php/Quick_HOWTO_:_Ch34_:_Basic_MySQL_Configuration#.VY1Mdbxc_mE))
-
-- MySQL-Service starten
-- Anlegen des VuFind-Users
-- Importieren der VuFind-Datenbank
+    sudo apt-get update
+    sudo apt-get -y install apache2
+    sudo a2enmod rewrite
+    sudo /etc/init.d/apache2 force-reload
+    sudo apt-get -y install mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk
+    sudo apt-get install php5-mcrypt
+    sudo php5enmod mcrypt
+    sudo /etc/init.d/apache2 restart
 
 ## IxTheo
 Durch das Ausführen folgenden Scripts wird im aktuellen Arbeitsverzeichnis ein Ordner `ixTheo` angelegt und alle Daten aus dem ixTheo-Repository installiert und konfiguriert:
