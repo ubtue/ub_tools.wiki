@@ -6,33 +6,34 @@ Die notwendigen Scripts zur Installation von IxTheo und VuFind sind in diesem Re
 ## Packetabhängigkeiten
 Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
 
-    sudo apt-get update
-    sudo apt-get -y install apache2
-    sudo a2enmod rewrite
-    sudo /etc/init.d/apache2 force-reload
-    sudo apt-get -y install mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk
-    sudo apt-get install php5-mcrypt
-    sudo php5enmod mcrypt
-    sudo /etc/init.d/apache2 restart
+    su -
+    apt-get update
+    apt-get -y install apache2
+    a2enmod rewrite
+    /etc/init.d/apache2 force-reload
+    apt-get -y install mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk
+    apt-get install php5-mcrypt
+    php5enmod mcrypt
+    /etc/init.d/apache2 restart
 
 ## IxTheo
 Durch das Ausführen folgenden Scripts wird im aktuellen Arbeitsverzeichnis ein Ordner `ixTheo` angelegt und alle Daten aus dem ixTheo-Repository installiert und konfiguriert:
 
->     install-ixTheo.sh
+    install-ixTheo.sh
 
 Sollten die Konfigurationen, welche durch die Installations-Scripts erstellt worden sind, angepasst werden, so muss zuerst das Script angepasst werden und die Konfigurationen überschrieben werden:
 
->     update-ixTheo.sh
+    update-ixTheo.sh
 
 Um die ixTheo-Installtion dann zu starten [geht es hier weiter](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln)
 
 ## KrimDok
 Durch das Ausführen folgenden Scripts wird im aktuellen Arbeitsverzeichnis ein Ordner `KrimDok` angelegt und alle Daten aus dem KrimDok-Repository installiert und konfiguriert:
 
->     install-krimDok.sh 
+    install-krimDok.sh 
 
 Sollten die Konfigurationen, welche durch die Installations-Scripts erstellt worden sind, angepasst werden, so muss zuerst das Script angepasst werden und die Konfigurationen überschrieben werden:
 
->     update-krimDok.sh
+    update-krimDok.sh
 
 Um die KrimDok-Installtion dann zu starten [geht es hier weiter](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln)
