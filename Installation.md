@@ -37,3 +37,11 @@ Sollten die Konfigurationen, welche durch die Installations-Scripts erstellt wor
     update-krimDok.sh
 
 Um die KrimDok-Installtion dann zu starten [geht es hier weiter](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln)
+
+## ub_tools
+Packetabhängigkeiten:
+
+    yum install file-devel # for libmagic
+    yum install pcre-devel # for libpcre
+    yum install openssl-devel # for libcrypto
+    yum install kyotocabinet-devel # for libkyotocabinet
