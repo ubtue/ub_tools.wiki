@@ -8,6 +8,7 @@ Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst we
 
     su -
     apt-get update
+    apt-get -y install git
     apt-get -y install apache2
     a2enmod rewrite
     /etc/init.d/apache2 force-reload
