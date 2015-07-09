@@ -10,9 +10,8 @@ Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst we
     apt-get update
     apt-get -y install git
     apt-get -y install apache2
-    a2enmod rewrite
-    /etc/init.d/apache2 force-reload
     apt-get -y install mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk
+    a2enmod rewrite
     php5enmod mcrypt
     /etc/init.d/apache2 restart
 
