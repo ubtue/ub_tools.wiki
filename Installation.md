@@ -6,7 +6,13 @@ Die notwendigen Scripts zur Installation von IxTheo und VuFind sind in diesem Re
 ## Packetabhängigkeiten
 Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
 
-    su -
+### Für CentOS7
+
+    yum update
+    yum install git mariadb httpd php php-devel php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel
+
+### Für Ubuntu
+
     apt-get update
     apt-get -y install git apache2 mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk
     a2enmod rewrite
