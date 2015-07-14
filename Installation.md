@@ -20,26 +20,12 @@ Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst we
     /etc/init.d/apache2 restart
 
 ## IxTheo
-Durch das Ausführen folgenden Scripts wird im aktuellen Arbeitsverzeichnis ein Ordner `ixTheo` angelegt und alle Daten aus dem ixTheo-Repository installiert und konfiguriert:
 
-    install-ixTheo.sh
-
-Sollten die Konfigurationen, welche durch die Installations-Scripts erstellt worden sind, angepasst werden, so muss zuerst das Script angepasst werden und die Konfigurationen überschrieben werden:
-
-    update-ixTheo.sh
-
-Um die ixTheo-Installtion dann zu starten [geht es hier weiter](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln)
+In Arbeit
 
 ## KrimDok
-Durch das Ausführen folgenden Scripts wird im aktuellen Arbeitsverzeichnis ein Ordner `KrimDok` angelegt und alle Daten aus dem KrimDok-Repository installiert und konfiguriert:
 
-    install-krimDok.sh 
-
-Sollten die Konfigurationen, welche durch die Installations-Scripts erstellt worden sind, angepasst werden, so muss zuerst das Script angepasst werden und die Konfigurationen überschrieben werden:
-
-    update-krimDok.sh
-
-Um die KrimDok-Installtion dann zu starten [geht es hier weiter](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln)
+In Arbeit
 
 ## ub_tools
 Packetabhängigkeiten:
