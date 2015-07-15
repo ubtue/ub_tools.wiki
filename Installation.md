@@ -9,9 +9,16 @@ Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst we
 ### Für CentOS7
 
     yum update
-    yum install git mariadb httpd php php-devel php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel
+    yum install git mariadb mariadb-server httpd php php-devel php-mcrypt php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel
 
-Es muss sichergestellt werden, dass das Modul `rewrite_module` unter `/etc/httpd/conf.modules/00-base.conf` aktiv ist (kein `#` am Anfang der Zeile).
+    systemctl start mariadb.service
+    mysql_secure_installation
+
+Sollte es Probleme mit `php-mcrypt` geben, so gibt es [hier eine Anleitung](http://stackoverflow.com/questions/25919595/how-to-install-mcrypt-php-extension-on-centos-7-0-x64)
+
+Es muss sichergestellt werden, dass das Modul `rewrite_module` aktiv ist (kein `#` am Anfang der Zeile):
+
+    cat /etc/httpd/conf.modules/* | grep rewrite_module
 
 ### Für Ubuntu
 
@@ -20,6 +27,8 @@ Es muss sichergestellt werden, dass das Modul `rewrite_module` unter `/etc/httpd
     a2enmod rewrite
     php5enmod mcrypt
     /etc/init.d/apache2 restart
+
+MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
 ## IxTheo
 
