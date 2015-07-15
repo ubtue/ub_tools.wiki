@@ -11,6 +11,8 @@ Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst we
     yum update
     yum install git mariadb httpd php php-devel php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel
 
+Es muss sichergestellt werden, dass das Modul `rewrite_module` unter `/etc/httpd/conf.modules/00-base.conf` aktiv ist (kein `#` am Anfang der Zeile).
+
 ### Für Ubuntu
 
     apt-get update
