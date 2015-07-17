@@ -64,3 +64,22 @@ Das Starten und Stoppen der Server (Webserver, MySQL, VuFind) funktioniert über
 
 Unter CentOS ist standardmäßig SystemD installiert.
 Unter Ubuntu ist standardmäßig Upstart installiert. Ab Ubuntu 15.04 wird SystemD verwendet.
+
+
+# Entwicklungs Doku
+## Fertig
+- VuFind-User anlegen und verwenden (für Webserver)
+- MySQL-Passwort abfragen
+- Git-Repository klonen
+- Umgebungsvariablen in `/etc/profile` einrichten
+- HTTPD-Konfig erstellen
+- HTTPD-VHOSTS-Konfig erstellen
+- Serverspezifische Konfig in `local_overrides` erstellen
+- Start-Script erstellen
+- .htpasswd-Passwortschutz einrichtbar machen
+- SSL konfigurierbar
+
+## ToDo
+- python2 Link erstellen
+- ub_tools als Git-Submodul einbinden
+
