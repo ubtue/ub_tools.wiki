@@ -44,6 +44,14 @@ Die Konfigurationsdateien werden hierhin verlinkt: `/etc/httpd/conf.d/`
 
 Der User wird unter `/etc/httpd/conf/httpd.conf` eingetragen. Hier werden die Angaben von `User` und `Group` angepasst.
 
+### Python2
+
+*TODO*
+
+### Git-Submodule
+
+*TODO*
+
 ## Start-Script
 
 Das Start-Script wird angelegt, wenn die Installation nicht under `$VUFIND_HOME` vorgenommen wird.
