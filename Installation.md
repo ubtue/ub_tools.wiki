@@ -49,3 +49,4 @@ Packetabhängigkeiten:
     yum install pcre-devel # for libpcre
     yum install openssl-devel # for libcrypto
     yum install kyotocabinet-devel # for libkyotocabinet
+    yum install poppler-utils.x86_64 # for pdffonts
