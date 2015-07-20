@@ -3,6 +3,10 @@ Für die Installation von IxTheo oder KrimDok muss ein Arbeitsverzeichnis gewäh
 
 Die notwendigen Scripts zur Installation von IxTheo und VuFind sind in diesem Repository unter `install` zu finden.
 
+## Arbeitsumgebung einrichten.
+
+Das IT-Projektlaufwerk der Universitätsbibliothek Tübingen muss unter `/mnt/ZE020150` gemountet werden.
+
 ## Packetabhängigkeiten
 Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
 
