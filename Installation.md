@@ -1,6 +1,4 @@
 # Installation
-Für die Installation von IxTheo oder KrimDok muss ein Arbeitsverzeichnis gewählt werden, welches nicht `/usr/local/vufind` ($VUFIND_HOME) ist. In dieses Verzeichnis werden dann die Kopien von IxTheo und KrimDok in Unterordnern installiert.
-
 Die notwendigen Scripts zur Installation von IxTheo und VuFind sind in diesem Repository unter `install` zu finden.
 
 ## Arbeitsumgebung einrichten.
