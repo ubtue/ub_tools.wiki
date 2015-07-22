@@ -1,8 +1,6 @@
 # Installation
 Die notwendigen Scripts zur Installation von IxTheo und VuFind sind in diesem Repository unter `install` zu finden.
 
-## Arbeitsumgebung einrichten.
-
 Das IT-Projektlaufwerk der Universitätsbibliothek Tübingen muss unter `/mnt/ZE020150` gemountet werden.
 
 ## Paketabhängigkeiten
