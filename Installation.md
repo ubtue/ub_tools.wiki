@@ -7,7 +7,7 @@ Die notwendigen Scripts zur Installation von IxTheo und VuFind sind in diesem Re
 
 Das IT-Projektlaufwerk der Universitätsbibliothek Tübingen muss unter `/mnt/ZE020150` gemountet werden.
 
-## Packetabhängigkeiten
+## Paketabhängigkeiten
 Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
 
 ### Für CentOS7
@@ -36,11 +36,21 @@ MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
 ## IxTheo
 
-In Arbeit
+In dem Verzeichnis `install` liegen `ixtheo-*.conf`-Dateien. Diese Konfigurationsdateien enthalten alle nötigen Informationen über den Server. Für jeden Server muss daher eine eigen Konfiguration angelegt werden. Die Datei `template.conf` enthält alle möglichen konfigurierbaren Felder.
+
+Die Installation funktioniert dann ganz einfach:
+
+    install.sh ixtheo-yourserver.conf
+
 
 ## KrimDok
 
-In Arbeit
+
+In dem Verzeichnis `install` liegen `krimdok-*.conf`-Dateien. Diese Konfigurationsdateien enthalten alle nötigen Informationen über den Server. Für jeden Server muss daher eine eigen Konfiguration angelegt werden. Die Datei `template.conf` enthält alle möglichen konfigurierbaren Felder.
+
+Die Installation funktioniert dann ganz einfach:
+
+    install.sh krimdok-yourserver.conf
 
 ## ub_tools
 Packetabhängigkeiten:
