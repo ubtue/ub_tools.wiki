@@ -14,11 +14,21 @@ Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst we
     systemctl start mariadb.service
     mysql_secure_installation
 
+    # for ub_tools
+    yum install file-devel # for libmagic
+    yum install pcre-devel # for libpcre
+    yum install openssl-devel # for libcrypto
+    yum install kyotocabinet-devel # for libkyotocabinet
+    yum install poppler-utils.x86_64 # for pdffonts
+
+
 Sollte es Probleme mit `php-mcrypt` geben, so gibt es [hier eine Anleitung](http://stackoverflow.com/questions/25919595/how-to-install-mcrypt-php-extension-on-centos-7-0-x64)
 
 Es muss sichergestellt werden, dass das Modul `rewrite_module` aktiv ist (kein `#` am Anfang der Zeile):
 
     cat /etc/httpd/conf.modules/* | grep rewrite_module
+
+MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
 ### Für Ubuntu
 
@@ -27,6 +37,9 @@ Es muss sichergestellt werden, dass das Modul `rewrite_module` aktiv ist (kein `
     a2enmod rewrite
     php5enmod mcrypt
     /etc/init.d/apache2 restart
+
+    # for ub_tools
+    apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev
 
 MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
@@ -47,12 +60,3 @@ In dem Verzeichnis `install` liegen `krimdok-*.conf`-Dateien. Diese Konfiguratio
 Die Installation funktioniert dann ganz einfach:
 
     install.sh krimdok-yourserver.conf
-
-## ub_tools
-Packetabhängigkeiten:
-
-    yum install file-devel # for libmagic
-    yum install pcre-devel # for libpcre
-    yum install openssl-devel # for libcrypto
-    yum install kyotocabinet-devel # for libkyotocabinet
-    yum install poppler-utils.x86_64 # for pdffonts
