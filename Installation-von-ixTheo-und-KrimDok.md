@@ -50,12 +50,26 @@ Die Installation funktioniert dann ganz einfach:
 
     install.sh ixtheo-yourserver.conf
 
+Nach dem erfolgreichen Durchlaufen der Installation sollte ixTheo schon erreichbar sein. Start und Stop funktioniert per SystemD:
+
+    systemctl start vufind.service
+
+oder Upstart:
+
+    service vufind start
 
 ## KrimDok
-
 
 In dem Verzeichnis `install` liegen `krimdok-*.conf`-Dateien. Diese Konfigurationsdateien enthalten alle nötigen Informationen über den Server. Für jeden Server muss daher eine eigen Konfiguration angelegt werden. Die Datei `template.conf` enthält alle möglichen konfigurierbaren Felder.
 
 Die Installation funktioniert dann ganz einfach:
 
     install.sh krimdok-yourserver.conf
+
+Nach dem erfolgreichen Durchlaufen der Installation sollte KrimDok schon erreichbar sein. Start und Stop funktioniert per SystemD:
+
+    systemctl start vufind.service
+
+oder Upstart:
+
+    service vufind start
