@@ -46,11 +46,7 @@ Der User wird unter `/etc/httpd/conf/httpd.conf` eingetragen. Hier werden die An
 
 ### Python2
 
-*TODO*
-
-### Git-Submodule
-
-*TODO*
+Unter Ubuntu wird `python` unter `/usr/bin` installiert, bei CentOS wird es unter `/bin` installiert. Deshalb erstellt das Installationsskript ein symbolischen Link, der von `/bin/python2` auf `/usr/bin/python2` zeigt.
 
 ## Start-Script
 
