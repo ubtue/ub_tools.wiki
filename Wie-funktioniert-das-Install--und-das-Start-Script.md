@@ -70,6 +70,7 @@ Unter Ubuntu ist standardmäßig Upstart installiert. Ab Ubuntu 15.04 wird Syste
 ## Fertig
 - VuFind-User anlegen und verwenden (für Webserver)
 - MySQL-Passwort abfragen
+- MySQL-Datenbank anlegen
 - Git-Repository klonen
 - Umgebungsvariablen in `/etc/profile` einrichten
 - HTTPD-Konfig erstellen
@@ -78,8 +79,4 @@ Unter Ubuntu ist standardmäßig Upstart installiert. Ab Ubuntu 15.04 wird Syste
 - Start-Script erstellen
 - .htpasswd-Passwortschutz einrichtbar machen
 - SSL konfigurierbar
-
-## ToDo
-- python2 Link erstellen
-- ub_tools als Git-Submodul einbinden
-
+- Server starten
