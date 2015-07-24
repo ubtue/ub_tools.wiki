@@ -1,5 +1,3 @@
-#Wie funktioniert das Install- und das Start-Script
-
 Mit dem [Install-Script](https://github.com/ubtue/ub_tools/wiki/Installation) werden einige Einstellungen angepasst, neue Konfigurationen angelegt und ein Start-Script erstellt.
 
 ## Installationskonfiguration
