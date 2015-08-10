@@ -5,7 +5,9 @@ Mit dem [Install-Script](https://github.com/ubtue/ub_tools/wiki/Installation) we
 Zum Installieren einer Instanz wird eine Installationskonfiguration benötigt. Ein Template ist [hier](https://github.com/ubtue/ub_tools/tree/master/install/template.conf) zu finden. In diesem Template befinden sich alle Felder, die konfiguriert werden können. Es müssen aber nicht alle Einstellungen benötigt. Für eine funktionsfähige Installation werden folgende Einstellungen benötigt:
 
 - **NAME**: Der Name der neuen Instanz
-- **CLONE_DIRECTORY**: Der Ordner, unter dem die neue Instanz zu finden ist (z.B. $(pwd)/$NAME um unter dem aktuellen Arbeitsverzeichnis einen Ordner mit dem Namen der Instanz zu nutzen).
+- **CLONE_DIRECTORY**: Der Ordner, unter dem die neue Instanz zu finden ist (z.B. $(pwd)/$NAME um unter dem 
+aktuellen Arbeitsverzeichnis einen Ordner mit dem Namen der Instanz zu nutzen).
+- **CONFIG_DIRETORY**: Der Ordner mit den Konfigurationen, der meist unter ./configs liegt.
 - **REPOSITORY**: Die URL zum Git-Repository.
 - **SERVER_URL**: Die URL, unter der der Server später erreicht werden soll.
 - **SERVER_IP**: Die IP des Servers
