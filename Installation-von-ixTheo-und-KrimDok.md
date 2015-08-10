@@ -8,7 +8,7 @@ Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst we
 ### Für CentOS7
 
     yum update
-    yum install git mariadb mariadb-server httpd php php-devel php-mcrypt php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel
+    yum install git mariadb mariadb-server httpd php php-devel php-mcrypt php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel mawk
 
     systemctl start mariadb.service
     mysql_secure_installation
