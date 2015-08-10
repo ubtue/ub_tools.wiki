@@ -7,7 +7,7 @@ Zum Installieren einer Instanz wird eine Installationskonfiguration benötigt. E
 - **NAME**: Der Name der neuen Instanz
 - **CLONE_DIRECTORY**: Der Ordner, unter dem die neue Instanz zu finden ist (z.B. `$(pwd)/$NAME` um unter dem 
 aktuellen Arbeitsverzeichnis einen Ordner mit dem Namen der Instanz zu nutzen).
-- **CONFIGS_DIRETORY**: Der Ordner mit den Konfigurationen (relativ zum Installationsskript), der meist unter `../configs` liegt.
+- **CONFIGS_DIRETORY**: Der Ordner mit den Konfigurationen, der meist unter `$VUFIND_HOME/ub_tools/configs` liegt.
 - **REPOSITORY**: Die URL zum Git-Repository.
 - **SERVER_URL**: Die URL, unter der der Server später erreicht werden soll.
 - **SERVER_IP**: Die IP des Servers
