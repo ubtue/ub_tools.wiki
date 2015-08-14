@@ -77,7 +77,7 @@ oder Upstart:
     service vufind start
 
 ## Für die Entwicklung
-Die Installation ist darauf ausgelegt ein öffentlich laufendes System aufzusetzen. Deshalb sind die Zugriffsrechte stark eingeschränkt und sind auf den User `vufind` eingestellt. Für die Entwicklung braucht man jedoch Zugriffsrechte für den eigenen User. Daher wird empfohlen folgendes Skript auszuführen:
+Die Installation ist darauf ausgelegt ein öffentlich laufendes System aufzusetzen. Deshalb sind die Zugriffsrechte stark eingeschränkt und sind auf den User `vufind` eingestellt. Für die Entwicklung braucht man jedoch Zugriffsrechte für den eigenen User. Daher wird empfohlen folgendes Skript nach der Installation auszuführen:
 
     cd $VUFIND_HOME
     sudo chown -R $(id -un):$(id -gn) *.* config/ harvest/ import/ languages/ module/ packages/ solr/ tests/ themes/ util/ vendor/
