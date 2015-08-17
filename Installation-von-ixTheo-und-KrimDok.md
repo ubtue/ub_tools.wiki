@@ -1,4 +1,4 @@
-Die notwendigen Scripts zur Installation von IxTheo und KrimDok sind in diesem Repository unter `install` zu finden.
+Die notwendigen Skripe zur Installation von IxTheo und KrimDok sind in diesem Repository unter `install` zu finden.
 
 Das IT-Projektlaufwerk der Universitätsbibliothek Tübingen muss unter `/mnt/ZE020150` gemountet werden.
 
