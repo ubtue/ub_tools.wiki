@@ -4,7 +4,7 @@ Das IT-Projektlaufwerk der Universitätsbibliothek Tübingen muss unter `/mnt/ZE
 
 ## Paketabhängigkeiten
 Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
-Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesseract` sowie `leptonica` und `libwebp` notwendig.   
+Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesseract` und `tesseract-deu` sowie `leptonica` und `libwebp` notwendig.   
 
 ### Für CentOS7
 
@@ -22,7 +22,7 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
     yum install poppler-utils.x86_64 # for pdffonts
     yum install libwebp # libtonica dependency
 
-`tesseract` und `leptonica` sind nicht Teil der der CentOS 7 Standardinstallation, können jedoch direkt von `pkgs.org` heruntergeladen werden und manuell per `rpm` installiert werden.
+`tesseract`, `tesseract-deu`  und `leptonica` sind nicht Teil der der CentOS 7 Standardinstallation, können jedoch direkt von `pkgs.org` heruntergeladen werden und manuell mit `rpm` installiert werden. 
 
 Sollte es Probleme mit `php-mcrypt` geben, so gibt es [hier eine Anleitung](http://stackoverflow.com/questions/25919595/how-to-install-mcrypt-php-extension-on-centos-7-0-x64)
 
