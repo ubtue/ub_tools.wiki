@@ -1,10 +1,10 @@
-Die notwendigen Skripte zur Installation von IxTheo und KrimDok sind in diesem Repository unter `install` zu finden. Das Hauptskript ist install.sh, das in Abhängigkeit vom zu installierenden System (KrimDoc, IxTheo) und dem Zielhost mit einer einer entsprechenden Konfiguration aufgesetzt werden muss.
+Die notwendigen Skripte zur Installation von IxTheo und KrimDok sind in diesem Repository unter `install` zu finden. Das Hauptskript ist `install.sh`, das in Abhängigkeit vom zu installierenden System (KrimDoc, IxTheo) und dem Zielhost mit einer einer entsprechenden Konfiguration aufgerufen werden sollte.
 
-Das IT-Projektlaufwerk der Universitätsbibliothek Tübingen muss unter `/mnt/ZE020150` gemountet werden - hier befinden sich die Konfigurationsdateien für die Marc Pipeline
+Das IT-Projektlaufwerk der Universitätsbibliothek Tübingen muss unter `/mnt/ZE020150` gemountet werden - hier befinden sich die u.a. die nötigen Konfigurationsdateien für die Marc Pipeline.
 
 ## Paketabhängigkeiten
 Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
-Für Krimdok sind weiterhin pdffonts aus dem poppler-utils-Paket und tesseract sowie leptonica und libwebp notwendig.   
+Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesseract` sowie `leptonica` und `libwebp` notwendig.   
 
 ### Für CentOS7
 
@@ -22,7 +22,7 @@ Für Krimdok sind weiterhin pdffonts aus dem poppler-utils-Paket und tesseract s
     yum install poppler-utils.x86_64 # for pdffonts
     yum install libwebp # libtonica dependency
 
-Tesseract und leptonica sind nicht Teil der der CentOS 7 Standardinstallation, können jedoch direkt von `pkgs.org` heruntergeladen werden und manuell per `rpm` installiert werden.
+`tesseract` und `leptonica` sind nicht Teil der der CentOS 7 Standardinstallation, können jedoch direkt von `pkgs.org` heruntergeladen werden und manuell per `rpm` installiert werden.
 
 Sollte es Probleme mit `php-mcrypt` geben, so gibt es [hier eine Anleitung](http://stackoverflow.com/questions/25919595/how-to-install-mcrypt-php-extension-on-centos-7-0-x64)
 
