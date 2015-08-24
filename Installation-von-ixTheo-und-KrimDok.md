@@ -52,7 +52,7 @@ Die Installation funktioniert dann ganz einfach. Sollte eine Konfiguration schon
 
 Die Installation funktioniert dann ganz einfach:
 
-    git clone --recurse-submodules git@github.com:ubtue/ub_tools /tmp/ub_tools || /tmp/ub_tools/install/install.sh /tmp/ub_tools/install/ixtheo-[SERVER_NAME].conf
+    git clone --recurse-submodules git@github.com:ubtue/ub_tools /tmp/ub_tools ; cd /tmp/ub_tools ; git pull ; cd - ; /tmp/ub_tools/install/install.sh /tmp/ub_tools/install/ixtheo-[SERVER_NAME].conf
 
 Es existieren bereits Kofigurationen für:
 
@@ -75,7 +75,7 @@ Nach funktionierender Installation kann aufgeräumt werden:
 
 Die Installation funktioniert dann ganz einfach. Sollte eine Konfiguration schon existieren, wird die Installation so ausgeführt:
 
-    git clone --recurse-submodules git@github.com:ubtue/ub_tools /tmp/ub_tools ; cd /tmp/ub_tools ; git pull ; cd - ;  /tmp/ub_tools/install/install.sh /tmp/ub_tools/install/ixtheo-[SERVER_NAME].conf
+    git clone --recurse-submodules git@github.com:ubtue/ub_tools /tmp/ub_tools ; cd /tmp/ub_tools ; git pull ; cd - ; /tmp/ub_tools/install/install.sh /tmp/ub_tools/install/ixtheo-[SERVER_NAME].conf
 
 Es existieren bereits Kofigurationen für:
 
