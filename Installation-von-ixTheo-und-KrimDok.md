@@ -1,6 +1,4 @@
-Die notwendigen Skripte zur Installation von IxTheo und KrimDok sind in diesem Repository unter `install` zu finden. Das Hauptskript ist `install.sh`, das in Abhängigkeit vom zu installierenden System (KrimDoc, IxTheo) und dem Zielhost mit einer einer entsprechenden Konfiguration aufgerufen werden sollte.
-
-Das IT-Projektlaufwerk der Universitätsbibliothek Tübingen muss unter `/mnt/ZE020150` gemountet werden - hier befinden sich die u.a. die nötigen Konfigurationsdateien für die Marc Pipeline.
+Für die Installation muss das IT-Abteilungslaufwerk der Universitätsbibliothek Tübingen unter `/mnt/ZE020150` gemountet werden. Hier befinden sich u.a. die nötigen Konfigurationsdateien für die Marc Pipeline.
 
 ## Paketabhängigkeiten
 Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
@@ -50,11 +48,16 @@ MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
 ## IxTheo
 
-In dem Verzeichnis `install` liegen `ixtheo-*.conf`-Dateien. Diese Konfigurationsdateien enthalten alle nötigen Informationen über den Server. Für jeden Server muss daher eine eigen Konfiguration angelegt werden. Die Datei `template.conf` enthält alle möglichen konfigurierbaren Felder.
+Die Installation funktioniert dann ganz einfach. Sollte eine Konfiguration schon existieren, wird die Installation so ausgeführt:
 
 Die Installation funktioniert dann ganz einfach:
 
-    install.sh ixtheo-yourserver.conf
+    git clone --recurse-submodules git@github.com:ubtue/ub_tools /tmp/ub_tools || /tmp/ub_tools/install/install.sh /tmp/ub_tools/install/ixtheo-[SERVER_NAME].conf
+
+Es existieren bereits Kofigurationen für:
+
+- local
+- ptah
 
 Nach dem erfolgreichen Durchlaufen der Installation sollte ixTheo schon erreichbar sein. Start und Stop funktioniert per SystemD:
 
@@ -64,13 +67,21 @@ oder Upstart:
 
     service vufind start
 
+Nach funktionierender Installation kann aufgeräumt werden:
+
+    rm -R /tmp/ub_tools
+
 ## KrimDok
 
-In dem Verzeichnis `install` liegen `krimdok-*.conf`-Dateien. Diese Konfigurationsdateien enthalten alle nötigen Informationen über den Server. Für jeden Server muss daher eine eigen Konfiguration angelegt werden. Die Datei `template.conf` enthält alle möglichen konfigurierbaren Felder.
+Die Installation funktioniert dann ganz einfach. Sollte eine Konfiguration schon existieren, wird die Installation so ausgeführt:
 
-Die Installation funktioniert dann ganz einfach:
+    git clone --recurse-submodules git@github.com:ubtue/ub_tools /tmp/ub_tools ; cd /tmp/ub_tools ; git pull ; cd - ;  /tmp/ub_tools/install/install.sh /tmp/ub_tools/install/ixtheo-[SERVER_NAME].conf
 
-    install.sh krimdok-yourserver.conf
+Es existieren bereits Kofigurationen für:
+
+- local
+- sobek
+- ub15
 
 Nach dem erfolgreichen Durchlaufen der Installation sollte KrimDok schon erreichbar sein. Start und Stop funktioniert per SystemD:
 
@@ -80,8 +91,22 @@ oder Upstart:
 
     service vufind start
 
+Nach funktionierender Installation kann aufgeräumt werden:
+
+    rm -R /tmp/ub_tools
+
 ## Für die Entwicklung
 Die Installation ist darauf ausgelegt ein öffentlich laufendes System aufzusetzen. Deshalb sind die Zugriffsrechte stark eingeschränkt und sind auf den User `vufind` eingestellt. Für die Entwicklung braucht man jedoch Zugriffsrechte für den eigenen User. Daher wird empfohlen folgendes Skript nach der Installation auszuführen:
 
     cd $VUFIND_HOME
     sudo chown -R $(id -un):$(id -gn) *.* config/ harvest/ import/ languages/ module/ packages/ solr/ tests/ themes/ util/ vendor/
+
+## Konfiguration für neuen Server
+
+Um einen neuen Server zu unterstützen muss eine neue Konfiguration angelegt werden. Dazu muss dieses Repository geklont werden:
+
+    git clone --recurse-submodules git@github.com:ubtue/ub_tools
+
+In dem Verzeichnis `install` liegen .conf-Dateien. Diese Konfigurationsdateien enthalten alle nötigen Informationen über den Server. Für jeden Server muss eine eigen Konfiguration angelegt werden. Die Datei `template.conf` enthält alle möglichen konfigurierbaren Felder und kann als Grundlage genutzt werden.
+
+Dazu muss die `template.conf` kopiert werden und mit einem Namen versehen werden mit diesem Schema: `[ixtheo|krimdok]-[SERVER_NAME].conf`
