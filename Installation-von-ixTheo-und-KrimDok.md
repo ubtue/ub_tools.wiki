@@ -114,6 +114,8 @@ Für die Nutzung von HTTPS und SSL werden Zertifikate benötigt. In der jeweilig
   <dd>Für die <a href="http://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslcertificatechainfile">SSLCertificateChainFile-Direktive</a> von Apache</dd>
 </dl>
 
+Die Zertifikate müssen bei den Systemadministratoren oder den Entwicklern angefragt werden.
+
 ## Konfiguration für neuen Server
 
 Um einen neuen Server zu unterstützen muss eine neue Konfiguration angelegt werden. Dazu muss dieses Repository geklont werden:
