@@ -101,6 +101,19 @@ Die Installation ist darauf ausgelegt ein öffentlich laufendes System aufzusetz
     cd $VUFIND_HOME
     sudo chown -R $(id -un):$(id -gn) *.* .git config/ harvest/ import/ languages/ module/ packages/ solr/ tests/ themes/ util/ vendor/ local/*.* local/config
 
+## Zertifikate
+
+Für die Nutzung von HTTPS und SSL werden Zertifikate benötigt. In der jeweiligen Konfigurationsdatei für die Installation ist zu finden, wo die Zertifikate abgelegt werden müssen. Dabei gibt es bis zu drei Angaben die berücksichtigt werden müssen:
+
+<dl>
+  <dt>`SSL_CERT`</dt>
+  <dd>Das öffentliche Zertifikat</dd>
+  <dt>`SSL_KEY`</dt>
+  <dd>Der private Schlüssel des Zertifikats</dd>
+  <dt>`SSL_CHAIN_FILE`</dt>
+  <dd>Für die <a href="http://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslcertificatechainfile">SSLCertificateChainFile-Direktive</a> von Apache</dd>
+</dl>
+
 ## Konfiguration für neuen Server
 
 Um einen neuen Server zu unterstützen muss eine neue Konfiguration angelegt werden. Dazu muss dieses Repository geklont werden:
