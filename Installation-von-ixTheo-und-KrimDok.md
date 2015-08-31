@@ -2,12 +2,13 @@ Für die Installation muss das IT-Abteilungslaufwerk der Universitätsbibliothek
 
 ## Paketabhängigkeiten
 Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
-Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesseract` und `tesseract-deu` sowie `leptonica` und `libwebp` notwendig.   
+Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesseract` und `tesseract-deu` sowie `leptonica` und `libwebp` notwendig. 
 
 ### Für CentOS7
 
+    yum install epel-release # needed for mawk 
     yum update
-    yum install git mariadb mariadb-server httpd php php-devel php-mcrypt php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel mawk 
+    yum install git mariadb mariadb-server httpd php php-devel php-mcrypt php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel mawk mod_ssl
 
     systemctl start mariadb.service
     mysql_secure_installation
