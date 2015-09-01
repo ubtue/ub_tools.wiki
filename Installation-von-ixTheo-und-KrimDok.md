@@ -70,7 +70,7 @@ oder Upstart:
 
 Nach funktionierender Installation kann aufgeräumt werden:
 
-    rm -R /tmp/ub_tools
+    rm -Rf /tmp/ub_tools
 
 ## KrimDok
 
