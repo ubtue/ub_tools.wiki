@@ -55,7 +55,7 @@ Die Installation funktioniert dann ganz einfach:
 
     git clone --recurse-submodules git@github.com:ubtue/ub_tools /tmp/ub_tools ; cd /tmp/ub_tools ; git pull ; cd - ; sudo /tmp/ub_tools/install/install.sh /tmp/ub_tools/install/ixtheo-[SERVER_NAME].conf
 
-Es existieren bereits Kofigurationen für:
+Es existieren bereits Konfigurationen für:
 
 - local
 - ptah
