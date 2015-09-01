@@ -30,7 +30,7 @@ Es muss sichergestellt werden, dass das Modul `rewrite_module` aktiv ist (kein `
 
     cat /etc/httpd/conf.modules/* | grep rewrite_module
 
-MySQL muss über `mysql_secure_installation` konfiguriert werden.
+MariaDB muss über `mysql_secure_installation` konfiguriert werden.
 
 Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](https://github.com/ubtue/KrimDok/wiki/Automatisierte-Daten-Updates-vom-BSZ).
 
