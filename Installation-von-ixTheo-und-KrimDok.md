@@ -49,7 +49,7 @@ MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
 ## IxTheo
 
-Die Installation funktioniert dann ganz einfach. Sollte eine Konfiguration schon existieren, wird die Installation so ausgeführt:
+Sollte eine Konfiguration schon existieren, wird die Installation so ausgeführt:
 
 Die Installation funktioniert dann ganz einfach:
 
@@ -57,7 +57,7 @@ Die Installation funktioniert dann ganz einfach:
 
 Es existieren bereits Konfigurationen für:
 
-- local
+- local // Hier muss ein GitHub bekannter SSH-Schlüssel in `/root/.ssh/` vorhanden sein! 
 - ptah
 
 Nach dem erfolgreichen Durchlaufen der Installation sollte ixTheo schon erreichbar sein. Start und Stop funktioniert per SystemD:
