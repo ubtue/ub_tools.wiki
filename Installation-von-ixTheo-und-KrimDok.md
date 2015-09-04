@@ -126,3 +126,17 @@ Um einen neuen Server zu unterstützen muss eine neue Konfiguration angelegt wer
 In dem Verzeichnis `install` liegen .conf-Dateien. Diese Konfigurationsdateien enthalten alle nötigen Informationen über den Server. Für jeden Server muss eine eigen Konfiguration angelegt werden. Die Datei `template.conf` enthält alle möglichen konfigurierbaren Felder und kann als Grundlage genutzt werden.
 
 Dazu muss die `template.conf` kopiert werden und mit einem Namen versehen werden mit diesem Schema: `[ixtheo|krimdok]-[SERVER_NAME].conf`
+
+## Einrichten von erweiterten Fehlermeldungen per E-Mail 
+
+Da, wenn Probleme bei den Cron-Jobs auftreten etc., zum Teil nur Emails an
+Root versendet werden sollte mit Postfix eine E-Mail-Benachrichtigung eingerichtet werden:
+
+    yum install postfix
+    echo "root:           krimdok-team@ub.uni-tuebingen.de" >> /etc/aliases
+    newaliases
+    systemctl restart postfix.service
+
+Zum Testen der korrekten Konfiguration kann folgendes Kommando genutzt werden:
+
+    echo "From root on $(hostname)." | mail -s "test message" root
