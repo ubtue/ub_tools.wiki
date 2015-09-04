@@ -133,9 +133,11 @@ Da, wenn Probleme bei den Cron-Jobs auftreten etc., zum Teil nur Emails an
 Root versendet werden sollte mit Postfix eine E-Mail-Benachrichtigung eingerichtet werden:
 
     yum install postfix
-    echo "root:           krimdok-team@ub.uni-tuebingen.de" >> /etc/aliases
+    echo "root:           PROJEKT-team@ub.uni-tuebingen.de" >> /etc/aliases
     newaliases
     systemctl restart postfix.service
+
+"PROJEKT" sollte durch "ixtheo" oder "krimdok" ersetzt werden.
 
 Zum Testen der korrekten Konfiguration kann folgendes Kommando genutzt werden:
 
