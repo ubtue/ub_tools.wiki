@@ -145,5 +145,15 @@ Zum Testen der korrekten Konfiguration kann folgendes Kommando genutzt werden:
 
 ## Installation von Piwik
 
+Als `root`:
+
     $ yum install php-pdo php-ZendFramework-Db-Adapter-Pdo-Mysql
+    $ cd && wget http://builds.piwik.org/piwik.zip && unzip piwik.zip
+
+Piwik SQL Datenbank erzeugen (XXXXXXXX mit einem Kennwort ersetzen):
+
+    $ mysql -u root -p
+    MariaDB [(none)]> CREATE DATABASE piwik;
+    MariaDB [(none)]> CREATE USER 'piwik'@'localhost' IDENTIFIED BY 'XXXXXXXX';
+    MariaDB [(none)]> GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON piwik.* TO 'piwik'@'localhost';
 
