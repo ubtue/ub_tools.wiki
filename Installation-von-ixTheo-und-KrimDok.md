@@ -145,5 +145,5 @@ Zum Testen der korrekten Konfiguration kann folgendes Kommando genutzt werden:
 
 ## Installation von Piwik
 
-  $ yum install php-pdo php-ZendFramework-Db-Adapter-Pdo-Mysql
+    $ yum install php-pdo php-ZendFramework-Db-Adapter-Pdo-Mysql
 
