@@ -157,3 +157,18 @@ Piwik SQL Datenbank erzeugen (XXXXXXXX mit einem Kennwort ersetzen):
     MariaDB [(none)]> CREATE USER 'piwik'@'localhost' IDENTIFIED BY 'XXXXXXXX';
     MariaDB [(none)]> GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON piwik.* TO 'piwik'@'localhost';
 
+Eine neue Apache-Config-Datei mit Namen `/etc/httpd/conf.d/piwik.conf` und Inhalt:
+
+    Alias /piwik/ /usr/local/piwik/
+    <Directory /usr/local/piwik>
+      <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Allow from all
+      </IfModule>
+      <IfModule mod_authz_core.c>
+        Require all granted
+      </IfModule>
+      AllowOverride All
+    </Directory>
+
+muss angelegt werden.  Danach kann Apache mit `systemctl restart httpd.service` neu gestartet werden.
