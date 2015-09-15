@@ -14,12 +14,13 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
     mysql_secure_installation
 
     # for ub_tools
-    yum install file-devel # for libmagic
-    yum install pcre-devel # for libpcre
-    yum install openssl-devel # for libcrypto
-    yum install kyotocabinet-devel # for libkyotocabinet
-    yum install poppler-utils.x86_64 # for pdffonts
-    yum install libwebp # libtonica dependency
+    yum install file-devel # für libmagic
+    yum install pcre-devel pcre-static # für libpcre
+    yum install openssl-devel openssl-static # für libcrypto
+    yum install kyotocabinet-devel # für libkyotocabinet
+    yum install poppler-utils.x86_64 # für pdffonts
+    yum install libwebp # für libtonica
+    yum install glibc-static # für statische Varianten von libm und libc
 
 `tesseract` und `leptonica` sind nicht Teil der der CentOS 7 Standardinstallation, können jedoch direkt von `pkgs.org` heruntergeladen werden und manuell mit `rpm` installiert werden. Für `tesseract-deu` steht derzeit nur eine Version für CentOS 6 zur Verfügung, die ebenfalls von `pkgs.org` heruntergeladen werden kann. Zur Integration in die `tesseract`-Installation muss die Datei `deu.traineddata` aus `/usr/share/tessdata` nach `/usr/share/tesseract/tessdata` verlinkt werden. Zur Vereinfachung finden sich die zu installierenden Pakete auch `ZE020150/IT-Abteilung/02_Projekte/11_KrimDok_neu/05_Pakete`.
 
