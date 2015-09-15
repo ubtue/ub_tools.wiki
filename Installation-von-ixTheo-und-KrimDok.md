@@ -178,3 +178,6 @@ Außerdem müssen die Berechtigungen für den Piwik-Ordner und von SELinux angep
     chown -R vufind:vufind "/usr/local/piwik"
     semanage fcontext --add --type httpd_sys_rw_content_t "/usr/local/piwik"
     restorecon -R "/usr/local/piwik"
+
+
+Unter dem Administratoraccount von Piwik ist es möglich unter Administration -> Marketplace Plugins nachzuinstallieren. Hier bietet sich die Installation von `Security Info` an
