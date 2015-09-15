@@ -172,3 +172,9 @@ Eine neue Apache-Config-Datei mit Namen `/etc/httpd/conf.d/piwik.conf` und Inhal
     </Directory>
 
 muss angelegt werden.  Danach kann Apache mit `systemctl restart httpd.service` neu gestartet werden.
+
+Außerdem müssen die Berechtigungen für den Piwik-Ordner und von SELinux angepasst werden:
+
+    chown -R vufind:vufind "/usr/local/piwik"
+    semanage fcontext --add --type httpd_sys_rw_content_t "/usr/local/piwik"
+    restorecon -R "/usr/local/piwik"
