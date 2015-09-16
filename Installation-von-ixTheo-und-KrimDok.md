@@ -2,7 +2,7 @@ Für die Installation muss das IT-Abteilungslaufwerk der Universitätsbibliothek
 
 ## Paketabhängigkeiten
 Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
-Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesseract` und `tesseract-deu` sowie `leptonica` und `libwebp` notwendig. IxTheo benötigt die MariaDB-Client-Entwicklerbibliothek `libmariadbclient-dev`.
+Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesseract` und `tesseract-deu` sowie `leptonica` und `libwebp` notwendig. IxTheo benötigt die MariaDB-Client-Entwicklerbibliothek `mariadb-devel.x86_64` auf CentOS oder`libmariadbclient-dev` auf Ubuntu.
 
 ### Für CentOS 7
 
