@@ -60,7 +60,7 @@ Es existieren bereits Konfigurationen für:
 - local // Hier muss ein GitHub bekannter SSH-Schlüssel in `/root/.ssh/` vorhanden sein! 
 - ptah
 
-Nach dem erfolgreichen Durchlaufen der Installation sollte ixTheo schon erreichbar sein. Start und Stop funktioniert per SystemD:
+Nach dem erfolgreichen Durchlaufen der Installation sollte IxTheo schon erreichbar sein. Start und Stop funktioniert per SystemD:
 
     systemctl start vufind.service
 
