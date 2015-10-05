@@ -8,8 +8,10 @@
 Usage: marc_grep marc_filename query [output_label_format]
 
   Query syntax:
-    query                                    = [ leader_condition ] simple_query
-    leader_condition                         = "leader[" offset_range "]=" string_constant
+    query                                    = [ leader_condition ]
+                                               simple_query
+    leader_condition                         = "leader[" offset_range "]="
+                                               string_constant
     offset_range                             = start_offset [ "-" end_offset ]
     start_offset                             = unsigned_integer
     end_offset                               = unsigned_integer
