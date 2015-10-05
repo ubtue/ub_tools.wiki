@@ -37,8 +37,9 @@ Usage: marc_grep marc_filename query [output_label_format]
 
   String constants start and end with double quotes. Backslashes
   and double quotes within need to be escaped with a backslash. 
-  The difference between the "==" and "!=" vs. "===" and "!===" comparision
-  operators is that the latter compare subfields within a given field while the former compare against any two
+  The difference between the "==" and "!=" vs. "===" and "!==="
+  comparision operators is that the latter compare subfields within
+  a given field while the former compare against any two
   matching fields or subfields.  This becomes relevant when there are mutiple occurrences of a field in a
   record. "*" matches all fields.  Field and subfield references are strings and thus need to be quoted.
 
