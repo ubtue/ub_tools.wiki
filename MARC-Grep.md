@@ -23,7 +23,8 @@ Usage: marc_grep marc_filename query [output_label_format]
                              = field_reference | subfield_reference
     conditional_field_or_subfield_references
                              = conditional_field_or_subfield_reference
-                               { "," conditional_field_or_subfield_reference }
+                               { ","
+                               conditional_field_or_subfield_reference }
     conditional_field_or_subfield_reference
                              = "if" condition "extract"
                                 (field_or_subfield_reference | "*")
