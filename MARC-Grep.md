@@ -7,17 +7,13 @@
 Usage: marc_grep marc_filename query [output_label_format]
 
   Query syntax:
-    query                                    = [ leader_condition ]
-                                               simple_query
-    leader_condition                         = "leader[" offset_range "]="
-                                               string_constant
-    offset_range                             = start_offset [ "-"
-                                               end_offset ]
-    start_offset                             = unsigned_integer
-    end_offset                               = unsigned_integer
-    unsigned_integer                         = digit { digit }
-    digit                                    = "0" | "1" | "2" | "3" | "4"
-                                               | "5" | "6" | "7" | "8"
+    query                          = [ leader_condition ] simple_query
+    leader_condition               = "leader[" offset_range "]=" string_constant
+    offset_range                   = start_offset [ "-" end_offset ]
+    start_offset                   = unsigned_integer
+    end_offset                     = unsigned_integer
+    unsigned_integer               = digit { digit }
+    digit                          = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8"
                                                | "9"
     simple_query                             = simple_field_list
                                                | conditional_field_or_subfield_references
