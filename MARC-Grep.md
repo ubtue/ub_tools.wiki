@@ -1,6 +1,6 @@
 # Introduction
 
-`marc_grep` is a command-line tool for extraction of data from MARC-21 data sets.  Furthermore it can act as a filtering tool, too.  A statically-linked binary built for AMD64 and Linux can be found here.
+`marc_grep` is a command-line tool for the extraction of data from MARC-21 data sets.  Furthermore it can act as a filtering tool, too.  A statically-linked binary built for AMD64 and Linux can be found here.
 
 # Usage and Syntax
 <pre>
