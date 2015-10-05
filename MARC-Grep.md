@@ -18,8 +18,10 @@ Usage: marc_grep marc_filename query [output_label_format]
     end_offset                               = unsigned_integer
     unsigned_integer                         = digit { digit }
     digit                                    = "0" | "1" | "2" | "3" | "4"
-                                               | "5" | "6" | "7" | "8" | "9"
-    simple_query                             = simple_field_list | conditional_field_or_subfield_references
+                                               | "5" | "6" | "7" | "8"
+                                               | "9"
+    simple_query                             = simple_field_list
+                                               | conditional_field_or_subfield_references
     simple_field_list                        = field_or_subfield_reference
                                                { ":" field_or_subfield_reference }
     field_or_subfield_reference              = field_reference | subfield_reference
