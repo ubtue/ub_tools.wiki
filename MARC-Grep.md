@@ -38,7 +38,7 @@ String constants start and end with double quotes. Backslashes and double quotes
 
 ### Output label format:
 <pre>
-    label_format = matched_field_or_subfield | control_number | control_number_and_matched_field_or_subfield
-                   | no_label | marc_binary
+label_format = matched_field_or_subfield | control_number
+               | control_number_and_matched_field_or_subfield | no_label | marc_binary
 </pre>
 The default output label is the control number followed by a colon followed by matched field or subfield.
