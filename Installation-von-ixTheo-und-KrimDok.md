@@ -22,9 +22,10 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
     yum install libwebp # für libtonica
     yum install mariadb-devel.x86_64
     yum install libxml2-devel.x86_64
-    yum install imake # für makedepend
 
 `tesseract` und `leptonica` sind nicht Teil der der CentOS 7 Standardinstallation, können jedoch direkt von `pkgs.org` heruntergeladen werden und manuell mit `rpm` installiert werden. Für `tesseract-deu` steht derzeit nur eine Version für CentOS 6 zur Verfügung, die ebenfalls von `pkgs.org` heruntergeladen werden kann. Zur Integration in die `tesseract`-Installation muss die Datei `deu.traineddata` aus `/usr/share/tessdata` nach `/usr/share/tesseract/tessdata` verlinkt werden. Zur Vereinfachung finden sich die zu installierenden Pakete auch `ZE020150/IT-Abteilung/02_Projekte/11_KrimDok_neu/05_Pakete`.
+
+Das Tool `iViaCore-mkdep` welches sich in `.../ub_tools/cpp/lib/mkdep` befindet muss vor der ersten Kompilation installiert werden.  Auf Serversystemen mit `make root_install` und Workstations mit `make install`.  Ohne dieses Tool im Pfad kann `ub_tools` sonst nicht übersetzt werden. 
 
 
 Sollte es Probleme mit `php-mcrypt` geben, so gibt es [hier eine Anleitung](http://stackoverflow.com/questions/25919595/how-to-install-mcrypt-php-extension-on-centos-7-0-x64)
@@ -47,7 +48,6 @@ Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](htt
 
     # for ub_tools
     apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev bsd-mailx libxml2-dev
-    apt-get install xutils-dev # für makedepend
 
 MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
