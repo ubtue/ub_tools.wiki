@@ -13,6 +13,8 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
     systemctl start mariadb.service
     mysql_secure_installation
 
+    Folge den Anleitungen [hier](https://software.opensuse.org/download.html?project=security%3Ashibboleth&package=curl-openssl) um das `security:shibboleth` Repository zu konfigurieren.  (Dieses wird benötigt um später `libcurl-openssl-devel.x86_64` zu installieren.)
+
     # for ub_tools
     yum install file-devel # für libmagic
     yum install pcre-devel # für libpcre
