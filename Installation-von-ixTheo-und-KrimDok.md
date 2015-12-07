@@ -50,7 +50,7 @@ Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](htt
     /etc/init.d/apache2 restart
 
     # for ub_tools
-    apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev bsd-mailx libxml2-dev libmysql++-dev libmariadbclient-dev
+    apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev bsd-mailx libxml2-dev libmysql++-dev libmariadbclient-dev libcurl4-openssl-dev
 
 MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
