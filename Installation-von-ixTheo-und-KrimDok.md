@@ -22,6 +22,7 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
     yum install libwebp # für libtonica
     yum install mariadb-devel.x86_64
     yum install libxml2-devel.x86_64
+    yum install libcurl-openssl-devel.x86_64
 
 `tesseract` und `leptonica` sind nicht Teil der der CentOS 7 Standardinstallation, können jedoch direkt von `pkgs.org` heruntergeladen werden und manuell mit `rpm` installiert werden. Für `tesseract-deu` steht derzeit nur eine Version für CentOS 6 zur Verfügung, die ebenfalls von `pkgs.org` heruntergeladen werden kann. Zur Integration in die `tesseract`-Installation muss die Datei `deu.traineddata` aus `/usr/share/tessdata` nach `/usr/share/tesseract/tessdata` verlinkt werden. Zur Vereinfachung finden sich die zu installierenden Pakete auch `ZE020150/IT-Abteilung/02_Projekte/11_KrimDok_neu/05_Pakete`.
 
@@ -47,7 +48,7 @@ Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](htt
     /etc/init.d/apache2 restart
 
     # for ub_tools
-    apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev bsd-mailx libxml2-dev
+    apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev bsd-mailx libxml2-dev 
 
 MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
