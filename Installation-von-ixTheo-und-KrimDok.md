@@ -16,6 +16,7 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
     Folge den Anleitungen [hier](https://software.opensuse.org/download.htmlproject=security%3Ashibboleth&package=curl-openssl) um das `security:shibboleth` Repository zu konfigurieren.  (Dieses wird benötigt um später `libcurl-openssl-devel.x86_64` zu installieren.)
 
     # for ub_tools
+    yum install clang # Für clang++
     yum install file-devel # für libmagic
     yum install pcre-devel # für libpcre
     yum install openssl-devel # für libcrypto
@@ -44,6 +45,7 @@ Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](htt
 ### Für Ubuntu
 
     apt-get update
+    apt-get -y install clang-3.5 clang-3.5-doc llvm-3.5-doc
     apt-get -y install git apache2 mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk
     a2enmod rewrite
     php5enmod mcrypt
