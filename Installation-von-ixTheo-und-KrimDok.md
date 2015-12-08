@@ -45,7 +45,7 @@ Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](htt
 ### Für Ubuntu
 
     apt-get update
-    apt-get -y install clang-3.5 clang-3.5-doc llvm-3.5-doc
+    apt-get -y install clang
     apt-get -y install git apache2 mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk
     a2enmod rewrite
     php5enmod mcrypt
