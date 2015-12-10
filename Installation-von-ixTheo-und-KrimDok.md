@@ -21,6 +21,7 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
     yum install pcre-devel # für libpcre
     yum install openssl-devel # für libcrypto
     yum install kyotocabinet-devel # für libkyotocabinet
+    yum install tokyocabinet-devel # für libtokyocabinet
     yum install poppler-utils # für pdffonts
     yum install libwebp # für libtonica
     yum install mariadb-devel.x86_64
@@ -53,7 +54,7 @@ Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](htt
     /etc/init.d/apache2 restart
 
     # for ub_tools
-    apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev bsd-mailx libxml2-dev libmysql++-dev libmariadbclient-dev libcurl4-openssl-dev ant
+    apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev bsd-mailx libxml2-dev libmysql++-dev libmariadbclient-dev libcurl4-openssl-dev ant libtokyocabinet-dev
 
 MySQL muss über `mysql_secure_installation` konfiguriert werden.
 
