@@ -1,0 +1,23 @@
+Für die Installation muss das IT-Abteilungslaufwerk der Universitätsbibliothek Tübingen unter `/mnt/ZE020150` gemountet werden. Hier befinden sich u.a. die nötigen Konfigurationsdateien für die Marc Pipeline.
+
+## Basis Installation
+Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
+
+- CentOS 7
+- Ubuntu
+
+## Installation
+IxTheo und KrimDok basieren auf der Open-Source-Suchmaschine VuFind. Für den Betrieb von IxTheo oder KrimDok kommt ub_tools als Basis zum Einsatz. Diese Sammlung von Programmen stellt alle Werkzeuge bereit um die Aktualisierung der Bestände und einigen speziellen Features von IxTheo und KrimDok bereit zu stellen. Daher muss ub_tools und entweder IxTheo oder KrimDok installiert werden.
+
+- ub_tools
+- IxTheo
+- KrimDok
+
+Zuletzt müssen alle Tools noch gebaut und in IxTheo oder KrimDok installiert werden:
+
+    cd /usr/local/ub_tools
+    make
+    make root_install
+
+
+Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](https://github.com/ubtue/KrimDok/wiki/Automatisierte-Daten-Updates-vom-BSZ).
