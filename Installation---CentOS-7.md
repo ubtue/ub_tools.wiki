@@ -1,5 +1,5 @@
     yum update
-    yum -y install git mariadb mariadb-server httpd php php-devel php-mcrypt php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel mawk mod_ssl epel-release
+    yum -y install epel-release git mariadb mariadb-server httpd php php-devel php-mcrypt php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel mawk mod_ssl epel-release
 
     systemctl start mariadb.service
     mysql_secure_installation
