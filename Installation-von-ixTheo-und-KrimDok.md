@@ -19,16 +19,15 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
     yum -y install /mnt/ZE020150/IT-Abteilung/02_Projekte/11_KrimDok_neu/05_Pakete/*.rpm
     ln -s /usr/share/tessdata/deu.traineddata /usr/share/tesseract/tessdata/deu.traineddata
 
+Es muss sichergestellt werden, dass das Modul `rewrite_module` aktiv ist (kein `#` am Anfang der Zeile):
+
+    cat /etc/httpd/conf.modules.d/* | grep rewrite_module
+
 Das Tool `iViaCore-mkdep` welches sich in `.../ub_tools/cpp/lib/mkdep` befindet muss vor der ersten Kompilation installiert werden.  Auf Serversystemen mit `make root_install` und Workstations mit `make install`.  Ohne dieses Tool im Pfad kann `ub_tools` sonst nicht übersetzt werden. 
 
 
 Sollte es Probleme mit `php-mcrypt` geben, so gibt es [hier eine Anleitung](http://stackoverflow.com/questions/25919595/how-to-install-mcrypt-php-extension-on-centos-7-0-x64)
 
-Es muss sichergestellt werden, dass das Modul `rewrite_module` aktiv ist (kein `#` am Anfang der Zeile):
-
-    cat /etc/httpd/conf.modules/* | grep rewrite_module
-
-MariaDB muss über `mysql_secure_installation` konfiguriert werden.
 
 Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](https://github.com/ubtue/KrimDok/wiki/Automatisierte-Daten-Updates-vom-BSZ).
 
