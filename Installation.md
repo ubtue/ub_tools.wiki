@@ -12,11 +12,14 @@ IxTheo und KrimDok basieren auf der Open-Source-Suchmaschine VuFind. Für den Be
 - [IxTheo](https://github.com/ubtue/ub_tools/wiki/Installation---IxTheo)
 - [KrimDok](https://github.com/ubtue/ub_tools/wiki/Installation---KrimDok)
 
+Unter Umständen können bei der Installation Fehler auftreten, die auf das Fehlen von Zertifikaten hinweisen. Dann müssen noch die [Zertifikate eingerichtet werden](https://github.com/ubtue/ub_tools/wiki/Zertifikate). Ein [Neustart der Applikation](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln) sollte danach genügen.
+
 Zuletzt müssen alle Tools noch gebaut und in IxTheo oder KrimDok installiert werden:
 
     cd /usr/local/ub_tools
     make
     make root_install
 
-
 Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](https://github.com/ubtue/KrimDok/wiki/Automatisierte-Daten-Updates-vom-BSZ).
+
+[Für Entwickler](https://github.com/ubtue/ub_tools/wiki/F%C3%BCr-Entwickler) gibt es noch ein paar Schritte zu tun.
