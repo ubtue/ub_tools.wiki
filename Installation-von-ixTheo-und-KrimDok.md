@@ -7,16 +7,16 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
 ### Für CentOS 7
 
     yum update
-    yum install git mariadb mariadb-server httpd php php-devel php-mcrypt php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel mawk mod_ssl epel-release
+    yum -y install git mariadb mariadb-server httpd php php-devel php-mcrypt php-intl php-ldap php-mysql php-xsl php-gd php-mbstring php-mcrypt java-*-openjdk-devel mawk mod_ssl epel-release
 
     systemctl start mariadb.service
     mysql_secure_installation
 
     cd /etc/yum.repos.d/
     wget http://download.opensuse.org/repositories/security:shibboleth/CentOS_7/security:shibboleth.repo
-    yum install curl-openssl
-    yum install clang file-devel pcre-devel openssl-devel kyotocabinet-devel tokyocabinet-devel poppler-utils libwebp mariadb-devel.x86_64 libxml2-devel.x86_64 libcurl-openssl-devel.x86_64 ant
-    yum install /mnt/ZE020150/IT-Abteilung/02_Projekte/11_KrimDok_neu/05_Pakete/*.rpm
+    yum -y install curl-openssl
+    yum -y install clang file-devel pcre-devel openssl-devel kyotocabinet-devel tokyocabinet-devel poppler-utils libwebp mariadb-devel.x86_64 libxml2-devel.x86_64 libcurl-openssl-devel.x86_64 ant
+    yum -y install /mnt/ZE020150/IT-Abteilung/02_Projekte/11_KrimDok_neu/05_Pakete/*.rpm
     ln -s /usr/share/tessdata/deu.traineddata /usr/share/tesseract/tessdata/deu.traineddata
 
 Das Tool `iViaCore-mkdep` welches sich in `.../ub_tools/cpp/lib/mkdep` befindet muss vor der ersten Kompilation installiert werden.  Auf Serversystemen mit `make root_install` und Workstations mit `make install`.  Ohne dieses Tool im Pfad kann `ub_tools` sonst nicht übersetzt werden. 
