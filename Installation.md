@@ -14,6 +14,8 @@ IxTheo und KrimDok basieren auf der Open-Source-Suchmaschine VuFind. Für den Be
 
 Unter Umständen können bei der Installation Fehler auftreten, die auf das Fehlen von Zertifikaten hinweisen. Dann müssen noch die [Zertifikate eingerichtet werden](https://github.com/ubtue/ub_tools/wiki/Zertifikate). Ein [Neustart der Applikation](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln) sollte danach genügen.
 
+Um Fehler im laufenden Betrieb zu bekommen, sollten [Anpassungen an den E-Mail-Einstellungen](https://github.com/ubtue/ub_tools/wiki/Fehlerbenachrichtigung-einrichten) vorgenommen werden.
+
 Zuletzt müssen alle Tools noch gebaut und in IxTheo oder KrimDok installiert werden:
 
     cd /usr/local/ub_tools
