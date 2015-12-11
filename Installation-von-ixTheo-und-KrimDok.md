@@ -17,6 +17,7 @@ Für Krimdok sind weiterhin `pdffonts` aus dem poppler-utils-Paket und `tesserac
     yum install curl-openssl
     yum install clang file-devel pcre-devel openssl-devel kyotocabinet-devel tokyocabinet-devel poppler-utils libwebp mariadb-devel.x86_64 libxml2-devel.x86_64 libcurl-openssl-devel.x86_64 ant
     yum install /mnt/ZE020150/IT-Abteilung/02_Projekte/11_KrimDok_neu/05_Pakete/*.rpm
+    ln -s /usr/share/tessdata/deu.traineddata /usr/share/tesseract/tessdata/deu.traineddata
 
 Das Tool `iViaCore-mkdep` welches sich in `.../ub_tools/cpp/lib/mkdep` befindet muss vor der ersten Kompilation installiert werden.  Auf Serversystemen mit `make root_install` und Workstations mit `make install`.  Ohne dieses Tool im Pfad kann `ub_tools` sonst nicht übersetzt werden. 
 
