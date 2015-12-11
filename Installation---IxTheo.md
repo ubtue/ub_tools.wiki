@@ -4,7 +4,7 @@ Es gibt schon Konfigurationen für bestimmte Server und Workstations:
 - local, für Workstation
 - ptah
 
-Sollte keine passende Konfiguration existieren, muss diese erst [erstellt werden](https://github.com/ubtue/ub_tools/wiki/config_server).
+Sollte keine passende Konfiguration existieren, muss diese erst [erstellt werden](https://github.com/ubtue/ub_tools/wiki/Installation---Konfigurationen-erstellen).
 
 	CONFIG=local|ptah # Bitte eins wählen!
     git clone --recurse-submodules https://github.com/ubtue/ub_tools.git /tmp/ub_tools ; cd /tmp/ub_tools ; git pull ; cd - ; sudo /tmp/ub_tools/install/install.sh "/tmp/ub_tools/install/ixtheo-$CONFIG.conf"
