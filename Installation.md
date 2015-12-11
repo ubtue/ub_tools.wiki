@@ -7,7 +7,7 @@ Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst we
 - [Ubuntu](https://github.com/ubtue/ub_tools/wiki/Installation---Ubuntu)
 
 ## Hauptinstallation
-IxTheo und KrimDok basieren auf der Open-Source-Suchmaschine VuFind. Für den Betrieb von IxTheo oder KrimDok kommt ub_tools als Basis zum Einsatz. Diese Sammlung von Programmen stellt alle Werkzeuge bereit um die Aktualisierung der Bestände und einigen speziellen Features von IxTheo und KrimDok bereit zu stellen. Bei der Installation von IxTheo oder KrimDok wird ub_tools automatisch mit installiert.
+IxTheo und KrimDok basieren auf der Open-Source-Suchmaschine VuFind. Für den Betrieb von IxTheo oder KrimDok kommt ub_tools als Basis zum Einsatz. Diese Sammlung von Programmen stellt alle Werkzeuge bereit um die Aktualisierung der Bestände und einige spezielle Features von IxTheo und KrimDok bereit zu stellen. Bei der Installation von IxTheo oder KrimDok wird ub_tools automatisch mit installiert.
 
 - [IxTheo](https://github.com/ubtue/ub_tools/wiki/Installation---IxTheo)
 - [KrimDok](https://github.com/ubtue/ub_tools/wiki/Installation---KrimDok)
