@@ -10,6 +10,7 @@ Sollte keine passende Konfiguration existieren, muss diese erst [erstellt werden
 Sollte SSL unterstützt werden, so müssen vor der Installation von KrimDok die Zertifikate, die in der Konfiguration angegeben sind, an der angegebenen Stelle auf dem Server abgelegt werden. Der Ordner muss mit einer SELinux-Berechtigung versehen werden:
 
     semanage fcontext --add --type httpd_config_t "/path/to/certificates"
+    restorecon -R "/path/to/certificates"
 
 Für die Installation muss die CONFIG-Variable belegt werden:
 
