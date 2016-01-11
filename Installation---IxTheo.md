@@ -11,7 +11,12 @@ Sollte SSL unterstützt werden, so müssen vor der Installation von IxTheo die Z
     semanage fcontext --add --type httpd_config_t "/path/to/certificates"
     restorecon -R "/path/to/certificates"
 
-	CONFIG=local|ptah # Bitte eins wählen!
+Für die Installation muss die CONFIG-Variable belegt werden:
+
+    CONFIG=local|ptah # Bitte eins wählen!
+
+Folgender Befehl führt die Installation aus. Sollte ein Fehler auftreten, kann, nach Behebung der Ursache, der Befehl wiederholt werden.
+
     git clone --recurse-submodules https://github.com/ubtue/ub_tools.git /tmp/ub_tools ; sudo /tmp/ub_tools/install/install.sh "/tmp/ub_tools/install/ixtheo-$CONFIG.conf"
 
 Nach dem erfolgreichen Durchlaufen der Installation sollte IxTheo schon erreichbar sein. 
