@@ -131,7 +131,7 @@ Zuächst kann durch den wiederholten Aufruf von
 
 eine randomisierte Datei angelegt werden. Aus Performancegründen sollte dies direkt auf einem der beiden Server geschehen. 
 
-Diese Datei kann dann nach Einbidung als Loopbackdevice 
+Diese Datei kann als Loopbackdevice eingebunden werden.
 
     losetup /dev/loop0 backup_hostname.img
 
