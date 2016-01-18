@@ -1,6 +1,6 @@
 ## Infrastruktur 
 
-Das Backupsystem besteht aus einem GlusterFS-Volume names glusterbackup, das ein RAID-1-Netzwerkmirroring zwischen sobek und ptah. Grundlage sind eine 1 TB und eine 3 TB Platte auf jedem der beiden Rechner per LVM zusammengefasst werden.
+Das Backupsystem besteht aus einem GlusterFS-Volume names glusterbackup, das ein RAID-1-Netzwerkmirroring zwischen sobek und ptah darstellt. Grundlage sind eine 1 TB und eine 3 TB Platte in jedem der beiden Rechner, die per LVM zusammengefasst werden.
 
 ### LVM Setup
 
