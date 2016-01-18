@@ -149,6 +149,8 @@ Formatieren
 
 
 Öffnen
+    
+    losetup /dev/loop0 backup_hostname.img
 
     cryptsetup luksOpen /dev/loop0 backup_hostname
 
