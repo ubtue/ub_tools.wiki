@@ -114,5 +114,18 @@ Cronjobs aktivieren
     0 7 1 * * root /usr/bin/rsnapshot monthly
 
 
-## Backup Server 
+## Backupstrategie Laptops
+
+Da das exportieren des gluster-Volumes als NFS-Laufwerk ohne Einrichtung einer Kerberos-Infrastruktur zu Sicherheitsproblemen führt, erfolgt der Zugriff über sshfs. Dieses kann mittels
+
+     $USERNAME@ptah.ub.uni-tuebingen.de:/mnt/glusterbackup/$MACHINEDIR       /mnt/backup  fuse.sshfs  noauto,_netdev,identityfile=/home/$USERNAME/.ssh/id_rsa,default_permissions 
+
+
+regulär als root gemounted werden
+
+...
+
+
+
+ 
 
