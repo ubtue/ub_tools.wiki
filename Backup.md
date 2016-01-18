@@ -121,9 +121,52 @@ Da das exportieren des gluster-Volumes als NFS-Laufwerk ohne Einrichtung einer K
      $USERNAME@ptah.ub.uni-tuebingen.de:/mnt/glusterbackup/$MACHINEDIR       /mnt/backup  fuse.sshfs  noauto,_netdev,identityfile=/home/$USERNAME/.ssh/id_rsa,default_permissions 
 
 
-regulär als root gemounted werden
+in `fstab` regulär als root gemounted werden.
 
-...
+Um keine Probleme mit Dateien von root zu haben, wird ein kryptographischer Container als Datei angelegt, dieser mittels LUKS geöffnet ein eigenes Dateisystem angelegt.
+
+Zuächst kann durch den wiederholten Aufruf von
+ 
+        time openssl enc -aes-256-ctr -pass pass:"$(dd if=/dev/urandom bs=128 count=1 2>/dev/null | base64)" -nosalt < /dev/zero | pv -s 20G -S >> backup_hostname.img
+
+eine randomisierte Datei angelegt werden. Aus Performancegründen sollte dies direkt auf einem der beiden Server geschehen. 
+
+Diese Datei kann dann nach Einbidung als Loopbackdevice 
+
+   losetup /dev/loop0 backup_hostname.img
+
+Formatieren
+
+    cryptsetup luksFormat /dev/loop0
+
+    cryptsetup luksOpen /dev/loop0 backup_hostname
+
+    mkfs -t xfs /dev/mapper/backup_hostname
+   
+    cryptSetup luksClose /dev/mapper/backup_hostname
+   
+    losetup -d /dev/loop0
+
+
+Öffnen
+
+    cryptsetup luksOpen /dev/loop0 backup_hostname
+
+    mount /dev/mapper/backup_headbanger /mnt/glusterbackup_hostname
+
+Für das eigentlich Backup kann dann ebenfalls rsnapshot verwendet werden.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
