@@ -133,7 +133,7 @@ eine randomisierte Datei angelegt werden. Aus Performancegründen sollte dies di
 
 Diese Datei kann dann nach Einbidung als Loopbackdevice 
 
-   losetup /dev/loop0 backup_hostname.img
+    losetup /dev/loop0 backup_hostname.img
 
 Formatieren
 
