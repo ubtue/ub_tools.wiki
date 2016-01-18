@@ -141,7 +141,7 @@ Formatieren
 
     cryptsetup luksOpen /dev/loop0 backup_hostname
 
-    mkfs -t xfs /dev/mapper/backup_hostname
+    mkfs -t ext4 /dev/mapper/backup_hostname
    
     cryptSetup luksClose /dev/mapper/backup_hostname
    
