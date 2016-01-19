@@ -1,6 +1,14 @@
 ## Infrastruktur 
 
-Das Backupsystem besteht aus einem GlusterFS-Volume names glusterbackup, das ein RAID-1-Netzwerkmirroring zwischen sobek und ptah darstellt. Grundlage sind eine 1 TB und eine 3 TB Platte in jedem der beiden Rechner, die per LVM zusammengefasst werden.
+Das Backupsystem besteht aus einem GlusterFS-Volume names glusterbackup, das ein RAID-1-Netzwerkmirroring zwischen sobek und ptah darstellt. Grundlage sind eine 1 TB und eine 3 TB Platte in jedem der beiden Rechner, die per LVM zusammengefasst werden. Die Kommunikation zwischen sobek und ptah erfolgt durch eine dedizierte Direktverbindung mit gesonderten Netzwerkkarten.
+
+
+### Netzwerksetup
+
+Sowohl sobek als auch path verfügen über je eine TG-3448 GB-Ethernet-Karte (Interface: enp2s0).
+Die Konfiguration erfolgt in Analogie zu `ifcfg-enp0s25` durch die neu anzulegende Datei `/etc/sysconfig/network-scripts/ifcfg-enp2s0` in für ein 192.168.0.0-Netzwerk.
+(ptah: 192.168.0.1, sobek: 192.168.0.2). 
+Das direkte Routen wird durch Eintragen des jeweils anderen Rechners in /etc/hosts erzielt, also `192.168.0.2 sobek sobek.ub.uni-tuebingen.de` auf ptah und `192.168.0.1 ptah ptah.ub.uni-tuebingen.de` auf sobek.
 
 ### LVM Setup
 
