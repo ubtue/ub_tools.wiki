@@ -98,7 +98,7 @@ auf beiden Maschinen. [Edit: Aufgrund eines Bugs funktioniert in Version 3.6.7 d
 
 Iptables:
 
-Durch iptables werden die Ports 111 (Portmapper), 24007-24047, 49152:49155 (Gluster) für alle Zugriffe außer von sobek und ptah unterdrückt.
+Durch iptables werden die Ports 111 (Portmapper), 24007-24047, 49152:49160 (Gluster) für alle Zugriffe auf der 134.2.67.* Adresse gesperrt.
 
 Zur persistenten Speicherung der Daten wurde iptables-service installiert
 und der defaultmäßig verwendete firewalld deaktiviert (vgl: https://www.thomas-krenn.com/de/wiki/Iptables_Firewall_Regeln_dauerhaft_speichern)
