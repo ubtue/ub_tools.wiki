@@ -110,10 +110,10 @@ In `etc/rsnapshot.conf` sind folgende Anpassungen notwendig:
 
 Cronjobs aktivieren
 
-    0 2 * * * root /usr/bin/rsnapshot daily 
-    0 5 * * 1 root /usr/bin/rsnapshot weekly
-    0 7 1 * * root /usr/bin/rsnapshot monthly
 
+    0 22 * * * /usr/bin/rsnapshot daily
+    0 1  * * 1 /usr/bin/rsnapshot weekly
+    0 2  1 * * /usr/bin/rsnapshot monthly
 
 ## Backupstrategie Laptops
 
