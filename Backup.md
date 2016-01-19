@@ -106,6 +106,7 @@ In `etc/rsnapshot.conf` sind folgende Anpassungen notwendig:
 
  - no_create_root einkommentieren (Verhindet Backup, falls glusterbackup nicht gemounted ist)
  - da für /dev, /proc, /sys und /mnt Rekursionen entstehen können: exclude patterns werden in `/usr/local/etc/rsnapshot_exclude_patterns` angegeben und diese muss als exclude-file angegeben werden
+ - Eintrag für Logfile einkommentieren
 
 Cronjobs aktivieren
 
