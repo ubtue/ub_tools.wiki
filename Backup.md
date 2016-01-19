@@ -84,7 +84,8 @@ Das Managementprotokoll auf SSL umstellen (http://www.gluster.org/community/docu
 
     touch /var/lib/glusterd/secure-access 
 
-auf beiden Maschinen.
+auf beiden Maschinen. [Edit: Aufgrund eines Bugs funktioniert in Version 3.6.7 das "healing" nicht, wenn secure-access existiert und `server.allow-insecure: on` nicht gesetzt ist.]
+
 
 
 Iptables:
