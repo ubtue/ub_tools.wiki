@@ -126,7 +126,7 @@ Cronjobs aktivieren
 
 ## Backupstrategie Laptops
 
-Da das exportieren des gluster-Volumes als NFS-Laufwerk ohne Einrichtung einer Kerberos-Infrastruktur zu Sicherheitsproblemen führt, erfolgt der Zugriff über sshfs. Dieses kann mittels
+Da das exportieren des gluster-Volumes als NFS-Laufwerk ohne Einrichtung einer Kerberos-Infrastruktur zu Sicherheitsproblemen führt, erfolgt der Zugriff über sshfs. Dieses kann per `apt-get install sshfs` nachinstalliert und durch
 
      $USERNAME@ptah.ub.uni-tuebingen.de:/mnt/glusterbackup/$MACHINEDIR       /mnt/backup  fuse.sshfs  noauto,_netdev,identityfile=/home/$USERNAME/.ssh/id_rsa,default_permissions 
 
