@@ -139,7 +139,7 @@ Zuächst kann durch den wiederholten Aufruf von
  
         time openssl enc -aes-256-ctr -pass pass:"$(dd if=/dev/urandom bs=128 count=1 2>/dev/null | base64)" -nosalt < /dev/zero | pv -s 20G -S >> backup_hostname.img
 
-eine randomisierte Datei angelegt werden. Aus Performancegründen sollte dies direkt auf einem der beiden Server in das Verzeichnis `/mnt/glusterbackup/$MACHINENAME` geschehen. 
+eine randomisierte Datei angelegt werden. Aus Performancegründen sollte dies direkt auf einem der beiden Server in das Verzeichnis `/mnt/glusterbackup/$MACHINENAME` geschehen. Wichtig ist, darauf zu achten, die Datei als User, nicht als root anzulegen.
 
 Diese Datei kann auf dem Laptop als Loopbackdevice eingebunden werden.
 
