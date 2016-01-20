@@ -174,6 +174,8 @@ In `/etc/rsnapshot.conf` müssen folgende Sachen angepasst werden.
 
 Die Skripte mount_hostname_backup erleichtern das einbinden und mounten des Containers. Hier sollte die Variable `BACKUP_FILE` und `BACKUP_MOUNT` angepasst werden.
 
+`rsnapshot -t daily` zeigt als Testlauf die Parameter für das intern verwendete `rsync` an.
+
 Ein Backup kann manuell als root per `rsnapshot daily` angestoßen werden.
 
 
