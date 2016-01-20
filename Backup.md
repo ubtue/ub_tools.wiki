@@ -166,7 +166,18 @@ Formatieren
 
     mount /dev/mapper/backup_hostname /mnt/glusterbackup_hostname
 
-Für das eigentlich Backup kann dann ebenfalls rsnapshot verwendet werden.
+Für das eigentlich Backup kann dann ebenfalls rsnapshot verwendet werden. Zunächst rsnapshot mit apt-get installieren. Unter ptah:/mnt/glusterbackup/backupscripts finden sich einige Skripte. rsnapshot.conf auf den lokalen Rechner nach /etc/ kopieren. rnsnapshot_exclude_patterns lokal nach /usr/local/etc kopieren.
+In /etc/rsnapshot.conf müssen folgende Sachen angepasst werden. 
+
+ - root_directory auf das Mountverzeichnis des geöffneten LUKS-Containers (oben /mnt/glusterbackup_hostname)
+ - Im Abschnitt Backup-Points das Zielverzeichnis auf $MACHINENAME
+
+
+
+
+
+
+
 
 
 
