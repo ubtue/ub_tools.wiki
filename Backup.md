@@ -139,7 +139,7 @@ Zuächst kann durch den wiederholten Aufruf von
  
         time openssl enc -aes-256-ctr -pass pass:"$(dd if=/dev/urandom bs=128 count=1 2>/dev/null | base64)" -nosalt < /dev/zero | pv -s 20G -S >> backup_hostname.img
 
-eine randomisierte Datei angelegt werden. Aus Performancegründen sollte dies direkt auf einem der beiden Server geschehen. 
+eine randomisierte Datei angelegt werden. Aus Performancegründen sollte dies direkt auf einem der beiden Server in das Verzeichnis `/mnt/glusterbackup/$MACHINENAME` geschehen. 
 
 Diese Datei kann auf dem Laptop als Loopbackdevice eingebunden werden.
 
@@ -164,7 +164,7 @@ Formatieren
 
     cryptsetup luksOpen /dev/loop0 backup_hostname
 
-    mount /dev/mapper/backup_headbanger /mnt/glusterbackup_hostname
+    mount /dev/mapper/backup_hostname /mnt/glusterbackup_hostname
 
 Für das eigentlich Backup kann dann ebenfalls rsnapshot verwendet werden.
 
