@@ -153,7 +153,7 @@ Formatieren
 
     mkfs -t ext4 /dev/mapper/backup_hostname
    
-    cryptSetup luksClose /dev/mapper/backup_hostname
+    cryptsetup luksClose /dev/mapper/backup_hostname
    
     losetup -d /dev/loop0
 
