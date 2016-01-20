@@ -174,7 +174,10 @@ In `/etc/rsnapshot.conf` müssen folgende Sachen angepasst werden.
 
 Die Skripte mount_hostname_backup erleichtern das einbinden und mounten des Containers. Hier sollte die Variable `BACKUP_FILE` und `BACKUP_MOUNT` angepasst werden.
 
-Eine mögliche crontab-Konfiguration ist folgende:
+Ein Backup kann manuell als root per `rsnapshot daily` angestoßen werden.
+
+
+Zur Automatisierung ist eine mögliche crontab-Konfiguration folgende:
 
      0 21 * * * mount -o remount,rw /mnt/glusterbackup_hostname &&/usr/bin/rsnapshot daily && mount -o remount,ro /mnt/glusterbackup_hostname
      0 23 * * 1 mount -o remount,rw /mnt/glusterbackup_hostname && /usr/bin/rsnapshot weekly && mount -o remount,ro /mnt/glusterbackup_hostname
