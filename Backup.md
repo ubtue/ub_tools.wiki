@@ -119,7 +119,6 @@ In `etc/rsnapshot.conf` sind folgende Anpassungen notwendig:
 
 Cronjobs aktivieren
 
-
     0 22 * * * /usr/bin/rsnapshot daily
     0 1  * * 1 /usr/bin/rsnapshot weekly
     0 2  1 * * /usr/bin/rsnapshot monthly
@@ -128,7 +127,7 @@ Cronjobs aktivieren
 
 Da das exportieren des gluster-Volumes als NFS-Laufwerk ohne Einrichtung einer Kerberos-Infrastruktur zu Sicherheitsproblemen führt, erfolgt der Zugriff über sshfs. Dieses kann per `apt-get install sshfs` nachinstalliert und durch
 
-     $USERNAME@ptah.ub.uni-tuebingen.de:/mnt/glusterbackup/$MACHINEDIR       /mnt/backup  fuse.sshfs  noauto,_netdev,identityfile=/home/$USERNAME/.ssh/id_rsa,default_permissions 
+     $USERNAME@ptah.ub.uni-tuebingen.de:/mnt/glusterbackup/$MACHINEDIR /mnt/backup  fuse.sshfs  noauto,_netdev,identityfile=/home/$USERNAME/.ssh/id_rsa,default_permissions 
 
 
 in `fstab` regulär als root gemounted werden.
@@ -137,42 +136,43 @@ Um keine Probleme mit Dateien von root zu haben, wird ein kryptographischer Cont
 
 Zuächst kann durch den wiederholten Aufruf von
  
-        time openssl enc -aes-256-ctr -pass pass:"$(dd if=/dev/urandom bs=128 count=1 2>/dev/null | base64)" -nosalt < /dev/zero | pv -s 20G -S >> backup_hostname.img
+        time openssl enc -aes-256-ctr -pass pass:"$(dd if=/dev/urandom bs=128 count=1 2>/dev/null | base64)" -nosalt < /dev/zero | pv -s 20G -S >> backup_$HOSTNAME.img
 
 eine randomisierte Datei angelegt werden. Aus Performancegründen sollte dies direkt auf einem der beiden Server in das Verzeichnis `/mnt/glusterbackup/$MACHINENAME` geschehen. Wichtig ist, darauf zu achten, die Datei als User, nicht als root anzulegen.
 
 Diese Datei kann auf dem Laptop als Loopbackdevice eingebunden werden.
 
-    losetup /dev/loop0 /mnt/backup/backup_hostname.img
+    losetup /dev/loop0 /mnt/backup/backup_$HOSTNAME.img
+    mkdir /mnt/glusterbackup_$HOSTNAME
 
 Formatieren
 
     cryptsetup luksFormat /dev/loop0
 
-    cryptsetup luksOpen /dev/loop0 backup_hostname
+    cryptsetup luksOpen /dev/loop0 backup_$HOSTNAME
 
-    mkfs -t ext4 /dev/mapper/backup_hostname
+    mkfs -t ext4 /dev/mapper/backup_$HOSTNAME
    
-    cryptsetup luksClose /dev/mapper/backup_hostname
+    cryptsetup luksClose /dev/mapper/backup_$HOSTNAME
    
     losetup -d /dev/loop0
 
 
 Öffnen
     
-    losetup /dev/loop0 backup_hostname.img
+    losetup /dev/loop0 backup_$HOSTNAME.img
 
-    cryptsetup luksOpen /dev/loop0 backup_hostname
+    cryptsetup luksOpen /dev/loop0 backup_$HOSTNAME
 
-    mount /dev/mapper/backup_hostname /mnt/glusterbackup_hostname
+    mount /dev/mapper/backup_hostname /mnt/glusterbackup_$HOSTNAME
 
 Für das eigentlich Backup kann dann ebenfalls rsnapshot verwendet werden. Zunächst rsnapshot mit apt-get installieren. Unter `ptah:/mnt/glusterbackup/backupscripts` finden sich einige Skripte. rsnapshot.conf auf den lokalen Rechner nach `/etc/` kopieren. rnsnapshot_exclude_patterns lokal nach /usr/local/etc kopieren.
 In `/etc/rsnapshot.conf` müssen folgende Sachen angepasst werden. 
 
- - `root_directory` auf das Mountverzeichnis des geöffneten LUKS-Containers (oben `/mnt/glusterbackup_hostname`)
+ - `root_directory` auf das Mountverzeichnis des geöffneten LUKS-Containers (oben `/mnt/glusterbackup_$HOSTNAME`)
  - Im Abschnitt Backup-Points das Zielverzeichnis auf $MACHINENAME
 
-Die Skripte mount_hostname_backup erleichtern das einbinden und mounten des Containers. Hier sollte die Variable `BACKUP_FILE` und `BACKUP_MOUNT` angepasst werden.
+Die Skripte mount_$HOSTNAME_backup erleichtern das Einbinden und Mounten des Containers. Hier sollte die Variable `BACKUP_FILE` und `BACKUP_MOUNT` angepasst werden.
 
 `rsnapshot -t daily` zeigt als Testlauf die Parameter für das intern verwendete `rsync` an.
 
@@ -181,9 +181,9 @@ Ein Backup kann manuell als root per `rsnapshot daily` angestoßen werden.
 
 Zur Automatisierung ist eine mögliche crontab-Konfiguration folgende:
 
-     0 21 * * * mount -o remount,rw /mnt/glusterbackup_hostname &&/usr/bin/rsnapshot daily && mount -o remount,ro /mnt/glusterbackup_hostname
-     0 23 * * 1 mount -o remount,rw /mnt/glusterbackup_hostname && /usr/bin/rsnapshot weekly && mount -o remount,ro /mnt/glusterbackup_hostname
-     0 1  1 * * mount -o remount,rw /mnt/glusterbackup_hostname && /usr/bin/rsnapshot monthly &&  mount -o remount,ro /mnt/glusterbackup_hostname
+     0 21 * * * mount -o remount,rw /mnt/glusterbackup_$HOSTNAME &&/usr/bin/rsnapshot daily && mount -o remount,ro /mnt/glusterbackup_$HOSTNAME
+     0 23 * * 1 mount -o remount,rw /mnt/glusterbackup_$HOSTNAME && /usr/bin/rsnapshot weekly && mount -o remount,ro /mnt/glusterbackup_$HOSTNAME
+     0 1  1 * * mount -o remount,rw /mnt/glusterbackup_$HOSTNAME && /usr/bin/rsnapshot monthly &&  mount -o remount,ro /mnt/glusterbackup_$HOSTNAME
 
 
 
