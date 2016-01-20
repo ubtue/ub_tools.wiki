@@ -181,7 +181,7 @@ Zur Automatisierung ist eine mögliche crontab-Konfiguration folgende:
 
      0 21 * * * mount -o remount,rw /mnt/glusterbackup_hostname &&/usr/bin/rsnapshot daily && mount -o remount,ro /mnt/glusterbackup_hostname
      0 23 * * 1 mount -o remount,rw /mnt/glusterbackup_hostname && /usr/bin/rsnapshot weekly && mount -o remount,ro /mnt/glusterbackup_hostname
-     0 1  1 * * /mount -o remount,rw /mnt/glusterbackup_hostname && usr/bin/rsnapshot monthly &&  mount -o remount,ro /mnt/glusterbackup_hostname
+     0 1  1 * * mount -o remount,rw /mnt/glusterbackup_hostname && /usr/bin/rsnapshot monthly &&  mount -o remount,ro /mnt/glusterbackup_hostname
 
 
 
