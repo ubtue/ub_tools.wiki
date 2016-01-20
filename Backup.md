@@ -169,10 +169,10 @@ Formatieren
 Für das eigentlich Backup kann dann ebenfalls rsnapshot verwendet werden. Zunächst rsnapshot mit apt-get installieren. Unter `ptah:/mnt/glusterbackup/backupscripts` finden sich einige Skripte. rsnapshot.conf auf den lokalen Rechner nach `/etc/` kopieren. rnsnapshot_exclude_patterns lokal nach /usr/local/etc kopieren.
 In `/etc/rsnapshot.conf` müssen folgende Sachen angepasst werden. 
 
- - root_directory auf das Mountverzeichnis des geöffneten LUKS-Containers (oben /mnt/glusterbackup_hostname)
+ - `root_directory` auf das Mountverzeichnis des geöffneten LUKS-Containers (oben `/mnt/glusterbackup_hostname`)
  - Im Abschnitt Backup-Points das Zielverzeichnis auf $MACHINENAME
 
-Die Skripte mount_hostname_backup erleichtern das einbinden und mounten des Containers. Hier sollte die Variable BACKUP_FILE und BACKUP_MOUNT angepasst werden.
+Die Skripte mount_hostname_backup erleichtern das einbinden und mounten des Containers. Hier sollte die Variable `BACKUP_FILE` und `BACKUP_MOUNT` angepasst werden.
 
 Eine mögliche crontab-Konfiguration ist folgende:
 
