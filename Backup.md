@@ -164,7 +164,7 @@ Formatieren
 
     cryptsetup luksOpen /dev/loop0 backup_$HOSTNAME
 
-    mount /dev/mapper/backup_hostname /mnt/glusterbackup_$HOSTNAME
+    mount /dev/mapper/backup_$HOSTNAME /mnt/glusterbackup_$HOSTNAME
 
 Für das eigentlich Backup kann dann ebenfalls rsnapshot verwendet werden. Zunächst rsnapshot mit apt-get installieren. Unter `ptah:/mnt/glusterbackup/backupscripts` finden sich einige Skripte. rsnapshot.conf auf den lokalen Rechner nach `/etc/` kopieren. rnsnapshot_exclude_patterns lokal nach /usr/local/etc kopieren.
 In `/etc/rsnapshot.conf` müssen folgende Sachen angepasst werden. 
