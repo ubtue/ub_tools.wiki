@@ -8,7 +8,7 @@
     cd /etc/yum.repos.d/
     wget http://download.opensuse.org/repositories/security:shibboleth/CentOS_7/security:shibboleth.repo
     yum -y install curl-openssl
-    yum -y install clang file-devel pcre-devel openssl-devel kyotocabinet-devel tokyocabinet-devel poppler-utils libwebp mariadb-devel.x86_64 libxml2-devel.x86_64 libcurl-openssl-devel.x86_64 ant lz4
+    yum -y install gcc-c++ clang file-devel pcre-devel openssl-devel kyotocabinet-devel tokyocabinet-devel poppler-utils libwebp mariadb-devel.x86_64 libxml2-devel.x86_64 libcurl-openssl-devel.x86_64 ant lz4
     yum -y install /mnt/ZE020150/IT-Abteilung/02_Projekte/11_KrimDok_neu/05_Pakete/*.rpm
     ln -s /usr/share/tessdata/deu.traineddata /usr/share/tesseract/tessdata/deu.traineddata
 
