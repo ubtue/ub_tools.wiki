@@ -1,7 +1,7 @@
 
     apt-get update
     apt-get -y install clang
-    apt-get -y install git apache2 mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk
+    apt-get -y install git apache2 mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk libtar-dev
     a2enmod rewrite
     php5enmod mcrypt
     /etc/init.d/apache2 restart
