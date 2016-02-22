@@ -94,7 +94,7 @@ Das Managementprotokoll auf SSL umstellen (http://www.gluster.org/community/docu
 
 auf beiden Maschinen. [Edit: Aufgrund eines Bugs funktioniert in Version 3.6.7 das "healing" nicht, wenn secure-access existiert und `server.allow-insecure: on` nicht gesetzt ist.]
 
-
+[Edit: Wegen der direkten physischen Verbindung zwischen sobek und ptah und Problemen im Zusammenspiel zwischen glusterfs und SSL wurde der SSL modus deaktiviert (20.2.16)]
 
 Iptables:
 
