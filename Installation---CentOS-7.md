@@ -10,7 +10,7 @@
     yum -y install curl-openssl mutt golang
     yum -y install clang gcc-c++.x86_64 file-devel pcre-devel openssl-devel kyotocabinet-devel tokyocabinet-devel poppler-utils libwebp mariadb-devel.x86_64 libxml2-devel.x86_64 libcurl-openssl-devel.x86_64 ant lz4 unzip libarchive-devel
 
-    Create the following entry in '/etc/fstab':
+    Create the following entry in `/etc/fstab`:
     //sn00.zdv.uni-tuebingen.de/ZE020150 /mnt/ZE020150 cifs credentials=/root/.smbcredentials,workgroup=uni-tuebingen.de,uid=root,gid=root,auto 0 0
     Now create `/root/.smbcredentials` with the following entries:
     username=qubob16
