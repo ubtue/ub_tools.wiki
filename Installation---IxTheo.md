@@ -3,6 +3,9 @@ Es gibt schon Konfigurationen für bestimmte Server und Workstations:
 
 - local, für Workstation
 - ptah
+- sobek
+- ub15 a.k.a. krimdok
+- ub16 a.k.a. ixtheo
 
 Sollte keine passende Konfiguration existieren, muss diese erst [erstellt werden](https://github.com/ubtue/ub_tools/wiki/Installation---Konfigurationen-erstellen).
 
