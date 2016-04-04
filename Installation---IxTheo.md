@@ -16,7 +16,7 @@ Sollte SSL unterstützt werden, so müssen vor der Installation von IxTheo die Z
 
 Für die Installation muss die CONFIG-Variable belegt werden:
 
-    CONFIG=local|ptah # Bitte eins wählen!
+    CONFIG=local|ptah|ub16 # Bitte eins wählen!
 
 Folgender Befehl führt die Installation aus. Sollte ein Fehler auftreten, kann, nach Behebung der Ursache, der Befehl wiederholt werden.
 
