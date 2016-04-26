@@ -10,6 +10,8 @@
  * we prefer carefully named entities to comments; clearly this is not always sufficient so please use
    your best judgement
  * we try to create the cleanest/clearest code possible; readability is just as important as correctness!
+ * if you are unsure about how to format a particular construct and can find no consistent examples in the
+   code base, please discuss it with a colleage (This can be in the form of a code review, if you wish.)
 
 # Language-specific Rules
 
@@ -18,3 +20,9 @@ It seems that there is an inoffical, but widely adhered to, standard.  We strive
 
 ## C++
 Here we use a code-formatter with the following settings (PLEASE FILL THIS IN)
+
+## Python
+Nothing beyond the General Rules for now.
+
+## Shell/Bash
+We follow the General Rules.  If you are unsure about how to format a particular construct, please have a look at other shell scripts.
