@@ -17,4 +17,4 @@
 It seems that there is an inoffical, but widely adhered to, standard.  We strive to follow this standard as long as it doesn't conflict with the General Rules
 
 ## C++
-Here we use a code-formatter with the following settings (PLEASE FILL this IN)
+Here we use a code-formatter with the following settings (PLEASE FILL THIS IN)
