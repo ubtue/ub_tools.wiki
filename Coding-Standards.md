@@ -1,4 +1,4 @@
-* General Rules
+# General Rules
 
  * format code like the rest of the code base; if there is a conflict between the file you're
    editing and the rest of the code base ideally reformat the file.  If that is not easily possible, just
@@ -11,10 +11,10 @@
    your best judgement
  * we try to create the cleanest/clearest code possible; readability is just as important as correctness!
 
-* Language-specific Rules
+# Language-specific Rules
 
-** Java
+## Java
 It seems that there is an inoffical, but widely adhered to, standard.  We strive to follow this standard as long as it doesn't conflict with the General Rules
 
-** C++
+## C++
 Here we use a code-formatter with the following settings (PLEASE FILL this IN)
