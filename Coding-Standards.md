@@ -6,6 +6,7 @@
  * indentation: we generally indent by 4 spaces per nesting level; tabs should never be used
  * line-length: our lines, irrespective of the language we are using, can be up to 160 characters long;
    we try to get by with less
+ * two empty lines between functions, class declarations, import sections or anything else at file scope
  * please do not comment out code
  * we prefer carefully named entities to comments; clearly this is not always sufficient so please use
    your best judgement
