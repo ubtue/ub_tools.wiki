@@ -8,7 +8,7 @@
     cd /etc/yum.repos.d/
     wget http://download.opensuse.org/repositories/security:shibboleth/CentOS_7/security:shibboleth.repo
     yum -y install curl-openssl mutt golang
-    yum -y install clang gcc-c++.x86_64 file-devel pcre-devel openssl-devel kyotocabinet-devel tokyocabinet-devel poppler-utils libwebp mariadb-devel.x86_64 libxml2-devel.x86_64 libcurl-openssl-devel.x86_64 ant lz4 unzip libarchive-devel
+    yum -y install clang gcc-c++.x86_64 file-devel pcre-devel openssl-devel kyotocabinet-devel tokyocabinet-devel poppler-utils libwebp mariadb-devel.x86_64 libxml2-devel.x86_64 libcurl-openssl-devel.x86_64 ant lz4 unzip libarchive-devel boost-devel
 
 Create the following entry in `/etc/fstab`:
 
