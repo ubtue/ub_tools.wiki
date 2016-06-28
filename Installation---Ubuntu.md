@@ -7,6 +7,6 @@
     /etc/init.d/apache2 restart
 
     # for ub_tools
-    apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev mutt libxml2-dev libmariadbclient-dev libcurl4-openssl-dev ant libtokyocabinet-dev liblz4-tool libarchive-dev
+    apt-get -y install libmagic-dev libpcre3-dev libssl-dev libkyotocabinet-dev mutt libxml2-dev libmariadbclient-dev libcurl4-openssl-dev ant libtokyocabinet-dev liblz4-tool libarchive-dev libboost-all-dev
 
 MySQL muss über `mysql_secure_installation` konfiguriert werden.
