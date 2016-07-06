@@ -32,7 +32,8 @@ oder Upstart:
 
     service vufind start
 
-Von Hand muss auch `books_of_the_bible_to_code.map` installiert werden. Es liegt im Abteilungsunterverzeichnis im Netwerklaufwerk und zwar unter `/mnt/ZE020150/IT-Abteilung/02_Projekte/08_iXTheo_2_0/04_Konfigurationen/`.  Es muss nach `/var/lib/tuelib/bibleRef/` kopiert werden "vufind:vufind" gehören und auf read-only gesetzt sein. 
+Von Hand muss auch `books_of_the_bible_to_code.map` installiert werden. Es liegt im Abteilungsunterverzeichnis im Netwerklaufwerk und zwar unter `/mnt/ZE020150/IT-Abteilung/02_Projekte/08_iXTheo_2_0/04_Konfigurationen/`.  Es muss nach `/var/lib/tuelib/bibleRef/` kopiert werden "vufind:vufind" gehören und auf read-only gesetzt sein.
+Desweiteren muss `/mnt/ZE020150/IT-Abteilung/02_Projekte/08_iXTheo_2_0/04_Konfigurationen/` nach `/var/lib/tuelib/` kopiert werden damit das `new_journal_alert` Tool darauf zugreifen kann.
 
 Nach funktionierender Installation kann aufgeräumt werden:
 
