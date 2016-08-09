@@ -1,6 +1,6 @@
     add-apt-repository ppa:ubuntu-lxc/lxd-stable # Needed to get a recent version of Go.
     apt-get update
-    apt-get -y install clang golang
+    apt-get -y install clang golang wget
     apt-get -y install git apache2 mysql-server php5 php5-dev php-pear php5-json php5-ldap php5-mcrypt php5-mysql php5-xsl php5-intl php5-gd default-jdk 
     a2enmod rewrite
     php5enmod mcrypt
