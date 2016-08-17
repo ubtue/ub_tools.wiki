@@ -10,17 +10,6 @@
     yum -y install curl-openssl mutt golang lsof
     yum -y install clang gcc-c++.x86_64 file-devel pcre-devel openssl-devel kyotocabinet-devel tokyocabinet-devel poppler-utils libwebp mariadb-devel.x86_64 libxml2-devel.x86_64 libcurl-openssl-devel.x86_64 ant lz4 unzip libarchive-devel boost-devel
 
-Create the following entry in `/etc/fstab`:
-
-    //sn00.zdv.uni-tuebingen.de/ZE020150 /mnt/ZE020150 cifs credentials=/root/.smbcredentials,workgroup=uni-tuebingen.de,uid=root,gid=root,auto 0 0
-
-Now create `/root/.smbcredentials` with the following entries:
-
-    username=qubob16
-    password=PASSWORD_OF_QUBOB16
-
-Now execute `mkdir /mnt/ZE020150 && mount /mnt/ZE020150`.
-
     yum -y install /mnt/ZE020150/IT-Abteilung/02_Projekte/11_KrimDok_neu/05_Pakete/*.rpm
     ln -s /usr/share/tessdata/deu.traineddata /usr/share/tesseract/tessdata/deu.traineddata
 
