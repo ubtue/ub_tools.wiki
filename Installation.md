@@ -20,7 +20,7 @@ Zuletzt müssen alle Tools noch gebaut und in IxTheo oder KrimDok installiert we
 
     cd /usr/local/ub_tools
     make
-    make root_install
+    make install
 
 Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](https://github.com/ubtue/KrimDok/wiki/Automatisierte-Daten-Updates-vom-BSZ).
 
