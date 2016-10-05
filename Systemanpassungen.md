@@ -1,0 +1,6 @@
+# Anpassungen Mail-Forwarding
+Auf den Servern sollte eine Weiterleitung für root eingerichtet werden.
+Für postfix muss dafür in /etc/aliases eine Forwarding-Regel wie 
+`root:           ixtheo-team@ub.uni-tuebingen.de`
+hinzugefügt und die postfix Alias-DB mit `postalias /etc/aliases` aktualisiert werden.
+
