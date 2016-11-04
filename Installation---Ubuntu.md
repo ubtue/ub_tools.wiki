@@ -6,3 +6,6 @@
     phpenmod mcrypt
     /etc/init.d/apache2 restart
     mysql_secure_installation #MySQL muss konfiguriert werden.
+
+[[Installation   IxTheo]]
+[[Installation   KrimDok]]
