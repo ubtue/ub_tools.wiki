@@ -17,3 +17,8 @@ Sollte es Probleme mit `php-mcrypt` geben, so gibt es [hier eine Anleitung](http
 Es muss sichergestellt werden, dass das Modul `rewrite_module` aktiv ist (kein `#` am Anfang der Zeile):
 
     cat /etc/httpd/conf.modules.d/* | grep rewrite_module
+
+
+[[Installation   IxTheo]]
+
+[[Installation   KrimDok]]
