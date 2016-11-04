@@ -8,4 +8,5 @@
     mysql_secure_installation #MySQL muss konfiguriert werden.
 
 [[Installation   IxTheo]]
+
 [[Installation   KrimDok]]
