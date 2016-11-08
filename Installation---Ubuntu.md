@@ -1,3 +1,5 @@
+**!!! BAUSTELLE !!!**
+
     add-apt-repository ppa:ubuntu-lxc/lxd-stable # Needed to get a recent version of Go.
     apt-get update
     apt-get -y install clang golang wget curl
