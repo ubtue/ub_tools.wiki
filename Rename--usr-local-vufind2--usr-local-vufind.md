@@ -5,7 +5,7 @@
 * pull in ub_tools and make install
 * edit and source /etc/profile.d/vufind.sh (make sure that no vufind2.sh exists anymore)
 * edit /etc/systemd/system/multi-user.target.wants/vufind.service
-(* check/fix symlinks in /var/lib/tuelib)
+* (check/fix symlinks in /var/lib/tuelib)
 * grep vufind2 in /etc/selinux/targeted/contexts/files/file_contexts.local and use semanage to set the new policies and to delete the existing policies
 * edit crontab
 * reboot the system
