@@ -8,5 +8,23 @@
 * edit and source /etc/profile.d/vufind.sh (make sure that no vufind2.sh exists anymore)
 * edit /etc/systemd/system/multi-user.target.wants/vufind.service
 * (check/fix symlinks in /var/lib/tuelib)
-* grep vufind2 in /etc/selinux/targeted/contexts/files/file_contexts.local and use semanage to set the new policies and to delete the existing policies
+* grep vufind2 in /etc/selinux/targeted/contexts/files/file_contexts.local and use semanage to set the new policies and to delete the existing policies (use attached script)
 * reboot the system
+
+
+<code>#!/bin/bash
+while IFS= read -r raw_line
+do
+    line="$(echo "$raw_line" |  tr -s ' ')"
+    if [[ "${line:0:1}" == "#" || ${#line} == 0 ]]; then
+        continue
+    fi
+    type=$(echo "$(echo $line | cut -d' ' -f2)" | cut -d: -f3)
+    old_file_pattern=$(echo $line | cut -d' ' -f1)
+    if [[ $old_file_pattern =~ /usr/local/vufind2 ]]; then
+        new_file_pattern=$(echo "${old_file_pattern}" | sed s@/usr/local/vufind2@/usr/local/vufind@)
+        semanage fcontext -a -t "${type}" "${new_file_pattern}"
+        semanage fcontext -d "${old_file_pattern}"
+    fi
+done < /etc/selinux/targeted/contexts/files/file_contexts.local
+</code>
