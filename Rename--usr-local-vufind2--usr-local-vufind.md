@@ -6,4 +6,5 @@
 * grep vufind2 in /etc/selinux/targeted/contexts/files/file_contexts.local and use semanage to set the new policies and to delete the existing policies
 * edit crontab
 * edit /etc/systemd/system/multi-user.target.once/vufind.service
+* fix symlinks in /var/lib/tuelib
 * reboot the system
