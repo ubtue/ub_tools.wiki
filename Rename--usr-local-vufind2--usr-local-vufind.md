@@ -11,8 +11,8 @@
 * grep vufind2 in /etc/selinux/targeted/contexts/files/file_contexts.local and use semanage to set the new policies and to delete the existing policies (use attached script)
 * reboot the system
 
-
-<code>#!/bin/bash
+``````cat edit_selinux.sh 
+#!/bin/bash
 while IFS= read -r raw_line
 do
     line="$(echo "$raw_line" |  tr -s ' ')"
@@ -27,4 +27,4 @@ do
         semanage fcontext -d "${old_file_pattern}"
     fi
 done < /etc/selinux/targeted/contexts/files/file_contexts.local
-</code>
+``````
