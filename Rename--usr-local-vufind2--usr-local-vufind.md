@@ -10,7 +10,7 @@
 * check/fix symlinks (e.g. use "find . -type l -ilname "\*vufind2\*" in dir + all subdirs
   * /var/lib/tuelib
   * /etc/httpd
-  * /usr/local/vufind
+  * (also check /usr/local/vufind for safety)
 * grep vufind2 in /etc/selinux/targeted/contexts/files/file_contexts.local and use semanage to set the new policies and to delete the existing policies (use attached script)
 * reboot the system
 
