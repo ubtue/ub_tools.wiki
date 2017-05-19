@@ -7,7 +7,7 @@
 * pull in ub_tools and make install
 * edit and source /etc/profile.d/vufind.sh (make sure that no vufind2.sh exists anymore)
 * edit /etc/systemd/system/multi-user.target.wants/vufind.service
-* check/fix symlinks (e.g. use "find . -type l -ilname "*vufind2*" in dir + all subdirs
+* check/fix symlinks (e.g. use "find . -type l -ilname "\*vufind2\*" in dir + all subdirs
   * /var/lib/tuelib
   * /etc/httpd
   * /usr/local/vufind
