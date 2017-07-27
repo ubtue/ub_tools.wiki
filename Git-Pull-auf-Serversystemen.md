@@ -1,6 +1,7 @@
 /usr/local/ub_tools:
 * git pull
 * make install
+
 /usr/local/vufind:
 * git pull
 * git submodule update
