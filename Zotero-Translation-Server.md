@@ -6,8 +6,7 @@ derzeit auf ub28/CentOS
 root für freigeschaltete user möglich über: sudo su -
 KEIN Backup - dies müsste bei Bedarf separat beim ZDV angefordert werden. Allerdings haben wir bisher darauf verzichtet, da der Server bei Bedarf auch schnell wieder aufgesetzt ist.
 
-Der ZTS läuft in einem docker-container, daher muss zunächst Docker installiert werden.
-Docker hat ein eigenes Web-Repository für Pakete und installiert / verwaltet den ZTS selbständig, sofern er mit den richtigen Parametern gestartet wird.
+Der ZTS läuft in einem docker-container. Docker hat ein eigenes Web-Repository für Pakete und installiert / verwaltet den ZTS selbständig, sofern er mit den richtigen Parametern gestartet wird. Daher muss der ZTS nicht separat installiert werden.
 
 `yum install docker`
 
