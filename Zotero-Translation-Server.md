@@ -12,7 +12,7 @@ Der ZTS läuft in einem docker-container, daher wurde zunächst Docker installie
 
 Der ZTS wurde in systemd registriert.
 
-Folgende Datei wurde angelegt unter `/etc/systemd/system/zotero.service`:
+`/etc/systemd/system/zotero.service` anlegen mit folgendem Inhalt:
 
     [Unit]
     Description=Zotero Translation Server
@@ -26,3 +26,6 @@ Folgende Datei wurde angelegt unter `/etc/systemd/system/zotero.service`:
     
     [Install]
     WantedBy=multi-user.target
+
+Und dann:
+`systemctl enable zotero`
