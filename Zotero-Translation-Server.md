@@ -1,4 +1,4 @@
-# Zotero Translation Server (kurz ZTS)
+# Zotero Translation Server (ZTS)
 
 siehe auch: https://github.com/zotero/translation-server
 
