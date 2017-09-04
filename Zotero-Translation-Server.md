@@ -27,7 +27,4 @@ Der ZTS wurde in systemd registriert.
     [Install]
     WantedBy=multi-user.target
 
-Und dann:
-`systemctl enable zotero`
-
-Somit wird in `/etc/systemd/system/multi-user.target.wants` ein symlink auf die o.g. Datei angelegt.
+Und dann: `systemctl enable zotero`. Dieser Befehl legt in `/etc/systemd/system/multi-user.target.wants` ein symlink auf die o.g. Datei an.
