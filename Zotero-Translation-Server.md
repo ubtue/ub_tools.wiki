@@ -1,8 +1,13 @@
+# Zotero Translation Server (kurz ZTS)
+
 siehe auch: https://github.com/zotero/translation-server
 
 derzeit auf ub28/CentOS
 root für freigeschaltete user möglich über: sudo su -
 KEIN Backup - dies müsste bei Bedarf separat beim ZDV angefordert werden. Allerdings haben wir bisher darauf verzichtet, da der Server bei Bedarf auch schnell wieder aufgesetzt ist.
+
+Der ZTS läuft in einem docker-container, daher wurde zunächst Docker installiert.
+`yum install docker`
 
 
 
