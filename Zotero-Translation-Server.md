@@ -28,3 +28,5 @@ Der ZTS wurde in systemd registriert.
     WantedBy=multi-user.target
 
 Und dann: `systemctl enable zotero`. Dieser Befehl legt in `/etc/systemd/system/multi-user.target.wants` ein symlink auf die o.g. Datei an.
+
+Der Dienst kann dann mittels `systemctl start zotero gestartet` werden bzw. wird beim neu booten der Maschine auch automatisch gestartet.
