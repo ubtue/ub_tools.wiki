@@ -31,3 +31,5 @@ Dazu erstellt man die Datei `/etc/systemd/system/zotero.service` mit folgendem I
 Im Anschluss führt man `systemctl enable zotero` aus. Dieser Befehl legt in `/etc/systemd/system/multi-user.target.wants` ein symlink auf die o.g. Datei an.
 
 Der Dienst kann dann mittels `systemctl start zotero` gestartet werden bzw. wird beim neu booten der Maschine auch automatisch gestartet. 
+
+Hinweis: Durch den Startparameter --rm initialisiert Docker bei jedem Start den container neu. Somit werden also auch updates für den ZTS automatisch installiert.
