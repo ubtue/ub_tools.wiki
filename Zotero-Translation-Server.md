@@ -7,8 +7,22 @@ root für freigeschaltete user möglich über: sudo su -
 KEIN Backup - dies müsste bei Bedarf separat beim ZDV angefordert werden. Allerdings haben wir bisher darauf verzichtet, da der Server bei Bedarf auch schnell wieder aufgesetzt ist.
 
 Der ZTS läuft in einem docker-container, daher wurde zunächst Docker installiert.
+
 `yum install docker`
 
+Der ZTS wurde in systemd registriert.
 
+/etc/systemd/system/zotero.service
 
+[Unit]
+Description=Zotero Translation Server
+Documentation=https://github.com/zotero/translation-server
+After=docker.service
+Requires=docker.service
 
+[Service]
+Type=simple
+ExecStart=/usr/bin/docker run --rm -p 1969:1969 zotero/translation-server
+
+[Install]
+WantedBy=multi-user.target
