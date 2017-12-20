@@ -15,6 +15,19 @@ Das Skript kann z.B. einzeln per curl heruntergeladen und in /tmp ausgeführt we
 
 Alle Parameter werden ans ub_tools Installationsprogramm weitergegeben. Man kann also auch Zusatzparameter wie z.B. `--omit-cronjobs` übergeben um zu verhindern, dass cronjobs eingerichtet werden (z.B. für Entwicklungssysteme). 
 
+Siehe auch: [Installer (cpp)](https://github.com/ubtue/ub_tools/blob/master/cpp/installer.cc)
+
+### Was macht der Installer?
+* Abhängigkeiten installieren (passend zum OS)
+* ub_tools herunterladen (/usr/local/ub_tools)
+* CPP-Abhängigkeiten bauen (mkdep)
+* TueFind herunterladen (/usr/local/vufind)
+* Benutzer anlegen (vufind für apache, solr für solr)
+* solr in systemd registrieren
+* IxTheo/KrimDok-spezifische Anpassungen durchführen (z.B. solr/vufind-Konfigurationsdateien anpassen, diverse Umgebungsvariablen setzen, cronjobs einrichten)
+* SELinux-Berechtigungen für verschiedene Verzeichnisse hinzufügen (z.B. vufind cache Verzeichnisse)
+* make ub_tools (dies erfolgt erst am Schluss, da Abhängigkeiten in /usr/local/vufind benötigt werden)
+
 ## Weitere manuelle Schritte
 
 Beispiele zu weiteren manuellen Schritten die nicht vom Installer durchgeführt werden, können in folgenden Dockerfiles angesehen werden:
