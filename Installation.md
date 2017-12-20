@@ -17,7 +17,8 @@ Alle Parameter werden ans ub_tools Installationsprogramm weitergegeben. Man kann
 
 Siehe auch: [Installer (cpp)](https://github.com/ubtue/ub_tools/blob/master/cpp/installer.cc)
 
-### Was macht der Installer?
+### Was passiert im Installationsprozess?
+Eine grobe Liste der Schritte die in install_ubtools.sh und installer.cc gemeinsam durchgeführt werden:
 * Abhängigkeiten installieren (passend zum OS)
 * ub_tools herunterladen (/usr/local/ub_tools)
 * CPP-Abhängigkeiten bauen (mkdep)
