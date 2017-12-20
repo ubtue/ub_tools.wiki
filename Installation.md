@@ -1,26 +1,29 @@
+## Vorbereitung
 Für die Installation muss das IT-Abteilungslaufwerk der Universitätsbibliothek Tübingen unter `/mnt/ZE020150` gemountet werden. Hier befinden sich u.a. die nötigen Konfigurationsdateien mit den Passwörtern für die Marc Pipeline.  Am Besten trägt man dazu `//sn00.zdv.uni-tuebingen.de/ZE020150 /mnt/ZE020150 cifs credentials=/root/.smbcredentials,workgroup=uni-tuebingen.de,uid=root,gid=root,auto 0 0` in `/etc/fstab` ein.  Danach muss man noch `/root/.smbcredentials` mit dem Dateimodus `0600` erzeugen.  Die `.smbcredentials`-Datei braucht zwei Einträge: `username=qubob16` und `password=??????`.
 
-## Basisinstallation
-Es gibt mehrere Abhängigkeiten, die über ein Packetmanagementsystem gelöst werden. Hiermit wird Apache2 als Webserver, ein MySQL-Server und die Programmiersprache PHP mit den nötigen Erweiterungen installiert. 
+## Hinweise zum Installationsumfang
+Für die Installation muss zunächst ub_tools als Basissystem installiert werden. Bei Bedarf kann TueFind in der entsprechenden Ausführung (IxTheo/KrimDok) gleich mit installiert werden.
+TueFind basiert auf der Open-Source-Suchmaschine VuFind. ub_tools stellt alle Werkzeuge bereit um die Aktualisierung der Bestände und einige spezielle Features von TueFind zu gewährleisten. 
 
-- [CentOS 7](https://github.com/ubtue/ub_tools/wiki/Installation---CentOS-7)
-- [Ubuntu](https://github.com/ubtue/ub_tools/wiki/Installation---Ubuntu)
+## Installation
+Zu Installation kann folgendes Skript verwendet werden:
+https://raw.githubusercontent.com/ubtue/ub_tools/master/cpp/data/installer/scripts/install_ubtools.sh
 
-## Hauptinstallation
-IxTheo und KrimDok basieren auf der Open-Source-Suchmaschine VuFind. Für den Betrieb von IxTheo oder KrimDok kommt ub_tools als Basis zum Einsatz. Diese Sammlung von Programmen stellt alle Werkzeuge bereit um die Aktualisierung der Bestände und einige spezielle Features von IxTheo und KrimDok bereit zu stellen. Bei der Installation von IxTheo oder KrimDok wird ub_tools automatisch mit installiert.
+Das Skript kann z.B. einzeln per curl heruntergeladen und in /tmp ausgeführt werden. Es ist nicht nötig, vorab bereits  ub_tools komplett herunterzuladen. Das Skript erkennt um welches Betriebssystem es sich handelt (CentOS/Ubuntu), installiert die benötigten Pakete und startet dann das ub_tools-interne Installationsprogramm.
 
-- [IxTheo](https://github.com/ubtue/ub_tools/wiki/Installation---IxTheo)
-- [KrimDok](https://github.com/ubtue/ub_tools/wiki/Installation---KrimDok)
+`/tmp/install_ubtools.sh ixtheo`
+
+Alle Parameter werden ans ub_tools Installationsprogramm weitergegeben. Man kann also auch Zusatzparameter wie z.B. `--omit-cronjobs` übergeben um zu verhindern, dass cronjobs eingerichtet werden (z.B. für Entwicklungssysteme). 
+
+## Weitere manuelle Schritte
+
+Beispiele zu weiteren manuellen Schritten die nicht vom Installer durchgeführt werden, können in folgenden Dockerfiles angesehen werden:
+* [IxTheo-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/ixtheo/Dockerfile)
+* [KrimDok-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/krimdok/Dockerfile)
 
 Unter Umständen können bei der Installation Fehler auftreten, die auf das Fehlen von Zertifikaten hinweisen. Dann müssen noch die [Zertifikate eingerichtet werden](https://github.com/ubtue/ub_tools/wiki/Zertifikate). Ein [Neustart der Applikation](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln) sollte danach genügen.
 
 Um Fehlermeldungen der Marc-Pipeline im laufenden Betrieb zu bekommen, sollten [Anpassungen an den E-Mail-Einstellungen](https://github.com/ubtue/ub_tools/wiki/Fehlerbenachrichtigung-einrichten) vorgenommen werden.
-
-Zuletzt müssen alle Tools noch gebaut und in IxTheo oder KrimDok installiert werden:
-
-    cd /usr/local/ub_tools
-    make
-    make install
 
 Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](https://github.com/ubtue/KrimDok/wiki/Automatisierte-Daten-Updates-vom-BSZ).
 
