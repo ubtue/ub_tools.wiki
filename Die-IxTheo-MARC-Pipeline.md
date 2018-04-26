@@ -20,4 +20,35 @@ Anreicherung der Normdatensätze mit Schlagwortübersetzungen
 ### Phase 5
 Kombinieren der Print- und Online-Datensätze von übergeordneten Werke
 ### Phase 6
-Normalisurgung von URLs in 855$u-Feldern
+Normalisurung von URLs in 855$u-Feldern
+### Phase 7
+Verknüpfung von übergeordneten Werken mit ihren untergeordneten Werken und markieren von Werken, die abonniert werden können.
+### Phase 8
+Extraktion von Normdatenübersetzungen
+### Phase 9
+Einfügen von Autorsynonymen aus Normdaten in Titeldatensätzen
+### Phase 10
+Kennzeichnen von Datensätzen, die Artikelsammlungen darstellen
+### Phase 11
+Anreicherung von untergeordneten Werken mit den ISSNs und ISBNs ihrer übergeordneten Werke
+### Phase 12
+Extraktion von Schlagworten aus den Titeln
+### Phase 13
+Markieren von elektronischen Datensätzen
+### Phase 14
+Anreicherung von Titelsätzen, die Bibelstellen referenzieren
+### Phase 15
+Verschieben der IxTheo-Notationen von Lokalfeldern nach 652$a
+### Phase 16
+Umbenennung der 689$A-Unterfelder in 689$q
+### Phase 17
+Anreicherung von IxTheo-Notationen mittels Abbildung von DDC- und RVK-Notationen
+### Phase 18
+Anreicherung von Titeldatensynonymen durch Normdateneinträge
+### Phase 19
+Füllen von fehlenden 773$a-Unterfeldern (Titel von übergeordneten Werken)
+### Phase 20
+Anreicherung von Titelsätzen mit Tags aus SQL-Tabellen
+### Phase 21
+Markieren von zusätzlichen RelBib-relevanten Titelsätzen
+### Phase 22
