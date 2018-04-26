@@ -52,3 +52,12 @@ Anreicherung von Titelsätzen mit Tags aus SQL-Tabellen
 ### Phase 21
 Markieren von zusätzlichen RelBib-relevanten Titelsätzen
 ### Phase 22
+Erzeugen eines einheitlichen Sortierjahres in den Titeldaten
+### Phase 23
+Anreicherung der Titelsätze mit Referenzen aus Hinweissätzen
+### Phase 24
+Markieren von Titelsätzen von Objekten, die in Tübingen verfügbar sind
+### Phase 25
+Markieren von Titelsätzen, die Kandidaten für PDA sind
+### Phase 26
+Löschen von temporären Dateien, welche in der Pipeline erzeugt wurden
