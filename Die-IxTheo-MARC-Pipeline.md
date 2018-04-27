@@ -20,7 +20,7 @@ Anreicherung der Normdatensätze mit Schlagwortübersetzungen
 ### Phase 5
 Kombinieren der Print- und Online-Datensätze von übergeordneten Werken
 ### Phase 6
-Normalisurung von URLs in 855$u-Feldern
+Normalisierung von URLs in 855$u-Feldern
 ### Phase 7
 Verknüpfung von übergeordneten Werken mit ihren untergeordneten Werken und markieren von Werken, die abonniert werden können.
 ### Phase 8
