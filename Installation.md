@@ -32,8 +32,8 @@ Eine grobe Liste der Schritte die in install_ubtools.sh und installer.cc gemeins
 ## Weitere manuelle Schritte
 
 Beispiele zu weiteren manuellen Schritten die nicht vom Installer durchgeführt werden, können in folgenden Dockerfiles angesehen werden:
-* [IxTheo-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/ixtheo/Dockerfile)
-* [KrimDok-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/krimdok/Dockerfile)
+* [IxTheo-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/ixtheo-ubuntu/Dockerfile)
+* [KrimDok-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/krimdok-ubuntu/Dockerfile)
 
 Dies umfasst z.B.:
 * Apache-Konfiguration
