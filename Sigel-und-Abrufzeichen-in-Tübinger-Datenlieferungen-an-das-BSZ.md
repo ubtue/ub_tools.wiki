@@ -5,4 +5,4 @@
 * zusätzlich zum Sigel bekommen IxTheo-Daten im Feld 935$a mtheo und KimDok-Daten mkri
 
 # Offene Fragen
- * Wo bringen wir die SSG Nummer unter um reine IxTheo-Daten von solchen zu unterscheiden, die auch für die Religionswissenschaften relevent sind unter?
+ * Wo bringen wir die SSG Nummer unter um reine IxTheo-Daten von solchen zu unterscheiden, die auch für die Religionswissenschaften relevant sind unter?
