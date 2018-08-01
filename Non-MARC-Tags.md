@@ -21,4 +21,4 @@ Tag    |Beschreibung|Inhalt
 -------|-------------|-----
 490$x  | ISSN | ISSN
 LOK    | Lokalen Datei (UB Tübingen spezifisch) | Lokalen Datensatz
-ZWE    | Kennzeichnung von zusammengefügten Datensätzen bzw. elektronischen und gedruckten Versionen | PPN Nummer der Version, die nachdem Zusammenfügen weggefallen ist
+ZWI    | Kennzeichnung von zusammengefügten Datensätzen bzw. elektronischen und gedruckten Versionen | PPN Nummer der Version, die nachdem Zusammenfügen weggefallen ist
