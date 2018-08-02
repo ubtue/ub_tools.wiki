@@ -1,4 +1,4 @@
-## Direkt vom BSZ übernommenen Tags
+## Direkt vom BSZ übernommene Tags
 
 Siehe [BSZ Wiki](https://wiki.bsz-bw.de/doku.php?id=v-team:daten:datendienste:marc21#marc_21-tabellen).
 * 029
@@ -20,5 +20,6 @@ Siehe [BSZ Wiki](https://wiki.bsz-bw.de/doku.php?id=v-team:daten:datendienste:ma
 Tag    |Beschreibung|Inhalt
 -------|-------------|-----
 490$x  | ISSN | ISSN
-LOK    | Lokalen Datei (UB Tübingen spezifisch) | Lokalen Datensatz
-ZWI    | Kennzeichnung von zusammengefügten Datensätzen bzw. elektronischen und gedruckten Versionen | PPN Nummer der Version, die nachdem Zusammenfügen weggefallen ist
+LOK    | Lokalsatz | hängt vom lokalen Tag ab, siehe erstes $0 Feld
+SIG    | Signatur | z.B. Standort / Regal in der Bibliothek
+ZWI    | "Zwitter" => Kennzeichnung von zusammengefügten Datensätzen bzw. elektronischen und gedruckten Versionen | PPN Nummer der Version, die nach dem Zusammenfügen weggefallen ist
