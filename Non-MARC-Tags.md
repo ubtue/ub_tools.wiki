@@ -20,6 +20,7 @@ Siehe [BSZ Wiki](https://wiki.bsz-bw.de/doku.php?id=v-team:daten:datendienste:ma
 Tag    |Beschreibung|Inhalt
 -------|-------------|-----
 490$x  | ISSN | ISSN
+FUL    | Interne URL zum Import der Volltexte per CGI von MySQL nach Solr | Interne URL (localhost)
 LOK    | Lokalsatz | hängt vom lokalen Tag ab, siehe erstes $0 Feld. Lokalsatz formt Gruppen je nach Institution  "Lokale Blöcke" 
 SIG    | Signatur | z.B. Standort / Regal in der Bibliothek
 ZWI    | "Zwitter" => Kennzeichnung von zusammengefügten Datensätzen bzw. elektronischen und gedruckten Versionen | PPN Nummer der Version, die nach dem Zusammenfügen weggefallen ist
