@@ -38,6 +38,9 @@ Beim Absenden des Formulars wird der Vorgang gestartet. Der Fortschritt lässt s
 
 **WICHTIG:** Der Vorgang kann je nach Verfahren und Anzahl der Unterseiten sehr lange dauern (durchaus 5-10 Minuten oder noch länger, insbesondere wenn mehrere Tests gleichzeitig laufen, siehe "Number of running processes"). Beim Schließen des Browsers bzw. Browser-Tabs läuft der Vorgang im Hintergrund dennoch weiter und kann nicht im Browser abgebrochen werden! Sollte der Server aufgrund vieler gleichzeitig laufender Prozesse nicht mehr reagieren, bitte telefonisch in der FID-Entwicklung bescheid geben. 
 
+Gefundene Fehler in generierten Daten sollten hier gesammelt werden: https://github.com/ubtue/DatenProbleme/issues
+(Für Zotero gibt es kein eigenes Label, bitte falls notwendig pro Zeitschrift ein eigenes Label anlegen).
+
 | Ergebnisfeld  |  Beschreibung  |
 |---|---|
 | Command | Kommandozeilen-Aufruf |
