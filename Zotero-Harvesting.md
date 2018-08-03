@@ -32,9 +32,9 @@ Auf diesem Tab ist "DataTables" im Einsatz. So werden die Treffer Seitenweise an
 Auf den "Try"-Tabs kann das jeweilige Verfahren zur ausgewählten Zeitschrift gestartet werden. Auf jedem Tab können nur die Zeitschriften ausgewählt werden, die fürs jeweilige Verfahren konfiguriert sind.
 Momentan können mehrere Output-Formate gewählt werden. Fürs Testing wird jedoch immer MARCXML empfohlen. Die anderen Formate sind nicht alle funktional und enthalten auch nicht alle Informationen, die wir nach dem Zotero-Download speziell in MARC21 und MARCXML hinzufügen.
 
-Beim Absenden des Formulars wird der Vorgang gestartet. Dieser kann je nach Verfahren und Anzahl der Unterseiten sehr lange dauern (durchaus 5-10 Minuten oder noch länger, insbesondere wenn mehrere Tests gleichzeitig laufen, siehe "Number of running processes"). Der Fortschritt lässt sich meist nicht im Voraus ermitteln (z.B. beim Crawling muss erst während dem Durchlauf ermittelt werden, wieviele Seiten noch erfasst werden müssen). 
+Beim Absenden des Formulars wird der Vorgang gestartet. Der Fortschritt lässt sich meist nicht im Voraus ermitteln (z.B. beim Crawling muss erst während dem Durchlauf ermittelt werden, wieviele Seiten noch erfasst werden müssen). Daher gibt es leider nur eine Anzeige der Dauer, wie lange der Vorgang bereits läuft.
 
-**WICHTIG:** Wenn ein Vorgang einmal läuft, kann dieser nicht mehr per Browser abgebrochen werden! Er läuft im Hintergrund dennoch weiter. Sollte der Server aufgrund vieler gleichzeitig laufender Prozesse nicht mehr reagieren, bitte telefonisch in der FID-Entwicklung bescheid geben. 
+**WICHTIG:** Der Vorgang kann je nach Verfahren und Anzahl der Unterseiten sehr lange dauern (durchaus 5-10 Minuten oder noch länger, insbesondere wenn mehrere Tests gleichzeitig laufen, siehe "Number of running processes"). Er läuft im Hintergrund dennoch weiter und kann nicht im Browser abgebrochen werden! Sollte der Server aufgrund vieler gleichzeitig laufender Prozesse nicht mehr reagieren, bitte telefonisch in der FID-Entwicklung bescheid geben. 
 
 | Ergebnisfeld  |  Beschreibung  |
 |---|---|
