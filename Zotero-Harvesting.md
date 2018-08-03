@@ -33,4 +33,7 @@ Auf diesem Tab ist "DataTables" im Einsatz. So werden die Treffer Seitenweise an
 ## Tab: Try Direct
 
 ## Tab: Try Crawling
-(derzeit deaktiviert)
+**Derzeit deaktiviert**
+Beim Crawling wird die Einstiegs-URL nach Hyperlinks durchsucht. Entspricht ein Hyperlink dem definierten Suchmuster, werden auch auf der verlinkten Seite nach weiteren Links und Zotero-Inhalten gesucht (bis maximal zur vorgegebenen Tiefe). 
+Manche Anbieter sind diesem Verfahren gegenüber negativ eingestellt, da dies viel Web-Traffic auf Ihrer Webseite zur Folge hat. Außerdem sperren viele Anbieter die Web-Crawler über sog. robots.txt-Dateien aus. Zudem liefern die RSS+DIRECT-Verfahren meist bessere Ergebnisse.
+Da wir noch ganz am Anfang mit dem Harvesting-Verfahren stehen, ist Crawling momentan deaktiviert und wir fokussieren uns zunächst auf die anderen Verfahren.
