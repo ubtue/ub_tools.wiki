@@ -44,8 +44,10 @@ Beim Absenden des Formulars wird der Vorgang gestartet. Dieser kann je nach Verf
 **WICHTIG:** Wenn ein Vorgang einmal läuft, kann dieser nicht mehr per Browser abgebrochen werden! Er läuft im Hintergrund dennoch weiter. Sollte der Server aufgrund vieler gleichzeitig laufender Prozesse nicht mehr reagieren, bitte telefonisch in der FID-Entwicklung bescheid geben.
 
 ### Tab: Try RSS
+Harvesting der Dokumente aus dem RSS-Feed
 
 ### Tab: Try Direct
+Direkter Download der URL mit Zotero. Falls Zotero mehrere Items auf der URL findet, werden alle heruntergeladen.
 
 ### Tab: Try Crawling
 **Derzeit deaktiviert**
