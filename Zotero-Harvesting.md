@@ -34,7 +34,7 @@ Momentan können mehrere Output-Formate gewählt werden. Fürs Testing wird jedo
 
 Beim Absenden des Formulars wird der Vorgang gestartet. Der Fortschritt lässt sich meist nicht im Voraus ermitteln (z.B. beim Crawling muss erst während dem Durchlauf ermittelt werden, wieviele Seiten noch erfasst werden müssen). Daher gibt es leider nur eine Anzeige der Dauer, wie lange der Vorgang bereits läuft.
 
-**WICHTIG:** Der Vorgang kann je nach Verfahren und Anzahl der Unterseiten sehr lange dauern (durchaus 5-10 Minuten oder noch länger, insbesondere wenn mehrere Tests gleichzeitig laufen, siehe "Number of running processes"). Er läuft im Hintergrund dennoch weiter und kann nicht im Browser abgebrochen werden! Sollte der Server aufgrund vieler gleichzeitig laufender Prozesse nicht mehr reagieren, bitte telefonisch in der FID-Entwicklung bescheid geben. 
+**WICHTIG:** Der Vorgang kann je nach Verfahren und Anzahl der Unterseiten sehr lange dauern (durchaus 5-10 Minuten oder noch länger, insbesondere wenn mehrere Tests gleichzeitig laufen, siehe "Number of running processes"). Beim Schließen des Browsers bzw. Browser-Tabs läuft der Vorgang im Hintergrund dennoch weiter und kann nicht im Browser abgebrochen werden! Sollte der Server aufgrund vieler gleichzeitig laufender Prozesse nicht mehr reagieren, bitte telefonisch in der FID-Entwicklung bescheid geben. 
 
 | Ergebnisfeld  |  Beschreibung  |
 |---|---|
