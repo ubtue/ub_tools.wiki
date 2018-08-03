@@ -28,11 +28,26 @@ Auf diesem Tab ist "DataTables" im Einsatz. So werden die Treffer Seitenweise an
 | Delivery Mode | Liefermodus. NONE = kein nächtliches Harvesting, TEST = nächtliches Harvesting + BSZ-Lieferung in die Test-Datenbank, LIVE = nächtliches Harvesting + BSZ-Lieferung in die Live-Datenbank.   |
 | Actions | Springe auf die Tabs (z.B. "Try RSS", "Try DIRECT", "Try Crawling") und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden).  |
 
-## Tab: Try RSS
+## "Try"-Tabs (Allgemein)
+Auf den "Try"-Tabs kann das jeweilige Verfahren zur ausgewählten Zeitschrift gestartet werden. Auf jedem Tab können nur die Zeitschriften ausgewählt werden, die fürs jeweilige Verfahren konfiguriert sind.
+Momentan können mehrere Output-Formate gewählt werden. Fürs Testing wird jedoch immer MARCXML empfohlen. Die anderen Formate sind nicht alle funktional und enthalten auch nicht alle Informationen, die wir nach dem Zotero-Download speziell in MARC21 und MARCXML hinzufügen.
 
-## Tab: Try Direct
+Beim Absenden des Formulars wird der Vorgang gestartet. Dieser kann je nach Verfahren und Anzahl der Unterseiten sehr lange dauern (durchaus 5-10 Minuten oder noch länger). Der Fortschritt lässt sich meist nicht im Voraus ermitteln (z.B. beim Crawling muss erst während dem Durchlauf ermittelt werden, wieviele Seiten noch erfasst werden müssen). 
 
-## Tab: Try Crawling
+| Ergebnisfeld  |  Beschreibung  |
+|---|---|
+| Command | Kommandozeilen-Aufruf |
+| Runtime | Laufzeit (zählt hoch sobald der Vorgang läuft) |
+| Download result file | Zieldatei herunterladen (erst wenn Vorgang erfolgreich abgeschlossen) |
+| CLI output | Kommandozeilen-Ausgabe |
+
+**WICHTIG:** Wenn ein Vorgang einmal läuft, kann dieser nicht mehr per Browser abgebrochen werden! Er läuft im Hintergrund dennoch weiter. Sollte der Server aufgrund vieler gleichzeitig laufender Prozesse nicht mehr reagieren, bitte telefonisch in der FID-Entwicklung bescheid geben.
+
+### Tab: Try RSS
+
+### Tab: Try Direct
+
+### Tab: Try Crawling
 **Derzeit deaktiviert**
 Beim Crawling wird die Einstiegs-URL nach Hyperlinks durchsucht. Entspricht ein Hyperlink dem definierten Suchmuster, werden auch auf der verlinkten Seite nach weiteren Links und Zotero-Inhalten gesucht (bis maximal zur vorgegebenen Tiefe). 
 Manche Anbieter sind diesem Verfahren gegenüber negativ eingestellt, da dies viel Web-Traffic auf Ihrer Webseite zur Folge hat. Außerdem sperren viele Anbieter die Web-Crawler über sog. robots.txt-Dateien aus. Zudem liefern die RSS+DIRECT-Verfahren meist bessere Ergebnisse.
