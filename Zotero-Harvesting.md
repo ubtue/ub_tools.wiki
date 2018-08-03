@@ -20,7 +20,7 @@ Auf diesem Tab ist "DataTables" im Einsatz. So werden die Treffer Seitenweise an
 | Feld  |  Beschreibung  |
 |---|---|
 | Group | Gruppe, der die Zeitschrift angehört (z.B. IxTheo oder KrimDok, in Ausnahmefällen auch der Nachname der Person die uns den Test-Case mitgeteilt hat. Sinnvoll zur Sortierung, kann sich aber auch auf den Inhalt der produzierten Daten auswirken, z.B. URL die zum PPN-Lookup für Autoren verwendet wird (**TODO: Vollständige Liste!!! Abrufzeichen usw.**) |
-| Title | Titel der Zeitschrift, hinterlegt mit einem Hyperlink zur Harvest-URL (z.B. RSS-Feed). |
+| Title | Titel der Zeitschrift, hinterlegt mit einem Hyperlink zur Einstiegs-URL (z.B. RSS-Feed). |
 | ISSN override (print) | ISSN die verwendet wird, falls beim Harvesten keine ISSN gefunden wird. |
 | ISSN override (online) | Ähnlich ISSN override (print). Hat Vorrang vor print falls vorhanden. |
 | Parent PPN override | Wird aus Zeder übernommen (EPPN falls vorhanden, sonst PPPN). |
