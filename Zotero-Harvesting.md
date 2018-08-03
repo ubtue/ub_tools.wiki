@@ -12,6 +12,16 @@ Intern erreichbar unter: https://sobek.ub.uni-tuebingen.de/cgi-bin/zotero_cgi
 ## Tab: List Journals
 Zeigt eine Liste aller erfassten Zeitschriften an. Die Liste kann nur vom Team FID-Entwicklung bearbeitet werden und wird bei Bedarf halbautomatisch aus Zeder ausgelesen.
 
+Auf diesem Tab ist "DataTables" im Einsatz. So werden die Treffer Seitenweise angezeigt (unten = Auswahl der Seite, links oben = Anzahl Elemente pro Seite, rechts oben = Volltextsuche über alle Felder). Außerdem kann nach Spalte sortiert werden. Mit Shift+Linksklick können mehrere Sortierungen miteinander kombiniert werden.
+
+| Feld  |  Beschreibung  |
+|---|---|
+| Group | Gruppe, der die Zeitschrift angehört (z.B. IxTheo oder KrimDok, in Ausnahmefällen auch der Nachname der Person die uns den Test-Case mitgeteilt hat. Sinnvoll zur Sortierung, kann sich aber auch auf den Inhalt der produzierten Daten auswirken, z.B. URL die zum PPN-Lookup für Autoren verwendet wird (**TODO: Vollständige Liste!!! Abrufzeichen usw.**) |
+| | |
+| | |
+| | |
+| | |
+
 ## Tab: Try RSS
 
 ## Tab: Try Direct
