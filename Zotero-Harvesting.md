@@ -15,7 +15,7 @@ Intern erreichbar unter: https://sobek.ub.uni-tuebingen.de/cgi-bin/zotero_cgi
 ## Tab: List Journals
 Zeigt eine Liste aller erfassten Zeitschriften an. Die Liste kann nur vom Team FID-Entwicklung bearbeitet werden und wird bei Bedarf halbautomatisch aus Zeder ausgelesen.
 
-Auf diesem Tab ist "DataTables" im Einsatz (ähnlich wie bei Zeder). So werden die Treffer Seitenweise angezeigt
+Auf diesem Tab ist "DataTables" im Einsatz (ähnlich wie bei Zeder). So werden die Treffer seitenweise angezeigt
 * unten = Auswahl der aktuellen Seite
 * links oben = Anzahl Elemente pro Seite
 * rechts oben = Volltextsuche über alle Felder
