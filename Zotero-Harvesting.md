@@ -7,7 +7,7 @@ Intern erreichbar unter: https://sobek.ub.uni-tuebingen.de/cgi-bin/zotero_cgi
 
 | Inhalt  |  Beschreibung  |
 |---|---|
-| Zotero Translation Server | Zeigt an, welcher Zotero Translation Server im Hintergrund verwendet wird. Dieser ist nicht manuell verwendbar.|
+| Zotero Translation Server | Zeigt an, welcher Zotero Translation Server im Hintergrund verwendet wird (im Normalfall immer ub28). Dieser ist nicht manuell verwendbar.|
 | Zeder | Links zu den Zeder-Instanzen von IxTheo und KrimDok. |
 | Help/Manual | Link auf diese Wiki-Seite |
 | Number of running processes | Zeigt an, wieviele Prozesse im Hintergrund laufen. Ist diese Zahl > 0, so dauern Tests länger (da z.B. mehrere Personen gleichzeitig Testläufe durchführen). |
