@@ -8,27 +8,44 @@ Die "MARC-Pipeline" ist ein Bash-Skript in welchem die BSZ-Daten verschiedene Ve
 ### Phase 1
 Hier wenden wir unsere Eigententwicklung `marc_filter` an. `marc_filter` macht hier folgendes:
 * entfernt Datensätze die "mtex" im Unterfeld 935$a enthalten
+* entfernt 856 Felder mit Selbstreferenzen (zeigen auf den IxTheo)
 * entfernt Sortierzeichen aus den Titelfeldern
 * entfernt blmsh Subject Heading Terms
-* behebt Probleme bei der Groß- bzw. Kleinschreibung von wenigen, lokalen Schlagworten
+* behebt Probleme bei der Groß- bzw. Kleinschreibung von wenigen, lokalen Schlagwörtern
+
 ### Phase 2
-Entfernen von Normdatensätzen, die nicht von unseren Titelsätzen referenziert werden.
+Umschreiben von Autoren und standartisierten Schlüsselworten in den Titledaten mit Hilfe der Normdaten
+
 ### Phase 3
-Extraktion von Übersetzungen und Erzeugung von Übersetzungsdateien für das VuFind-Interface.
+Extraktion von Schlüsselwortübersetzungen und Erzeugen von Übersetzungsdateien für das VuFind-Interface
+
 ### Phase 4
-Anreicherung der Normdatensätze mit Schlagwortübersetzungen
+Anreichern von Normdaten mit Schlüsselwortübersetzungen
+
 ### Phase 5
 Kombinieren der Print- und Online-Datensätze von übergeordneten Werken
+
 ### Phase 6
-Normalisierung von URLs in 855$u-Feldern
+Erzeugen der Key-Value-Datenbanken für die Duplikaterkennungsheuristik
+
 ### Phase 7
-Verknüpfung von übergeordneten Werken mit ihren untergeordneten Werken und markieren von Werken, die abonniert werden können.
+Querverlinkung von Print- und Online-Versionen von Zeitschriftenartikeln
+
 ### Phase 8
-Extraktion von Normdatenübersetzungen
+Normalisierung von URLs in 855$u-Feldern
+
 ### Phase 9
-Einfügen von Autorsynonymen aus Normdaten in Titeldatensätzen
+Verknüpfung von übergeordneten Werken mit ihren untergeordneten Werken und markieren von Werken, die abonniert werden können.
+
 ### Phase 10
+Extraktion von Normdatenübersetzungen
+
+### Phase 11
+Einfügen von Autorsynonymen aus Normdaten in Titeldatensätzen
+
+### Phase 12
 Kennzeichnen von Datensätzen, die Artikelsammlungen darstellen
+
 ### Phase 11
 Anreicherung von untergeordneten Werken mit den ISSNs und ISBNs ihrer übergeordneten Werke
 ### Phase 12
