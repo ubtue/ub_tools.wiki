@@ -46,35 +46,56 @@ Einfügen von Autorsynonymen aus Normdaten in Titeldatensätzen
 ### Phase 12
 Kennzeichnen von Datensätzen, die Artikelsammlungen darstellen
 
-### Phase 11
-Anreicherung von untergeordneten Werken mit den ISSNs und ISBNs ihrer übergeordneten Werke
-### Phase 12
-Extraktion von Schlagworten aus den Titeln
 ### Phase 13
-Markieren von elektronischen Datensätzen
+Anreicherung von untergeordneten Werken mit den ISSNs und ISBNs ihrer übergeordneten Werke
+
 ### Phase 14
-Anreicherung von Titelsätzen, die Bibelstellen referenzieren
+Extraktion von Schlagworten aus den Titeln
+
 ### Phase 15
-Verschieben der IxTheo-Notationen von Lokalfeldern nach 652$a
+Markieren von elektronischen Datensätzen
+
 ### Phase 16
-Umbenennung der 689$A-Unterfelder in 689$q
+Anreicherung von Titelsätzen, die Bibelstellen referenzieren
+
 ### Phase 17
-Anreicherung von IxTheo-Notationen mittels Abbildung von DDC- und RVK-Notationen
+Verschieben der IxTheo-Notationen von Lokalfeldern nach 652$a
+
 ### Phase 18
-Anreicherung von Titeldatensynonymen durch Normdateneinträge
+Umbenennung der 689$A-Unterfelder in 689$q
+
 ### Phase 19
-Füllen von fehlenden 773$a-Unterfeldern (Titel von übergeordneten Werken)
+Anreicherung von IxTheo-Notationen mittels Abbildung von DDC- und RVK-Notationen
+
 ### Phase 20
-Anreicherung von Titelsätzen mit Tags aus SQL-Tabellen
+Anreicherung von Titeldatensynonymen durch Normdateneinträge
+
 ### Phase 21
-Markieren von zusätzlichen RelBib-relevanten Titelsätzen
+Füllen von fehlenden 773$a-Unterfeldern (Titel von übergeordneten Werken)
+
 ### Phase 22
-Erzeugen eines einheitlichen Sortierjahres in den Titeldaten
+Markieren von zusätzlichen RelBib-relevanten Titelsätzen
+
 ### Phase 23
-Anreicherung der Titelsätze mit Referenzen aus Hinweissätzen
+Erzeugen eines einheitlichen Sortierjahres in den Titeldaten
+
 ### Phase 24
-Markieren von Titelsätzen von Objekten, die in Tübingen verfügbar sind
+Anreicherung der Titelsätze mit Referenzen aus Hinweissätzen
+
 ### Phase 25
-Markieren von Titelsätzen, die Kandidaten für PDA sind
+Markieren von Titelsätzen von Objekten, die in Tübingen verfügbar sind
+
 ### Phase 26
+Markieren von Datensätzen, die zu einem Subsystem gehören (aktuell nur RelBib)
+
+### Phase 27
+Markieren von Titelsätzen, die Kandidaten für PDA sind
+
+### Phase 28
+Export der Subsystem-Tags in die VuFind-SQL-Datenbank
+
+### Phase 29
+Überprüfung der Integrität der Datensätze um Bugs in der Verarbeitung in der Pipeline zu finden
+
+### Phase 30
 Löschen von temporären Dateien, welche in der Pipeline erzeugt wurden
