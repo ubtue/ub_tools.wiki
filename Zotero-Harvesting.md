@@ -25,11 +25,12 @@ Auf diesem Tab ist "DataTables" im Einsatz (ähnlich wie bei Zeder). So werden d
 |---|---|
 | Group | Gruppe, der die Zeitschrift angehört (z.B. IxTheo oder KrimDok, in Ausnahmefällen auch der Nachname der Person die uns den Test-Case mitgeteilt hat. Sinnvoll zur Sortierung, kann sich aber auch auf den Inhalt der produzierten Daten auswirken, z.B. URL die zum PPN-Lookup für Autoren verwendet wird. Was genau pro Gruppe konfiguriert ist, ist in der [Konfigurationsdatei](https://github.com/ubtue/ub_tools/blob/master/cpp/data/zts_harvester.conf) im Abschnitt GROUPS ersichtlich. |
 | Title | Titel der Zeitschrift, hinterlegt mit einem Hyperlink zur Einstiegs-URL (z.B. RSS-Feed). |
-| Parent ISSN override (print) | ISSN die verwendet wird, falls beim Harvesten keine ISSN gefunden wird. |
-| Parent ISSN override (online) | Ähnlich ISSN override (print). Hat Vorrang vor print falls vorhanden. |
-| Parent PPN override | Wird aus Zeder übernommen (EPPN falls vorhanden, sonst PPPN). |
+| ISSN (print) | ISSN die verwendet wird, falls beim Harvesten keine ISSN gefunden wird. |
+| ISSN (online) | Ähnlich ISSN override (print). Hat Vorrang vor print falls vorhanden. |
+| PPN (print) | Wird aus Zeder übernommen. |
+| PPN (online) | Wird aus Zeder übernommen. Hat Vorrang vor print falls vorhanden. |
 | Method | RSS (RSS-Feed)<br>DIRECT (Direkter Zotero-Download ohne Crawling, aber ggf. mit mehreren Treffern auf erster Ebene)<br>CRAWL (Suche nach Unterseiten + ggf. mehrere Zotero-Downloads).
-| Delivery Mode | NONE = kein nächtliches Harvesting<br>TEST = nächtliches Harvesting + BSZ-Lieferung in die Test-Datenbank<br>LIVE = nächtliches Harvesting + BSZ-Lieferung in die Live-Datenbank.   |
+| Delivery Mode | NONE = kein nächtliches Harvesting<br>TEST = nächtliches Harvesting + BSZ-Lieferung in die Test-Datenbank<br>LIVE = nächtliches Harvesting + BSZ-Lieferung in die Live-Datenbank. |
 | Actions | Springe auf die Tabs (z.B. "Try RSS", "Try Direct", "Try Crawling") und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden).  |
 | Zeder ID | Zeder ID ("Z") |
 | Zeder Comment | Zeder Kommentar ("b_zot") |
