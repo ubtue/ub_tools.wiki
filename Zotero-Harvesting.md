@@ -64,3 +64,8 @@ Direkter Download der URL mit Zotero. Falls Zotero mehrere Items auf der URL fin
 Beim Crawling wird die Einstiegs-URL nach Hyperlinks durchsucht. Entspricht ein Hyperlink dem definierten Suchmuster, werden auch auf der verlinkten Seite nach weiteren Links und Zotero-Inhalten gesucht (bis maximal zur vorgegebenen Tiefe). 
 Manche Anbieter sind diesem Verfahren gegenüber negativ eingestellt, da dies viel Web-Traffic auf Ihrer Webseite zur Folge hat. Außerdem sperren viele Anbieter die Web-Crawler über sog. robots.txt-Dateien aus. Zudem liefern die RSS+DIRECT-Verfahren meist bessere Ergebnisse.
 Da wir noch ganz am Anfang mit dem Harvesting-Verfahren stehen, ist Crawling momentan deaktiviert und wir fokussieren uns zunächst auf die anderen Verfahren.
+
+## Hinweise zu häufigen Fehlern
+### Datumsfehler
+z.B.: TimeUtil::StringToStructTm: don't know how to convert "Sun, 24 Jun 2018 19:22:50 GMT" to a Date instance!
+Hier muss von einem Entwicklerteam das passende Date/Time-Format in unserer Konfiguration hinterlegt werden. Das Problem kommt daher, dass Zotero intern kein standardisiertes Datum/Uhrzeit Format hat, und jede Seite ihr eigenes Format liefern kann. Die Info wird nicht in Zeder gepflegt und muss von Hand in unserer Konfiguration nachgetragen werden (zotero_strptime_format).
