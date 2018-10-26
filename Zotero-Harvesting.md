@@ -69,3 +69,4 @@ Da wir noch ganz am Anfang mit dem Harvesting-Verfahren stehen, ist Crawling mom
 ### Datumsfehler
 z.B.: TimeUtil::StringToStructTm: don't know how to convert "Sun, 24 Jun 2018 19:22:50 GMT" to a Date instance!
 Hier muss von einem Entwicklerteam das passende Date/Time-Format in unserer Konfiguration hinterlegt werden. Das Problem kommt daher, dass Zotero intern kein standardisiertes Datum/Uhrzeit Format hat, und jede Seite ihr eigenes Format liefern kann. Die Info wird nicht in Zeder gepflegt und muss von Hand in unserer Konfiguration nachgetragen werden (zotero_strptime_format).
+siehe auch: https://github.com/ubtue/ub_tools/blob/master/cpp/data/zts_harvester.conf
