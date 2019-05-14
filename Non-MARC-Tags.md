@@ -21,7 +21,9 @@ Tag    |Beschreibung|Inhalt
 -------|-------------|-----
 490$x  | ISSN | ISSN
 BEA    | Beacon Link | Link auf externe Resource aus einem Beacon File
+BIB    | Bible Studies | A "1" in subfield $a
 BSP    | Bundle Superior | Uplink auf ein Subskriptionspaket
+CAN    | Canon Law | A "1" in subfield $a
 FUL    | Interne URL zum Import der Volltexte per CGI von MySQL nach Solr | Interne URL (localhost)
 LOK    | Lokalsatz | hängt vom lokalen Tag ab, siehe erstes $0 Feld. Lokalsatz formt Gruppen je nach Institution  "Lokale Blöcke" 
 ORI    | "Origin", der Name der Datei aus der der Datensatz ursprünglich vom BSZ kam.
