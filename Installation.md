@@ -47,3 +47,5 @@ Um Fehlermeldungen der Marc-Pipeline im laufenden Betrieb zu bekommen, sollten [
 Für das automatische Einspielen von BSZ-Daten gibt es [hier eine Anleitung](https://github.com/ubtue/KrimDok/wiki/Automatisierte-Daten-Updates-vom-BSZ).
 
 [Für Entwickler](https://github.com/ubtue/ub_tools/wiki/F%C3%BCr-Entwickler) gibt es noch ein paar Schritte zu tun.
+
+[Für Produktivsysteme](https://github.com/ubtue/ub_tools/wiki/F%C3%BCr-Produktivsysteme) ebenfalls.
