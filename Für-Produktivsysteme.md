@@ -1,3 +1,7 @@
 Für Produktivsysteme muss sichergestellt werden, dass die Anforderungen der aktuellen Datenschutzerklärung eingehalten werden. Z.B. muss logrotate so eingerichtet werden, dass Logdaten nach spätestens 90 Tagen gelöscht werden.
 
 /etc/logrotate.d/httpd => "maxage 90" einfügen
+
+Außerdem kann es sich aus Gründen der Suchmaschinenoptimierung + Benutzerfreundlichkeit lohnen, mod_deflate zu verwenden.
+
+> AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript
