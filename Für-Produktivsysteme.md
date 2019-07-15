@@ -4,4 +4,6 @@ Für Produktivsysteme muss sichergestellt werden, dass die Anforderungen der akt
 
 Außerdem kann es sich aus Gründen der Suchmaschinenoptimierung + Benutzerfreundlichkeit lohnen, mod_deflate zu verwenden.
 
-> AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript
+> AddOutputFilterByType DEFLATE text/html text/css text/javascript text/xml application/javascript application/xml
+
+(XML für Sitemaps)
