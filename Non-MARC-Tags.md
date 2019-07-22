@@ -22,11 +22,14 @@ Tag    |Beschreibung|Inhalt
 490$x  | ISSN | ISSN
 BEA    | Beacon Link | Link auf externe Resource aus einem Beacon File
 BIB    | Bible Studies | A "1" in subfield $a
+BIR    | Bible Ranges | Kommaseparierte Bibelstellenbereiche im Format `XXXXXXXX_XXXXXXXX` in $a
 BSP    | Bundle Superior | Uplink auf ein Subskriptionspaket
+CAL    | Canon Law Ranges | Kommaseparierte Codices-Bereiche im Format `XXXXXXXXX_XXXXXXXXX` in $a
 CAN    | Canon Law | A "1" in subfield $a
 FUL    | Interne URL zum Import der Volltexte per CGI von MySQL nach Solr | Interne URL (localhost)
 LOK    | Lokalsatz | hängt vom lokalen Tag ab, siehe erstes $0 Feld. Lokalsatz formt Gruppen je nach Institution  "Lokale Blöcke" 
 OAS    | Open-Access Status | Ist ein Datensatz open-access? (Unterfeld a auf "1" gesetzt.)
 ORI    | "Origin", der Name der Datei aus der der Datensatz ursprünglich vom BSZ kam.
 SIG    | Signatur | z.B. Standort / Regal in der Bibliothek
+TIM    | Time Ranges | Kommaseparierte Zeitsuchenbereiche in $a
 ZWI    | "Zwitter" => Kennzeichnung von zusammengefügten Datensätzen bzw. elektronischen und gedruckten Versionen | PPN Nummer der Version, die nach dem Zusammenfügen weggefallen ist
