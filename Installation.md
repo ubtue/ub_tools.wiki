@@ -40,7 +40,7 @@ Dies umfasst z.B.:
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
 * VuFind-Maschinenkonfiguration (local_overrides)
 
-Je nach Betriebssystem müssen Außerdem ggf. weitere Punkte eingerichtet werden, z.B. insbesondere unter CentOS die Konfiguration der Firewall und ggf. auch von SELinux, falls dies aktiviert ist.
+Je nach Betriebssystem müssen Außerdem ggf. weitere Punkte eingerichtet werden, z.B. insbesondere unter CentOS die Konfiguration der Firewall.
 
 Unter Umständen können bei der Installation Fehler auftreten, die auf das Fehlen von Zertifikaten hinweisen. Dann müssen noch die [Zertifikate eingerichtet werden](https://github.com/ubtue/ub_tools/wiki/Zertifikate). Ein [Neustart der Applikation](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln) sollte danach genügen.
 
