@@ -43,6 +43,7 @@ Dies umfasst z.B.:
   * LimitRequestLine 65536 (längerer URLs erlauben, z.B. für URL Shortener)
 * PHP-Konfiguration
   * max_input_vars 10000 (ebenfalls für URL shortener + exporte)
+  * memory_limit 256M
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
 * VuFind-Maschinenkonfiguration (local_overrides)
 
