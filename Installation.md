@@ -39,6 +39,8 @@ Beispiele zu weiteren manuellen Schritten die nicht vom Installer durchgeführt 
 
 Dies umfasst z.B.:
 * Apache-Konfiguration
+  * Allgemein (VirtualHosts, Deflate, etc.)
+  * LimitRequestLine 65536 (längerer URLs erlauben, z.B. für URL Shortener)
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
 * VuFind-Maschinenkonfiguration (local_overrides)
 
