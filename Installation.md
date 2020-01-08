@@ -46,6 +46,7 @@ Dies umfasst z.B.:
   * memory_limit 256M
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
 * VuFind-Maschinenkonfiguration (local_overrides)
+* Postfix / Mailserver-Konfiguration
 
 Je nach Betriebssystem müssen Außerdem ggf. weitere Punkte eingerichtet werden, z.B. insbesondere unter CentOS die Konfiguration der Firewall. (Es ist ggf. ratsam die Firewall während der Installation zu deaktivieren, da insbesondere Composer auf eine Vielzahl externer Webseiten zugreift um die benötigten Pakete herunterzuladen.)
 
