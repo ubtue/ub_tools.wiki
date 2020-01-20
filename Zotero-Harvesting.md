@@ -1,5 +1,5 @@
 # Testoberfläche
-Intern erreichbar unter: https://sobek.ub.uni-tuebingen.de/cgi-bin/zotero_cgi
+Intern erreichbar unter: http://nu.ub.uni-tuebingen.de/zotero_cgi
 
 ## Allgemein
 
