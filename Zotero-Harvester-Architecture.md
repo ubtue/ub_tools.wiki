@@ -1,5 +1,5 @@
 ## Architecture
-
+![Zotero Harvester Flowchart](https://user-images.githubusercontent.com/214450/74034140-fa92f800-49b7-11ea-94e9-50b1e2af3ab7.png)
 
 
 ## Source Files
