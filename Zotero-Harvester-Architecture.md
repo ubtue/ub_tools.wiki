@@ -4,7 +4,6 @@
 
 ## Source Files
 * cpp/zotero_harvester.cc
-* cpp/data/zotero_harvester.conf
 * cpp/lib/include/ZoteroHarvesterConfig.h
 * cpp/lib/include/ZoteroHarvesterConversion.h
 * cpp/lib/include/ZoteroHarvesterDownload.h
@@ -13,3 +12,4 @@
 * cpp/lib/src/ZoteroHarvesterConversion.cc
 * cpp/lib/src/ZoteroHarvesterDownload.cc
 * cpp/lib/src/ZoteroHarvesterUtil.cc
+* [zotero_harvester.conf](https://github.com/ubtue/zotero-enhancement-maps/blob/master/zotero_harvester.conf)
