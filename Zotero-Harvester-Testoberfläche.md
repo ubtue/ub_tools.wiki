@@ -33,7 +33,8 @@ Auf diesem Tab ist "DataTables" im Einsatz (ähnlich wie bei Zeder). So werden d
 | Delivery Mode | NONE = kein nächtliches Harvesting<br>TEST = nächtliches Harvesting + BSZ-Lieferung in die Test-Datenbank<br>LIVE = nächtliches Harvesting + BSZ-Lieferung in die Live-Datenbank. |
 | Actions | Springe auf die Tabs (z.B. "Try RSS", "Try Crawling") und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden).  |
 | Zeder ID | Zeder ID ("Z") |
-| Zeder Comment | Zeder Kommentar ("b_zot") |
+
+Zur Synchronisierung der einzelnen Felder mit Zeder siehe auch: [Zotero Harvester Zeder Interop](https://github.com/ubtue/ub_tools/wiki/Zotero-Harvester-Zeder-Interop)
 
 ## "Try"-Tabs (Allgemein)
 Auf den "Try"-Tabs kann das jeweilige Verfahren zur ausgewählten Zeitschrift gestartet werden. Auf jedem Tab können nur die Zeitschriften ausgewählt werden, die fürs jeweilige Verfahren konfiguriert sind.
