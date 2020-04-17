@@ -82,15 +82,12 @@ Refer to the source code for a detailed break-down of what each class in the mod
 
 ## Source Files
 * cpp/zotero_harvester.cc
-* cpp/zeder_to_zotero_importer.cc
 * cpp/lib/include/ZoteroHarvesterConfig.h
 * cpp/lib/include/ZoteroHarvesterConversion.h
 * cpp/lib/include/ZoteroHarvesterDownload.h
 * cpp/lib/include/ZoteroHarvesterUtil.h
-* cpp/lib/include/ZoteroHarvesterZederInterop.h
 * cpp/lib/src/ZoteroHarvesterConfig.cc
 * cpp/lib/src/ZoteroHarvesterConversion.cc
 * cpp/lib/src/ZoteroHarvesterDownload.cc
 * cpp/lib/src/ZoteroHarvesterUtil.cc
-* cpp/lib/src/ZoteroHarvesterZederInterop.cc
 * [zotero_harvester.conf](https://github.com/ubtue/zotero-enhancement-maps/blob/master/zotero_harvester.conf)
