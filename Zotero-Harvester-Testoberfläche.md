@@ -29,15 +29,15 @@ Auf diesem Tab ist "DataTables" im Einsatz (ähnlich wie bei Zeder). So werden d
 | ISSN (online) | Ähnlich ISSN override (print). Hat Vorrang vor print falls vorhanden. |
 | PPN (print) | Wird aus Zeder übernommen. |
 | PPN (online) | Wird aus Zeder übernommen. Hat Vorrang vor print falls vorhanden. |
-| Method | RSS (RSS-Feed)<br>DIRECT (Direkter Zotero-Download ohne Crawling, aber ggf. mit mehreren Treffern auf erster Ebene)<br>CRAWL (Suche nach Unterseiten + ggf. mehrere Zotero-Downloads).
+| Method | RSS (RSS-Feed)<br>CRAWL (Direkter Download (wenn Tiefe 0) oder Suche nach Unterseiten + ggf. mehrere Zotero-Downloads).
 | Delivery Mode | NONE = kein nächtliches Harvesting<br>TEST = nächtliches Harvesting + BSZ-Lieferung in die Test-Datenbank<br>LIVE = nächtliches Harvesting + BSZ-Lieferung in die Live-Datenbank. |
-| Actions | Springe auf die Tabs (z.B. "Try RSS", "Try Direct", "Try Crawling") und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden).  |
+| Actions | Springe auf die Tabs (z.B. "Try RSS", "Try Crawling") und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden).  |
 | Zeder ID | Zeder ID ("Z") |
 | Zeder Comment | Zeder Kommentar ("b_zot") |
 
 ## "Try"-Tabs (Allgemein)
 Auf den "Try"-Tabs kann das jeweilige Verfahren zur ausgewählten Zeitschrift gestartet werden. Auf jedem Tab können nur die Zeitschriften ausgewählt werden, die fürs jeweilige Verfahren konfiguriert sind.
-Momentan können mehrere Output-Formate gewählt werden. Fürs Testing wird jedoch immer MARCXML empfohlen. Die anderen Formate sind nicht alle funktional und enthalten auch nicht alle Informationen, die wir nach dem Zotero-Download speziell in MARC21 und MARCXML hinzufügen.
+In "Try URL" kann eine einzelne URL mit den Einstellungen für eine Zeitschrift getestet werden, auch wenn die URL z.B. derzeit nicht mehr im RSS-Feed auftaucht.
 
 Beim Absenden des Formulars wird der Vorgang gestartet. Der Fortschritt lässt sich meist nicht im Voraus ermitteln (z.B. beim Crawling muss erst während dem Durchlauf ermittelt werden, wieviele Seiten noch erfasst werden müssen). Daher gibt es leider nur eine Anzeige der Dauer, wie lange der Vorgang bereits läuft.
 
