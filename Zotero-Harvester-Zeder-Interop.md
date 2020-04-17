@@ -3,7 +3,27 @@ librarians and is, for all intents and purposes, a read-only source. The harvest
 automatically from Zeder using the `zeder_to_zotero_importer` tool. The tool can also be used to update existing entries
 in the config file with new data from Zeder.
 
-### Zeder Column Mapping
+## Importer
+When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attempts to generate a config with the following fields:
+
+| Fields                   |
+|--------------------------
+| Zeder ID                 |
+| Zeder Modified Timestamp |
+| Group                    |
+| Entry Point URL          |
+| Harvester Operation      |
+| Upload Operation         |
+| Online PPN               |
+| Print PPN                |
+| Online ISSN              |
+| Print ISSN               |
+| Update Window            |
+| Expected Languages       |
+| SSGN                     |
+
+
+## Zeder Column Mapping
 Generally speaking, fields in the harvester config file roughly correspond to specific columns on Zeder. The fields that have a one-to-one
 correspondence to Zeder columns are listed below:
 
