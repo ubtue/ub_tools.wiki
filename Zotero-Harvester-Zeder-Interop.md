@@ -49,6 +49,6 @@ The following fields are resolved programmaticaly:
 | Update Window          | freq                                                     | Converted to an admissible range in days for a given year                                 |
 
 ## Source Files
-* cpp/zeder_to_zotero_importer.cc
-* cpp/lib/include/ZoteroHarvesterZederInterop.h
-* cpp/lib/src/ZoteroHarvesterZederInterop.cc
+* [cpp/zeder_to_zotero_importer.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/zeder_to_zotero_importer.cc)
+* [cpp/lib/include/ZoteroHarvesterZederInterop.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/ZoteroHarvesterZederInterop.h)
+* [cpp/lib/src/ZoteroHarvesterZederInterop.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/src/ZoteroHarvesterZederInterop.cc)
