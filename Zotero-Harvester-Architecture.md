@@ -80,6 +80,9 @@ The `ConversionManager` class works similarly to the `DownloadManager` class.
 ### Util
 Refer to the source code for a detailed break-down of what each class in the module does.
 
+## Zeder Interoperability
+Information on how the harvester interacts with Zeder can be found [here](https://github.com/ubtue/ub_tools/wiki/Zotero-Harvester-Zeder-Interop).
+
 ## Source Files
 * cpp/zotero_harvester.cc
 * cpp/lib/include/ZoteroHarvesterConfig.h
