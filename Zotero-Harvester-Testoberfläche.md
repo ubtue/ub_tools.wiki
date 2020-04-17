@@ -38,7 +38,6 @@ Zur Synchronisierung der einzelnen Felder mit Zeder siehe auch: [Zotero Harveste
 
 ## "Try"-Tabs (Allgemein)
 Auf den "Try"-Tabs kann das jeweilige Verfahren zur ausgewählten Zeitschrift gestartet werden. Auf jedem Tab können nur die Zeitschriften ausgewählt werden, die fürs jeweilige Verfahren konfiguriert sind.
-In "Try URL" kann eine einzelne URL mit den Einstellungen für eine Zeitschrift getestet werden, auch wenn die URL z.B. derzeit nicht mehr im RSS-Feed auftaucht.
 
 Beim Absenden des Formulars wird der Vorgang gestartet. Der Fortschritt lässt sich meist nicht im Voraus ermitteln (z.B. beim Crawling muss erst während dem Durchlauf ermittelt werden, wieviele Seiten noch erfasst werden müssen). Daher gibt es leider nur eine Anzeige der Dauer, wie lange der Vorgang bereits läuft.
 
@@ -57,14 +56,13 @@ Gefundene Fehler in generierten Daten sollten hier gesammelt werden: https://git
 ### Tab: Try RSS
 Harvesting der Dokumente aus dem RSS-Feed
 
-### Tab: Try Direct
-Direkter Download der URL mit Zotero. Falls Zotero mehrere Items auf der URL findet, werden alle heruntergeladen.
-
 ### Tab: Try Crawling
-**Derzeit deaktiviert**
 Beim Crawling wird die Einstiegs-URL nach Hyperlinks durchsucht. Entspricht ein Hyperlink dem definierten Suchmuster, werden auch auf der verlinkten Seite nach weiteren Links und Zotero-Inhalten gesucht (bis maximal zur vorgegebenen Tiefe). 
-Manche Anbieter sind diesem Verfahren gegenüber negativ eingestellt, da dies viel Web-Traffic auf Ihrer Webseite zur Folge hat. Außerdem sperren viele Anbieter die Web-Crawler über sog. robots.txt-Dateien aus. Zudem liefern die RSS+DIRECT-Verfahren meist bessere Ergebnisse.
+Manche Anbieter sind diesem Verfahren gegenüber negativ eingestellt, da dies viel Web-Traffic auf Ihrer Webseite zur Folge hat. Außerdem sperren viele Anbieter die Web-Crawler über sog. robots.txt-Dateien aus. Zudem liefert das RSS-Verfahren meist bessere Ergebnisse.
 Da wir noch ganz am Anfang mit dem Harvesting-Verfahren stehen, ist Crawling momentan deaktiviert und wir fokussieren uns zunächst auf die anderen Verfahren.
+
+### Tab: Try URL
+In diesem Tab kann eine einzelne URL mit den Einstellungen für eine Zeitschrift getestet werden, auch wenn die URL z.B. derzeit nicht mehr im RSS-Feed auftaucht.
 
 ## Hinweise zu häufigen Fehlern
 ### Datumsfehler
