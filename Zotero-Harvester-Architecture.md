@@ -96,7 +96,7 @@ Information on how the harvester interacts with Zeder can be found [here](https:
 * [zotero_harvester.conf](https://github.com/ubtue/zotero-enhancement-maps/blob/master/zotero_harvester.conf)
 
 # Delivery Pipeline
-The Zotero Harvester delivery pipeline is set up to automate the harvesting, validation and delivery of records to the BSZ servers. It is performed with the help of the `zts_harvester_delivery_pipeline.s`, which runs daily at 20:00 as a cronjob. The
+The Zotero Harvester delivery pipeline is set up to automate the harvesting, validation and delivery of records to the BSZ servers. It is performed with the help of the `zts_harvester_delivery_pipeline.sh`, which runs daily at 20:00 as a cronjob. The
 pipeline stages are listed below in order:
 
 | Stage                      | Tool                        | Comment                                                                                                                                          |
