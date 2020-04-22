@@ -101,12 +101,25 @@ pipeline stages are listed below in order:
 
 | Stage                      | Tool                        | Comment                                                                                                                                          |
 |----------------------------|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| Harvest URLs               | zotero_harvester            | Harvests journals for testing or production.<br>Generates separate MARC-XML files for each journal group.                                        |
-| Validate Generated Records | validate_harvested_records  | Checks if the generated records contain all the expected MARC fields.<br>Delinquent records are moved into a separate file that is not uploaded. |
-| Upload to BSZ Server       | upload_to_bsz_ftp_server.sh | Uploads the validated MARC-XML files to their destination directory on the BSZ server.                                                           |
-| Archive Sent Records       | archive_sent_records        | Saves all uploaded records to the host's delivery database for archival.                                                                         |
+| Harvest URLs               | zotero_harvester            | Harvests journals for testing or production.                                        |
+| Validate Generated Records | validate_harvested_records  | Checks if the generated records contain all the expected MARC fields. |
+| Upload to BSZ Server       | upload_to_bsz_ftp_server.sh | Uploads the validated MARC-XML files to their destination directory on the BSZ server.         |
+| Archive Sent Records       | archive_sent_records        | Saves all uploaded records to the host's delivery database for archival.                        |                                                 
 | Check for Overdue Articles | journal_timeliness_checker  | Checks the host's delivery database to find journals for which no reasonably new articles were delivered.<br>Only used in production mode.   |
 
 
 The mode of delivery depends on the server hosting the pipeline: On Nu, all journals earmarked for testing are harvested and delivered. On ub28, all journals earmarked for 
 production are harvested and delivered.
+
+## Validation
+Once the Zotero harvester generates MARC21 records for all harvested records, they are validated for errors by the _validate_harvested_records_ tool. Primarily, the tool checks for consistency of
+MARC fields in each record. When a journal is harvested for the first time, its records are parsed to determine the distribution of fields. Each field is then assigned an "expectation" value: _ALWAYS_
+if the field is found in all of the records pertaining to the given journal, _SOMETIMES_ if the field occurs irregularly in the generated records, or _NEVER_ if the field never appears. This distribution 
+is then used as the gold standard with which all future records are compared. It is therefore important that the first batch of records of a given journal are representative of all records that belong to it.
+
+If a particular record's field distribution deviates from the gold standard assigned to its parent journal, it's marked to be delinquent. All delinquent records are then extracted from the original 
+MARC-XML files to prevent them from being uploaded to the BSZ servers. They are instead saved to a secondary file for later perusal.
+
+## Archival
+Records that have been delivered to the BSZ are archived locally for book-keeping. During archival, each record is keyed to its unique hash. If an incoming record is found to have been already delivered, i.e., has a hash collision or has a URL that was already delivered, it is not archived. This archive forms the basis of the delivery tracking system used by the Zotero harvester, i.e., it's queried 
+the harvesting process to eliminate redundant downloads.
