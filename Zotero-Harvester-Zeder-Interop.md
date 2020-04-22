@@ -27,10 +27,11 @@ Generally speaking, fields in the harvester config file roughly correspond to sp
 correspondence to Zeder columns are directly copied from the latter. All other fields are resolved programmatically.
 
 ## Automation
-The Zotero harvester config is automatically updated every evening at 19:00 with the help of the [update_zotero_harvester_maps.sh](https://github.com/ubtue/ub_tools/blob/master/cronjobs/update_zotero_enhancement_maps.sh) script. Currently, it updates specific fields viz., _Upload Operation_, in all existing entries with the latest value found in Zeder. This allows the automatic
+The Zotero harvester config is automatically updated every evening at 19:00 with the help of the `update_zotero_harvester_maps.sh` script. Currently, it updates specific fields viz., _Upload Operation_, in all existing entries with the latest value found in Zeder. This allows the automatic
 synchronization of journals that are to be queued for TEST and LIVE harvesting. 
 
 ## Source Files
+* [cronjobs/update_zotero_harvester_maps.sh](https://github.com/ubtue/ub_tools/blob/master/cronjobs/update_zotero_enhancement_maps.sh)
 * [cpp/zeder_to_zotero_importer.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/zeder_to_zotero_importer.cc)
 * [cpp/lib/include/ZoteroHarvesterZederInterop.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/ZoteroHarvesterZederInterop.h)
 * [cpp/lib/src/ZoteroHarvesterZederInterop.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/src/ZoteroHarvesterZederInterop.cc)
