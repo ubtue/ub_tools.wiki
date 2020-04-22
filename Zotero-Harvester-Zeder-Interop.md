@@ -8,7 +8,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 
 | Config Field              | Zeder Column(s)                                          | Comment                                                                               |
 |---------------------------|----------------------------------------------------------|---------------------------------------------------------------------------------------|
-| Section Name/Journal Name | tit                                                      | 1-1 Mapping                                                                           |
+| Section Name/Journal Name | tit                                                      | 1-1 Mapping (certain invalid characters are stripped automatically)                   |
 | Zeder ID                  | Z                                                        | 1-1 Mapping                                                                           |
 | Zeder Modified Timestamp  | Mtime                                                    | 1-1 Mapping                                                                           |
 | Group                     | -                                                        | Resolved using the source Zeder instance                                              |
@@ -34,4 +34,6 @@ synchronization of journals that are to be queued for TEST and LIVE harvesting.
 * [cronjobs/update_zotero_harvester_maps.sh](https://github.com/ubtue/ub_tools/blob/master/cronjobs/update_zotero_enhancement_maps.sh)
 * [cpp/zeder_to_zotero_importer.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/zeder_to_zotero_importer.cc)
 * [cpp/lib/include/ZoteroHarvesterZederInterop.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/ZoteroHarvesterZederInterop.h)
+* [cpp/lib/include/Zeder.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/Zeder.h)
 * [cpp/lib/src/ZoteroHarvesterZederInterop.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/src/ZoteroHarvesterZederInterop.cc)
+* [cpp/lib/src/Zeder.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/src/Zeder.cc)
