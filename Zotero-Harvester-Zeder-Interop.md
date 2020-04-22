@@ -8,7 +8,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 
 | Config Field              | Zeder Column(s)                                          | Comment                                                                               |
 |---------------------------|----------------------------------------------------------|---------------------------------------------------------------------------------------|
-| Section Name/Journal Name | tit                                                      | 1-1 Mapping (certain invalid characters are stripped automatically)                   |
+| Section Name/Journal Name | tit                                                      | 1-1 Mapping<br>[(Certain invalid characters are stripped automatically)](https://github.com/ubtue/ub_tools/blob/7841e0433eaa22897986684ce648a4548029d555/cpp/lib/include/Zeder.h#L70)                   |
 | Zeder ID                  | Z                                                        | 1-1 Mapping                                                                           |
 | Zeder Modified Timestamp  | Mtime                                                    | 1-1 Mapping                                                                           |
 | Group                     | -                                                        | Resolved using the source Zeder instance                                              |
