@@ -84,13 +84,29 @@ Refer to the source code for a detailed break-down of what each class in the mod
 Information on how the harvester interacts with Zeder can be found [here](https://github.com/ubtue/ub_tools/wiki/Zotero-Harvester-Zeder-Interop).
 
 ## Source Files
-* cpp/zotero_harvester.cc
-* cpp/lib/include/ZoteroHarvesterConfig.h
-* cpp/lib/include/ZoteroHarvesterConversion.h
-* cpp/lib/include/ZoteroHarvesterDownload.h
-* cpp/lib/include/ZoteroHarvesterUtil.h
-* cpp/lib/src/ZoteroHarvesterConfig.cc
-* cpp/lib/src/ZoteroHarvesterConversion.cc
-* cpp/lib/src/ZoteroHarvesterDownload.cc
-* cpp/lib/src/ZoteroHarvesterUtil.cc
+* [cpp/zotero_harvester.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/zotero_harvester.cc)
+* [cpp/lib/include/ZoteroHarvesterConfig.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/ZoteroHarvesterConfig.h)
+* [cpp/lib/include/ZoteroHarvesterConversion.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/ZoteroHarvesterConversion.h)
+* [cpp/lib/include/ZoteroHarvesterDownload.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/ZoteroHarvesterDownload.h)
+* [cpp/lib/include/ZoteroHarvesterUtil.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/ZoteroHarvesterUtil.h)
+* [cpp/lib/src/ZoteroHarvesterConfig.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/src/ZoteroHarvesterConfig.cc)
+* [cpp/lib/src/ZoteroHarvesterConversion.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/src/ZoteroHarvesterConversion.cc)
+* [cpp/lib/src/ZoteroHarvesterDownload.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/src/ZoteroHarvesterDownload.cc)
+* [cpp/lib/src/ZoteroHarvesterUtil.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/src/ZoteroHarvesterUtil.cc)
 * [zotero_harvester.conf](https://github.com/ubtue/zotero-enhancement-maps/blob/master/zotero_harvester.conf)
+
+# Delivery Pipeline
+The Zotero Harvester delivery pipeline is set up to automate the harvesting, validation and delivery of records to the BSZ servers. It is performed with the help of the [zts_harvester_delivery_pipeline.sh](https://github.com/ubtue/ub_tools/blob/master/cpp/zts_harvester_delivery_pipeline.sh), which runs daily at 20:00 as a cronjob. The
+pipeline stages are listed below in order:
+
+| Stage                      | Tool                        | Comment                                                                                                                                          |
+|----------------------------|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| Harvest URLs               | zotero_harvester            | Harvests journals for testing or production.<br>Generates separate MARC-XML files for each journal group.                                        |
+| Validate Generated Records | validate_harvested_records  | Checks if the generated records contain all the expected MARC fields.<br>Delinquent records are moved into a separate file that is not uploaded. |
+| Upload to BSZ Server       | upload_to_bsz_ftp_server.sh | Uploads the validated MARC-XML files to their destination directory on the BSZ server.                                                           |
+| Archive Sent Records       | archive_sent_records        | Saves all uploaded records to the host's delivery database for archival.                                                                         |
+| Check for Overdue Articles | journal_timeliness_checker  | Checks the host's delivery database to find journals for which no reasonably new articles were delivered.<br>Only used in production mode.   |
+
+
+The mode of delivery depends on the server hosting the pipeline: On Nu, all journals earmarked for testing are harvested and delivered. On ub28, all journals earmarked for 
+production are harvested and delivered.
