@@ -53,7 +53,7 @@ delay parameters are calculated from the settings found in the harvester config 
 corresponds to the request's download operation. Tier-1 queues act as a staging area for the tier-2 queues;
 this minimizes contention in the highly multi-threaded harvesting scenario. A background worker thread
 continuously polls the tier-1 queues at regular intervals and moves its contents to the tier-2 queues. Tier-2
-queues separated by domain and download operation, i.e., each domain gets its own queues (one for each download
+queues are separated by domain and download operation, i.e., each domain gets its own queues (one for each download
 operation). Tier-2 queues are exclusively accessible to the background worker thread.
 
 After the tier-2 queues are updated, the rate-limiter determines if new download tasks can be queued. This
