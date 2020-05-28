@@ -22,6 +22,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 | Update Window             | freq                                                     | Converted to an admissible range in days for a given year                             |
 | Expected Languages        | spr                                                      | 1-1 Mapping                                                                           |
 | SSGN                      | ber                                                      | 1-1 Mapping                                                                           |
+| License                   | oacc                                                     | 1-1 Mapping                                                                           |
 
 Generally speaking, fields in the harvester config file roughly correspond to specific columns on Zeder. The fields that have a one-to-one
 correspondence to Zeder columns are directly copied from the latter. All other fields are resolved programmatically.
