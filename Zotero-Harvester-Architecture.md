@@ -120,6 +120,15 @@ is then used as the gold standard with which all future records are compared. It
 If a particular record's field distribution deviates from the gold standard assigned to its parent journal, it's marked to be delinquent. All delinquent records are then extracted from the original 
 MARC-XML files to prevent them from being uploaded to the BSZ servers. They are instead saved to a secondary file for later perusal.
 
+The validation mechanism still needs some optimizations, here are some incompleted ToDos for discussion:
+- delinquent records are only stored in /tmp but should be stored in our local Default and Default_Test folders for the librarians
+- mail should be sent to librarians instead of developers (including log file)
+- Will delinquent records be created each run? (especially if configuration changed)
+- Will the delivery interval be considered already (zotero_update_window)?
+- Librarians might want a method to reset the download for a certain already delivered dataset via zotero_cgi
+- Librarians might also want to change the expectation value for each field per journal via zotero_cgi
+- metadata_presence_tracer: primary key is journal name (which might be changed), should be changed at least to zeder_id+zeder_instance (maybe a separate journals table would make sense, with a unsigned primary id + unique zeder_id+instance)
+
 ## Archival
 Records that have been delivered to the BSZ are archived locally for book-keeping. During archival, each record is keyed to its unique hash. If an incoming record is found to have been already delivered, i.e., has a hash collision or has a URL that was already delivered, it is not archived. This archive forms the basis of the delivery tracking system used by the Zotero harvester, i.e., it's queried 
 the harvesting process to eliminate redundant downloads.
