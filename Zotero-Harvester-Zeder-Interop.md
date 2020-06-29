@@ -3,7 +3,10 @@ librarians and is, for all intents and purposes, a read-only source. The harvest
 automatically from Zeder using the `zeder_to_zotero_importer` tool. The tool can also be used to update existing entries
 in the config file with new data from Zeder.
 
-## Importer
+## Import (new journals)
+Generally speaking, fields in the harvester config file roughly correspond to specific columns on Zeder. The fields that have a one-to-one
+correspondence to Zeder columns are directly copied from the latter. All other fields are resolved programmatically.
+
 When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attempts to generate a config with the following fields:
 
 | Config Field              | Zeder Column(s)                                          | Comment                                                                               |
@@ -24,12 +27,12 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 | SSGN                      | ber                                                      | 1-1 Mapping                                                                           |
 | License                   | oacc                                                     | 1-1 Mapping                                                                           |
 
-Generally speaking, fields in the harvester config file roughly correspond to specific columns on Zeder. The fields that have a one-to-one
-correspondence to Zeder columns are directly copied from the latter. All other fields are resolved programmatically.
+## Update (existing journals)
+The Zotero harvester config is automatically updated every evening at 19:00 with the help of the `update_zotero_harvester_maps.sh` script. Only the following fields are updated:
+- prodf
+- license
 
-## Automation
-The Zotero harvester config is automatically updated every evening at 19:00 with the help of the `update_zotero_harvester_maps.sh` script. Currently, it updates specific fields viz., _Upload Operation_, in all existing entries with the latest value found in Zeder. This allows the automatic
-synchronization of journals that are to be queued for TEST and LIVE harvesting. 
+The goal is to automatically update as many fields as possible from zeder. However, since lots of config settings have been adjusted manually after syncing, this needs to be done step by step.
 
 ## Source Files
 * [cronjobs/update_zotero_harvester_maps.sh](https://github.com/ubtue/ub_tools/blob/master/cronjobs/update_zotero_enhancement_maps.sh)
