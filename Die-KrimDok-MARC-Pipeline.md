@@ -11,8 +11,45 @@ Integritätscheck der vom BSZ gelieferten Daten.
 ### Phase 1
 Hinzufügen der Lokaldaten zu den Titeldatensätzen
 
-### Phase 38
+### Phase 2
+Austausch von PPNs in verschieden SQL-Datenbanken für Datensätze wo sich die PPN geändert hat.
+(Dies kann durch das Zusammenführen bzw. Deduplizieren von Datensätzen beim BSZ verursacht werden.)
+
+### Phase 3
+Normalisierung und Deduplizierung von URLs in 855$u-Feldern
+
+### Phase 4
+Einfügen von Autorensynonymen aus Normdaten in Titeldatensätzen
+
+### Phase 5
+Markieren von Titelsätzen, die Kandidaten für PDA sind
+
+### Phase 6
+Markieren von elektronischen und Open-Access Datensätzen
+
+### Phase 7
+Anreicherung von untergeordneten Werken mit den ISSNs und ISBNs ihrer übergeordneten Werke
+
+### Phase 8
+Erstellen der Volltextdatenbank
+
+### Phase 9
+Markieren von Titelsätzen von Objekten, die in Tübingen verfügbar sind
+
+### Phase 10
+Füllen von fehlenden 773$a-Unterfeldern (Titel von übergeordneten Werken)
+
+### Phase 11
+Erzeugen eines einheitlichen Sortierjahres in den Titeldaten
+
+### Phase 12
+Verknüpfung von übergeordneten Werken mit ihren untergeordneten Werken und markieren von Werken, die abonniert werden können.
+
+### Phase 13
+Einfügen von weiteren Open-Access-URLs
+
+### Phase 14
 Überprüfung der Integrität der Datensätze um Bugs in der Verarbeitung in der Pipeline zu finden
 
-### Phase 39
+### Phase 15
 Löschen von temporären Dateien, welche in der Pipeline erzeugt wurden
