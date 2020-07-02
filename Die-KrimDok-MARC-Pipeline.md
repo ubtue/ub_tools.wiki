@@ -16,7 +16,7 @@ Austausch von PPNs in verschieden SQL-Datenbanken für Datensätze wo sich die P
 (Dies kann durch das Zusammenführen bzw. Deduplizieren von Datensätzen beim BSZ verursacht werden.)
 
 ### Phase 3
-Normalisierung und Deduplizierung von URLs in 855$u-Feldern
+Normalisierung und Deduplizierung von URLs in 856$u-Feldern
 
 ### Phase 4
 Einfügen von Autorensynonymen aus Normdaten in Titeldatensätzen
