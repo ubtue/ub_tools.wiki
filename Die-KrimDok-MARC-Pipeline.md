@@ -10,3 +10,9 @@ Integritätscheck der vom BSZ gelieferten Daten.
 
 ### Phase 1
 Hinzufügen der Lokaldaten zu den Titeldatensätzen
+
+### Phase 38
+Überprüfung der Integrität der Datensätze um Bugs in der Verarbeitung in der Pipeline zu finden
+
+### Phase 39
+Löschen von temporären Dateien, welche in der Pipeline erzeugt wurden
