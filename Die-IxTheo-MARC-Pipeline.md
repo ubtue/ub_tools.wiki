@@ -48,7 +48,7 @@ Erzeugen der Key-Value-Datenbanken für die Duplikaterkennungsheuristik
 Querverlinkung von Print- und Online-Versionen von Zeitschriftenartikeln
 
 ### Phase 12
-Normalisierung und Deduplizierung von URLs in 855$u-Feldern
+Normalisierung und Deduplizierung von URLs in 856$u-Feldern
 
 ### Phase 13
 Verknüpfung von übergeordneten Werken mit ihren untergeordneten Werken und markieren von Werken, die abonniert werden können.
