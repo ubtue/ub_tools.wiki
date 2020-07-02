@@ -60,7 +60,7 @@ Einfügen von weiteren Open-Access-URLs
 Extraktion von Normdatenübersetzungen
 
 ### Phase 16
-Einfügen von Autorsynonymen aus Normdaten in Titeldatensätzen
+Einfügen von Autorensynonymen aus Normdaten in Titeldatensätzen
 
 ### Phase 17
 Kennzeichnen von Datensätzen, die Artikelsammlungen darstellen
