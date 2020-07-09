@@ -1,4 +1,4 @@
-Für eine konsistente Sicherung der Volltextindices bietet Elasticsearch ein 
+Für eine konsistente Sicherung der Volltextindices bietet Elasticsearch eine Snapshot-Funktionalität
 
 ### Setup
 Voraussetzung ist die Konfiguration eines Repositories. Für muss in der Configdatei `elasticsearch.yml` `path.repo` gesetzt werden:
