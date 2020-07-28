@@ -23,7 +23,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 | Online ISSN               | essn                                                     | 1-1 Mapping                                                                           |
 | Print ISSN                | issn                                                     | 1-1 Mapping                                                                           |
 | Update Window             | freq                                                     | Converted to an admissible range in days for a given year                             |
-| Expected Languages        | spr                                                      | 1-1 Mapping                                                                           |
+| Expected Languages        | sprz                                                     | 1-1 Mapping                                                                           |
 | SSGN                      | ber                                                      | 1-1 Mapping                                                                           |
 | License                   | oacc                                                     | 1-1 Mapping                                                                           |
 
