@@ -31,6 +31,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 The Zotero harvester config is automatically updated every evening at 19:00 with the help of the `update_zotero_harvester_maps.sh` script. Only the following fields are updated:
 - prodf
 - license
+- sprz
 
 The goal is to automatically update as many fields as possible from zeder. However, since lots of config settings have been adjusted manually after syncing, this needs to be done step by step.
 
