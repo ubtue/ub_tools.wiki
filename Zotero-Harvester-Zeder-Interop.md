@@ -29,6 +29,8 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 
 ## Update (existing journals)
 The Zotero harvester config is automatically updated every evening at 19:00 with the help of the `update_zotero_harvester_maps.sh` script. Only the following fields are updated:
+- pppn/eppn
+- issn/essn
 - prodf
 - license
 - sprz
