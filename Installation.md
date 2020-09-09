@@ -41,6 +41,7 @@ Dies umfasst z.B.:
 * Apache-Konfiguration
   * Allgemein (VirtualHosts, Deflate, etc.)
   * LimitRequestLine 65536 (längerer URLs erlauben, z.B. für URL Shortener)
+  * Passwortschutz für cgi-bin (z.B. .htaccess bzw. .htpasswd)
 * PHP-Konfiguration
   * max_input_vars 10000 (ebenfalls für URL shortener + exporte)
   * memory_limit 256M
