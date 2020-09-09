@@ -4,4 +4,4 @@ Die Auswahl der Artikel erfolgt pro Anwender und Zeitschrift mit der Solr-Abfrag
 superior_ppn: ZeitschriftsPPN AND last_modification_time:{ LastModificationTime TO *} AND year:[YearMin TO YearCurrent]
 </code>
 wo _YearMin_ das jetzige Jahr-2 und _YearCurrent_ das jetzige Jahr sind.
-Für Artikel für die einmal eine Benachrichtigung verschickt wurde, egal an wen, wird nie wieder eine Benachrichtigung an die gleiche Person verschickt.
+Für Artikel für die einmal eine Benachrichtigung verschickt wurde wird nie wieder eine Benachrichtigung an die gleiche Person verschickt.
