@@ -3,5 +3,5 @@ Die Auswahl der Artikel erfolgt pro Anwender und Zeitschrift mit der Solr-Abfrag
 <code>
 superior_ppn: ZeitschriftsPPN AND last_modification_time:{ LastModificationTime TO *} AND year:[YearMin TO YearCurrent]
 </code>
-wo _YearMin_ das jetzige Jahr-2 und _YearCurrent_ das jetzige Jahr sind.
+wo _YearMin_ das jetzige Jahr-2 und _YearCurrent_ das jetzige Jahr sind. _last_modification_time_ wird, wo vorhanden, aus den ersten 8 Zeichen des MARC-Feldes 005 extrahiert ([Libary of Congress Dokumentation für das MARC 21 005 Feld](https://www.loc.gov/marc/authority/ad005.html)).
 Für Artikel für die einmal eine Benachrichtigung verschickt wurde wird nie wieder eine Benachrichtigung an die gleiche Person verschickt.
