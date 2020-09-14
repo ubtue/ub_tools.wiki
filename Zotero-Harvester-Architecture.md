@@ -120,7 +120,7 @@ Once the Zotero harvester generates MARC 21 records for all harvested records, t
 
 The expectation values can be edited via the web interface. They can either be global (for all journals) or related to one specific journal.
 
-When a journal is harvested for the first time, its records are parsed to determine the distribution of fields. If there is no global expectation value for an occurring field, the field is then assigned an expectation value (this will be _ALWAYS_ in most cases).
+When a journal is harvested for the first time, its records are parsed to determine the distribution of fields. If there is no global expectation value for an occurring field, the field is then assigned an expectation value.
 
 These settings are then used as the gold standard with which all future records are compared. It is therefore important that the first batch of records of a given journal are representative of all records that belong to it. However, the configuration can still be changed manually via the web interface.
 
