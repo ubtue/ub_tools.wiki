@@ -114,7 +114,7 @@ production are harvested and delivered.
 ## Validation
 Once the Zotero harvester generates MARC21 records for all harvested records, they are validated for errors by the `validate_harvested_records` tool. Primarily, the tool checks for consistency of
 MARC fields in each record. When a journal is harvested for the first time, its records are parsed to determine the distribution of fields. Each field is then assigned an "expectation" value: _ALWAYS_
-if the field is found in all of the records pertaining to the given journal, _SOMETIMES_ if the field occurs irregularly in the generated records, or _NEVER_ if the field never appears. This distribution 
+if the field is found in all of the records pertaining to the given journal, _SOMETIMES_ if the field occurs irregularly in the generated records, or _IGNORE_ if it should be ignored in the qa process. This distribution 
 is then used as the gold standard with which all future records are compared. It is therefore important that the first batch of records of a given journal are representative of all records that belong to it.
 
 If a particular record's field distribution deviates from the gold standard assigned to its parent journal, it's marked to be delinquent. All delinquent records are then extracted from the original 
