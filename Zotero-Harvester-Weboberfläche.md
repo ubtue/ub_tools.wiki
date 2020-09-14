@@ -1,5 +1,6 @@
-# Testoberfläche
-Intern erreichbar unter: http://nu.ub.uni-tuebingen.de/zotero_cgi
+Nur intern:
+- Test: http://nu.ub.uni-tuebingen.de/zotero_cgi
+- Live: http://ub28.uni-tuebingen.de/zotero_cgi
 
 ## Allgemein
 
