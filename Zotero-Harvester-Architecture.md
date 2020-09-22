@@ -118,7 +118,7 @@ Once the Zotero harvester generates MARC 21 records for all harvested records, t
 - _SOMETIMES_: The field is allowed to be present or missing, depending on the provided information.
 - _IGNORE_: The field should completely be ignored by the qa process.
 
-The expectation values can be edited via the web interface. They can either be global (for all journals) or related to one specific journal.
+The expectation values can be viewed via the web interface. They can either be global (for all journals) or related to one specific journal. Journal-specific settings can be edited by all users via the web interface, but global settings can only be changed by the development team directly in the database.
 
 When a journal is harvested for the first time, its records are parsed to determine the distribution of fields. If there is no global expectation value for an occurring field, the field is then assigned an expectation value.
 
