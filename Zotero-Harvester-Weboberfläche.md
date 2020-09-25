@@ -53,6 +53,7 @@ Gefundene Fehler in generierten Daten sollten hier gesammelt werden: https://git
 | Runtime | Laufzeit (zählt hoch sobald der Vorgang läuft) |
 | Download result file | Zieldatei herunterladen (erst wenn Vorgang erfolgreich abgeschlossen) |
 | CLI output | Kommandozeilen-Ausgabe |
+| Server logs | Log des Zotero Translation Server zum Debuggen von Translators. Siehe auch: https://github.com/ubtue/zotero-translation-server/wiki/Logging |
 
 ### Tab: Try RSS
 Harvesting der Dokumente aus dem RSS-Feed
