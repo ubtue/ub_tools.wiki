@@ -7,6 +7,8 @@ in the config file with new data from Zeder.
 Generally speaking, fields in the harvester config file roughly correspond to specific columns on Zeder. The fields that have a one-to-one
 correspondence to Zeder columns are directly copied from the latter. All other fields are resolved programmatically.
 
+**New items will ony be imported if prodf is either zota or zotat!**
+
 When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attempts to generate a config with the following fields:
 
 | Config Field              | Zeder Column(s)                                          | Comment                                                                               |
