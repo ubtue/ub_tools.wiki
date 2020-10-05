@@ -22,8 +22,8 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 | Upload Operation          | prodf                                                    | If 'zotat', set to 'TEST'<br>If 'zota', set to 'LIVE'<br>Else set to 'NONE'           |
 | Online PPN                | eppn                                                     | 1-1 Mapping                                                                           |
 | Print PPN                 | pppn                                                     | 1-1 Mapping                                                                           |
-| Online ISSN               | essn                                                     | 1-1 Mapping                                                                           |
-| Print ISSN                | issn                                                     | 1-1 Mapping                                                                           |
+| Online ISSN               | essn                                                     | 1-1 Mapping (if multiple values are found only the first is taken, delimiter is `;`)                                                                           |
+| Print ISSN                | issn                                                     | 1-1 Mapping (if multiple values are found only the first is taken, delimiter is `;`)                                                                           |
 | Update Window             | freq                                                     | Converted to an admissible range in days for a given year                             |
 | Expected Languages        | sprz                                                     | 1-1 Mapping                                                                           |
 | SSGN                      | ber                                                      | 1-1 Mapping                                                                           |
@@ -32,7 +32,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 ## Update (existing journals)
 The Zotero harvester config is automatically updated every evening at 19:00 with the help of the `update_zotero_enhancement_maps.sh` script. Only the following fields are updated:
 - pppn/eppn
-- issn/essn (if multiple values are found only the first is taken, delimiter is `;`)
+- issn/essn
 - prodf
 - license
 - sprz
