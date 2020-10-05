@@ -40,7 +40,7 @@ The Zotero harvester config is automatically updated every evening at 19:00 with
 The goal is to automatically update as many fields as possible from zeder. However, since lots of config settings have been adjusted manually after syncing, this needs to be done step by step.
 
 ## Source Files
-* [cronjobs/update_zotero_harvester_maps.sh](https://github.com/ubtue/ub_tools/blob/master/cronjobs/update_zotero_enhancement_maps.sh)
+* [cpp/update_zotero_enhancement_maps.sh](https://github.com/ubtue/ub_tools/blob/master/cpp/update_zotero_enhancement_maps.sh)
 * [cpp/zeder_to_zotero_importer.cc](https://github.com/ubtue/ub_tools/blob/master/cpp/zeder_to_zotero_importer.cc)
 * [cpp/lib/include/ZoteroHarvesterZederInterop.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/ZoteroHarvesterZederInterop.h)
 * [cpp/lib/include/Zeder.h](https://github.com/ubtue/ub_tools/blob/master/cpp/lib/include/Zeder.h)
