@@ -32,7 +32,8 @@ Auf diesem Tab ist "DataTables" im Einsatz (ähnlich wie bei Zeder). So werden d
 | PPN (online) | Wird aus Zeder übernommen. Hat Vorrang vor print falls vorhanden. |
 | Method | RSS (RSS-Feed)<br>CRAWL (Direkter Download (wenn Tiefe 0) oder Suche nach Unterseiten + ggf. mehrere Zotero-Downloads).
 | Delivery Mode | NONE = kein nächtliches Harvesting<br>TEST = nächtliches Harvesting + BSZ-Lieferung in die Test-Datenbank<br>LIVE = nächtliches Harvesting + BSZ-Lieferung in die Live-Datenbank. |
-| Actions | Springe auf die Tabs (z.B. "Try RSS", "Try Crawling") und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden).  |
+| Action 1 | Springe auf die Tabs (z.B. "Try RSS", "Try Crawling") und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden).  |
+| Action 2 | Springe auf dden Tab "Try URL" und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden). |
 | Zeder ID | Zeder ID ("Z") |
 
 Zur Synchronisierung der einzelnen Felder mit Zeder siehe auch: [Zotero Harvester Zeder Interop](https://github.com/ubtue/ub_tools/wiki/Zotero-Harvester-Zeder-Interop)
