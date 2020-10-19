@@ -36,6 +36,7 @@ The Zotero harvester config is automatically updated every evening at 19:00 with
 - prodf
 - license
 - sprz
+- Entry Point URL (fields+priority see above)
 
 The goal is to automatically update as many fields as possible from zeder. However, since lots of config settings have been adjusted manually after syncing, this needs to be done step by step.
 
