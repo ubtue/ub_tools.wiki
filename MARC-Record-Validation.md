@@ -9,5 +9,5 @@ Validation proceeds conceptually as follows:
 2. A record is invalid if a required field is missing or a required subfield is missing.
 3. Rules are applied for all fields in a conceptual inheritance order:
   For each field:
-  ** If a record describes a review article and there is a rule for the serial that the record 
+** If a record describes a review article and there is a rule for the serial that the record 
    
