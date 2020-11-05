@@ -7,7 +7,7 @@ in the config file with new data from Zeder.
 Generally speaking, fields in the harvester config file roughly correspond to specific columns on Zeder. The fields that have a one-to-one
 correspondence to Zeder columns are directly copied from the latter. All other fields are resolved programmatically.
 
-**New items will ony be imported if either `prode` is `zotat` or `prodf` is `zota`!**
+**New items will ony be imported if either `prodf` is `zota` or `prode` is `zota` or `zotat`!**
 
 When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attempts to generate a config with the following fields:
 
@@ -19,7 +19,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 | Group                     | -                                                        | Resolved using the source Zeder instance                                              |
 | Entry Point URL           | rss > p_zot2 > url2 > url1<br>rss > url2 > p_zot2 > url1 | Field priority for Zeder instance IXTHEO<br>Field priority for Zeder instance KRIMDOK |
 | Harvester Operation       | rss                                                      | If 'rss' is valid, set to 'RSS'<br>Else set to 'CRAWL'                                |
-| Upload Operation          | prodf                                                    | If 'prode' is 'zotat' => set to 'TEST'<br>If 'prodf' is 'zota' => set to 'LIVE'<br>Else set to 'NONE'           |
+| Upload Operation          | prodf                                                    | If 'prodf' is 'zota' => set to 'LIVE'<br>If 'prode' is 'zotat' or 'zota' => set to 'TEST'<br>Else set to 'NONE'           |
 | Online PPN                | eppn                                                     | 1-1 Mapping                                                                           |
 | Print PPN                 | pppn                                                     | 1-1 Mapping                                                                           |
 | Online ISSN               | essn                                                     | 1-1 Mapping (if multiple values are found only the first is taken, delimiter is `;`)                                                                           |
