@@ -34,6 +34,7 @@ The Zotero harvester config is automatically updated every evening at 19:00 with
 - pppn/eppn
 - issn/essn
 - prode/prodf
+- freq
 - license
 - sprz
 - Entry Point URL (fields+priority see above)
