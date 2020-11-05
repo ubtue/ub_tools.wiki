@@ -12,8 +12,10 @@ Validation proceeds conceptually as follows:
 
     3.1. If a record describes a review article and there is a rule for the serial that the record 
          belongs to, then that rule will be applied.
+
     3.2. If a record describes a review article and there is a generic rule for all serials, then
          that rule will be applied.
+
     3.3. If there is a rule for the serial that the record belongs to and any type of article, then
          that rule will be applied.
    
