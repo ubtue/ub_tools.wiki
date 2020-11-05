@@ -35,6 +35,7 @@ Auf diesem Tab ist "DataTables" im Einsatz (ähnlich wie bei Zeder). So werden d
 | Action 1 | Springe auf die Tabs (z.B. "Try RSS", "Try Crawling") und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden).  |
 | Action 2 | Springe auf dden Tab "Try URL" und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden). |
 | Zeder ID | Zeder ID ("Z") |
+| Status | rot: Es wurden bereits Datensätze für diese Zeitschrift geliefert, aber seit längerer Zeit gab es keine neuen Lieferungen mehr<br>gelb: Es gibt aktuelle Errors-Datensätze zu dieser Zeitschrift<br>grün: Es wurden Datensätze geliefert, sind keine Errors vorhanden und die letzte Lieferung liegt im Zeitrahmen<br> grau: Die Zeitschrift steht weder auf LIVE noch auf TEST, oder es wurden noch keine Datensätze geliefert bzw. gibt auch keine Errors. |
 
 Zur Synchronisierung der einzelnen Felder mit Zeder siehe auch: [Zotero Harvester Zeder Interop](https://github.com/ubtue/ub_tools/wiki/Zotero-Harvester-Zeder-Interop)
 
