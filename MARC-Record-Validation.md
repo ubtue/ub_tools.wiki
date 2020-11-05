@@ -19,3 +19,6 @@ Validation proceeds conceptually as follows:
     3.3. If there is a rule for the serial that the record belongs to and any type of article, then
          that rule will be applied.
    
+    3.4. If there is a rule for all serials and any type of article then that rule will be applied.
+
+    After the first matching rule no additional rules will be applied.
