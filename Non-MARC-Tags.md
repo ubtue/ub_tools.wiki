@@ -33,4 +33,5 @@ OAS    | Open-Access Status | Ist ein Datensatz open-access? (Unterfeld a auf "1
 ORI    | "Origin", der Name der Datei aus der der Datensatz ursprünglich vom BSZ kam.
 SIG    | Signatur | z.B. Standort / Regal in der Bibliothek
 TIM    | Time Ranges | Kommaseparierte Zeitsuchenbereiche in $a
+ZID    | Zeder ID + Instanz | $a = Zeder ID, $b = Instanz
 ZWI    | "Zwitter" => Kennzeichnung von zusammengefügten Datensätzen bzw. elektronischen und gedruckten Versionen | PPN Nummern der übergeordneten Werke, die nach dem Zusammenfügen weggefallen sind und das Maximum der Erscheinungsjahre der kombinierten Werke
