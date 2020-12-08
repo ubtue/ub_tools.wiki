@@ -111,7 +111,7 @@ pipeline stages are listed below in order:
 The mode of delivery depends on the server hosting the pipeline: On Nu, all journals earmarked for testing are harvested and delivered. On ub28, all journals earmarked for 
 production are harvested and delivered.
 
-## Validation
+## Validation<a name="user-content-validation"></a>
 Once the Zotero harvester generates MARC 21 records for all harvested records, they are validated for errors by the `validate_harvested_records` tool. This whole mechanism is based on "expectation values" for the corresponding MARC 21 fields.
 
 - _ALWAYS_: The field must be present in all records.
