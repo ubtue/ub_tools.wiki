@@ -32,6 +32,7 @@ LOK    | Lokalsatz | hängt vom lokalen Tag ab, siehe erstes $0 Feld. Lokalsatz 
 OAS    | Open-Access Status | Ist ein Datensatz open-access? (Unterfeld a auf "1" gesetzt.)
 ORI    | "Origin", der Name der Datei aus der der Datensatz ursprünglich vom BSZ kam.
 SIG    | Signatur | z.B. Standort / Regal in der Bibliothek
+SPR    | is a superior work that has existing inferior works |
 TIM    | Time Ranges | Kommaseparierte Zeitsuchenbereiche in $a
 ZID    | Zeder ID + Instanz | $a = Zeder ID, $b = Instanz
 ZWI    | "Zwitter" => Kennzeichnung von zusammengefügten Datensätzen bzw. elektronischen und gedruckten Versionen | PPN Nummern der übergeordneten Werke, die nach dem Zusammenfügen weggefallen sind und das Maximum der Erscheinungsjahre der kombinierten Werke
