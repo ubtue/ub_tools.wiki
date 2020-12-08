@@ -133,7 +133,13 @@ This whole mechanism is based on "expectation values" for the corresponding MARC
 - _SOMETIMES_: The subfield is allowed to be present or missing, depending on the provided information.
 - _IGNORE_: The subfield should completely be ignored by the QA process.
 
-If a particular record's field distribution deviates from the gold standard assigned to its parent journal, it's marked to be delinquent. All delinquent records are then extracted from the original 
+#### Rule Propagation
+Rules are always applied on the basis of a MARC field and not a subfield.  What that means is that if any rules are found for a field's subfields the rule propagation stops at that point.  For example: if you have a record for Journal XXXX and field NNN is being tested.  If there are any subfield rules for Journal XXXX and field NNN, any rules for field NNN that apply to all journals will not be applied!
+The order in which the rules are applied depends on the type of record.  We distinguish _review articles_ and _regular articles_.  The rule chain for regular articles is as follows:
+If there are serial-specific rules for subfields of a field, those will be applied.  If there are no serial-specific rules for subfields of a field but there are rules for all serials and that field, then those rules will be applied.<br />
+For review articles, the order is rules for a specific serials and review articles followed by generic rules for review articles irrespective of a specific serial.  Finally if none of those rules matched the rules for non-review articles mentioned above will be applied.
+
+If a particular record fails to meet the requirements of any applicable rules it is marked to be delinquent. All delinquent records are then extracted from the original 
 MARC-XML files to prevent them from being uploaded to the BSZ servers. They are instead saved to a secondary file for later perusal (see ZE020110\FID-Projekte\Default and Default_Test).
 
 ## Archival
