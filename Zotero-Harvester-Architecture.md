@@ -124,17 +124,14 @@ For every records, the following rules will aways be tested:<br />
 
 ### User-configurable Validation
 
+In our web interface 4 different types of rules may be created:<br />
+Rules that are specific to an individual serial (= typically a journal) and those that apply to all serials.  Both types of rules can be optionally be restricted to apply only to review articles.
+
 This whole mechanism is based on "expectation values" for the corresponding MARC 21 subfields.
 
 - _ALWAYS_: The subfield must be present in all records.
 - _SOMETIMES_: The subfield is allowed to be present or missing, depending on the provided information.
 - _IGNORE_: The subfield should completely be ignored by the QA process.
-
-The expectation values can be viewed via the web interface. They can either be global (for all journals) or related to one specific journal. Journal-specific settings can be edited by all users via the web interface, but global settings can only be changed by the development team directly in the database.
-
-When a journal is harvested for the first time, its records are parsed to determine the distribution of fields. If there is no global expectation value for an occurring field, the field is then assigned an expectation value.
-
-These settings are then used as the gold standard with which all future records are compared. It is therefore important that the first batch of records of a given journal are representative of all records that belong to it. However, the configuration can still be changed manually via the web interface.
 
 If a particular record's field distribution deviates from the gold standard assigned to its parent journal, it's marked to be delinquent. All delinquent records are then extracted from the original 
 MARC-XML files to prevent them from being uploaded to the BSZ servers. They are instead saved to a secondary file for later perusal (see ZE020110\FID-Projekte\Default and Default_Test).
