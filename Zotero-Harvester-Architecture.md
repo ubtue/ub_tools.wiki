@@ -112,11 +112,23 @@ The mode of delivery depends on the server hosting the pipeline: On Nu, all jour
 production are harvested and delivered.
 
 ## Validation<a name="user-content-validation"></a>
-Once the Zotero harvester generates MARC 21 records for all harvested records, they are validated for errors by the `validate_harvested_records` tool. This whole mechanism is based on "expectation values" for the corresponding MARC 21 fields.
+Once the Zotero harvester generates MARC 21 records for all harvested records, they are validated for errors by the `validate_harvested_records` tool. 
 
-- _ALWAYS_: The field must be present in all records.
-- _SOMETIMES_: The field is allowed to be present or missing, depending on the provided information.
-- _IGNORE_: The field should completely be ignored by the qa process.
+### Internal (hard-coded) Standard Validation (applied to all records)
+
+For every records, the following rules will aways be tested:<br />
+* that the control fields 001, 003, und 007 exist.
+* that the subfield 245$a exists.
+* that either a field 100 or a field 700 exists. (Existence of both is also valid.)
+* that, if a field 655 exists, it contains the subfields a, 0, 0 (yes, twice!), and 2.
+
+### User-configurable Validation
+
+This whole mechanism is based on "expectation values" for the corresponding MARC 21 subfields.
+
+- _ALWAYS_: The subfield must be present in all records.
+- _SOMETIMES_: The subfield is allowed to be present or missing, depending on the provided information.
+- _IGNORE_: The subfield should completely be ignored by the QA process.
 
 The expectation values can be viewed via the web interface. They can either be global (for all journals) or related to one specific journal. Journal-specific settings can be edited by all users via the web interface, but global settings can only be changed by the development team directly in the database.
 
