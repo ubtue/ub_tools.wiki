@@ -31,6 +31,7 @@ GEO    | Von aus 044 erzeugte geographische, hierarchische Schlagwortketten
 LOK    | Lokalsatz | hängt vom lokalen Tag ab, siehe erstes $0 Feld. Lokalsatz formt Gruppen je nach Institution  "Lokale Blöcke" 
 OAS    | Open-Access Status | Ist ein Datensatz open-access? (Unterfeld a auf "1" gesetzt.)
 ORI    | "Origin", der Name der Datei aus der der Datensatz ursprünglich vom BSZ kam.
+REL    | Religious Studies | A "1" in subfield $a
 SIG    | Signatur | z.B. Standort / Regal in der Bibliothek
 SPR    | is a superior work that has existing inferior works |
 TIM    | Time Ranges | Kommaseparierte Zeitsuchenbereiche in $a
