@@ -138,7 +138,19 @@ This whole mechanism is based on "expectation values" for the corresponding MARC
 
 #### Rule Propagation
 Rules are always applied on the basis of a MARC field and not a subfield.  What that means is that if any rules are found for a field's subfields the rule propagation stops at that point.  For example: if you have a record for Journal XXXX and field NNN is being tested.  If there are any subfield rules for Journal XXXX and field NNN, any rules for field NNN that apply to all journals will not be applied!
-The order in which the rules are applied depends on the type of record.  We distinguish _review articles_ and _regular articles_.  The rule chain for regular articles is as follows:
+
+The order in which the rules are applied depends on the type of record:
+
+For **regular articles**:
+* journal settings
+* global settings
+
+For **review articles**:
+* journal settings (review)
+* global settings (review)
+* journal settings (regular articles)
+* global settings (regular articles)
+
 If there are serial-specific rules for subfields of a field, those will be applied.  If there are no serial-specific rules for subfields of a field but there are rules for all serials and that field, then those rules will be applied.<br />
 For review articles, the order is rules for a specific serials and review articles followed by generic rules for review articles irrespective of a specific serial.  Finally if none of those rules matched the rules for non-review articles mentioned above will be applied.
 
