@@ -14,10 +14,10 @@ Nur intern:
 | Number of running processes | Zeigt an, wieviele Prozesse im Hintergrund laufen. Ist diese Zahl > 0, so dauern Tests länger (da z.B. mehrere Personen gleichzeitig Testläufe durchführen). |
 
 Lieferzustände für Zeitschriften:
-* None: Noch keine gelieferten Datensätze verfügbar
-* Success: Datensätze erfolgreich geliefert, kein zeitlicher Verzug
-* Warning: Mindestens ein Fehler aufgetreten, noch kein zeitlicher Verzug
-* Error: Zeitlicher Verzug + ggf. aufgetretene Fehler
+* ![#555555](https://via.placeholder.com/15/555555/000000?text=+) `None`: Noch keine gelieferten Datensätze verfügbar
+* ![#009900](https://via.placeholder.com/15/009900/000000?text=+) `Success`: Datensätze erfolgreich geliefert, kein zeitlicher Verzug
+* ![#FFFF00](https://via.placeholder.com/15/FFFF00/000000?text=+) `Warning`:  Mindestens ein Fehler aufgetreten, noch kein zeitlicher Verzug
+* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `Error`:  Zeitlicher Verzug + ggf. aufgetretene Fehler
 
 ## Tab: List Journals
 Zeigt eine Liste aller erfassten Zeitschriften an. Die Liste kann nur vom Team FID-Entwicklung bearbeitet werden und wird bei Bedarf halbautomatisch aus Zeder ausgelesen.
