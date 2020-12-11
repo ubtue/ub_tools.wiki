@@ -78,6 +78,10 @@ Folgende Zustände sind möglich:
 * ![#555555](https://via.placeholder.com/15/555555/000000?text=+) Ignore: Der Datensatz ist irrelevant und kann übersprungen werden
 * ![#0000ff](https://via.placeholder.com/15/0000ff/000000?text=+) Reset: Der Datensatz war bereits in einem finalen Zustand (z.B. Automatic, Manual oder Ignore) und wurde zurückgesetzt => er wird jetzt erneut vom Harvester verarbeitet.
 
+## QA settings
+Diese Ansicht kann geöffnet werden, indem man in der Ansicht "Delivered records" auf "Show QA settings" klickt.
+Genauere Informationen befinden sich auf der Seite [Zotero-Harvester-Architecture.](https://github.com/ubtue/ub_tools/wiki/Zotero-Harvester-Architecture#user-content-validation)
+
 ## Hinweise zu häufigen Fehlern
 ### Datumsfehler
 z.B.: TimeUtil::StringToStructTm: don't know how to convert "Sun, 24 Jun 2018 19:22:50 GMT" to a Date instance!
