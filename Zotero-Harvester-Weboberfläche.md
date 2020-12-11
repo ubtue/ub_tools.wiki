@@ -2,7 +2,7 @@ Nur intern:
 - Test: http://nu.ub.uni-tuebingen.de/zotero_cgi
 - Live: http://ub28.uni-tuebingen.de/zotero_cgi
 
-## Allgemein
+# Allgemein
 
 Über diese Oberfläche können verschiedene Harvesting-Verfahren getestet werden. Beim Testen in der Oberfläche findet keine Lieferung ans BSZ statt.
 
@@ -67,6 +67,9 @@ Da wir noch ganz am Anfang mit dem Harvesting-Verfahren stehen, ist Crawling mom
 
 ### Tab: Try URL
 In diesem Tab kann eine einzelne URL mit den Einstellungen für eine Zeitschrift getestet werden, auch wenn die URL z.B. derzeit nicht mehr im RSS-Feed auftaucht.
+
+## Delivered records
+Dieser View kann aufgerufen werden, indem man in der Zeitschriftenliste entweder auf die Spalte "Delivery Mode" oder "Status" klickt.
 
 ## Hinweise zu häufigen Fehlern
 ### Datumsfehler
