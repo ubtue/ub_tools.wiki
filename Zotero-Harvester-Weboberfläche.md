@@ -69,7 +69,14 @@ Da wir noch ganz am Anfang mit dem Harvesting-Verfahren stehen, ist Crawling mom
 In diesem Tab kann eine einzelne URL mit den Einstellungen für eine Zeitschrift getestet werden, auch wenn die URL z.B. derzeit nicht mehr im RSS-Feed auftaucht.
 
 ## Delivered records
-Dieser View kann aufgerufen werden, indem man in der Zeitschriftenliste entweder auf die Spalte "Delivery Mode" oder "Status" klickt.
+Dieser View kann aufgerufen werden, indem man in der Zeitschriftenliste entweder auf die Spalte "Delivery Mode" oder "Status" klickt. 
+
+Folgende Zustände sind möglich:
+* ![#00ff00](https://via.placeholder.com/15/00ff00/000000?text=+) Automatic: Der Datensatz wurde automatisch geliefert
+* ![#ff0000](https://via.placeholder.com/15/ff0000/000000?text=+) Error: Es gab einen Fehler, der Datensatz wird beim nächsten Durchlauf erneut heruntergeladen
+* ![#00ffff](https://via.placeholder.com/15/00ffff/000000?text=+) Manual: Der Datensatz wurde manuell ans BSZ hochgeladen (z.B. per zotkat) und wird nicht mehr vom Harvester verarbeitet
+* ![#555555](https://via.placeholder.com/15/555555/000000?text=+) Ignore: Der Datensatz ist irrelevant und kann übersprungen werden
+* ![#0000ff](https://via.placeholder.com/15/0000ff/000000?text=+) Reset: Der Datensatz war bereits in einem finalen Zustand (z.B. Automatic, Manual oder Ignore) und wurde zurückgesetzt => er wird jetzt erneut vom Harvester verarbeitet.
 
 ## Hinweise zu häufigen Fehlern
 ### Datumsfehler
