@@ -13,6 +13,12 @@ Nur intern:
 | Help/Manual | Link auf diese Wiki-Seite |
 | Number of running processes | Zeigt an, wieviele Prozesse im Hintergrund laufen. Ist diese Zahl > 0, so dauern Tests länger (da z.B. mehrere Personen gleichzeitig Testläufe durchführen). |
 
+Lieferzustände für Zeitschriften:
+* None: Noch keine gelieferten Datensätze verfügbar
+* Success: Datensätze erfolgreich geliefert, kein zeitlicher Verzug
+* Warning: Mindestens ein Fehler aufgetreten, noch kein zeitlicher Verzug
+* Error: Zeitlicher Verzug + ggf. aufgetretene Fehler
+
 ## Tab: List Journals
 Zeigt eine Liste aller erfassten Zeitschriften an. Die Liste kann nur vom Team FID-Entwicklung bearbeitet werden und wird bei Bedarf halbautomatisch aus Zeder ausgelesen.
 
