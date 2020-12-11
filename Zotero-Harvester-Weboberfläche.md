@@ -13,12 +13,6 @@ Nur intern:
 | Help/Manual | Link auf diese Wiki-Seite |
 | Number of running processes | Zeigt an, wieviele Prozesse im Hintergrund laufen. Ist diese Zahl > 0, so dauern Tests länger (da z.B. mehrere Personen gleichzeitig Testläufe durchführen). |
 
-Lieferzustände für Zeitschriften:
-* ![#555555](https://via.placeholder.com/15/555555/000000?text=+) `None`: Noch keine gelieferten Datensätze verfügbar
-* ![#009900](https://via.placeholder.com/15/009900/000000?text=+) `Success`: Datensätze erfolgreich geliefert, kein zeitlicher Verzug
-* ![#FFFF00](https://via.placeholder.com/15/FFFF00/000000?text=+) `Warning`:  Mindestens ein Fehler aufgetreten, noch kein zeitlicher Verzug
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `Error`:  Zeitlicher Verzug + ggf. aufgetretene Fehler
-
 ## Tab: List Journals
 Zeigt eine Liste aller erfassten Zeitschriften an. Die Liste kann nur vom Team FID-Entwicklung bearbeitet werden und wird bei Bedarf halbautomatisch aus Zeder ausgelesen.
 
@@ -41,7 +35,7 @@ Auf diesem Tab ist "DataTables" im Einsatz (ähnlich wie bei Zeder). So werden d
 | Action 1 | Springe auf die Tabs (z.B. "Try RSS", "Try Crawling") und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden).  |
 | Action 2 | Springe auf dden Tab "Try URL" und wähle die passende Zeitschrift aus. (Dort werden je nach Verfahren weitere Details angezeigt, anschließend kann der entsprechende Vorgang gestartet werden). |
 | Zeder ID | Zeder ID ("Z") |
-| Status | rot: Es wurden bereits Datensätze für diese Zeitschrift geliefert, aber seit längerer Zeit gab es keine neuen Lieferungen mehr<br>gelb: Es gibt aktuelle Errors-Datensätze zu dieser Zeitschrift<br>grün: Es wurden Datensätze geliefert, sind keine Errors vorhanden und die letzte Lieferung liegt im Zeitrahmen<br> grau: Die Zeitschrift steht weder auf LIVE noch auf TEST, oder es wurden noch keine Datensätze geliefert bzw. gibt auch keine Errors. |
+| Status | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Es wurden bereits Datensätze für diese Zeitschrift geliefert, aber seit längerer Zeit gab es keine neuen Lieferungen mehr<br>![#FFFF00](https://via.placeholder.com/15/FFFF00/000000?text=+) Es gibt aktuelle Errors-Datensätze zu dieser Zeitschrift<br>![#009900](https://via.placeholder.com/15/009900/000000?text=+) Es wurden Datensätze geliefert, sind keine Errors vorhanden und die letzte Lieferung liegt im Zeitrahmen<br> ![#555555](https://via.placeholder.com/15/555555/000000?text=+) Die Zeitschrift steht weder auf LIVE noch auf TEST, oder es wurden noch keine Datensätze geliefert bzw. gibt auch keine Errors. |
 
 Zur Synchronisierung der einzelnen Felder mit Zeder siehe auch: [Zotero Harvester Zeder Interop](https://github.com/ubtue/ub_tools/wiki/Zotero-Harvester-Zeder-Interop)
 
