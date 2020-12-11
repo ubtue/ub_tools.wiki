@@ -119,7 +119,6 @@ Once the Zotero harvester generates MARC 21 records for all harvested records, t
 For every records, the following rules will aways be tested:<br />
 * that the control fields 001, 003, und 007 exist.
 * that the subfield 245$a exists.
-* that either a field 100 or a field 700 exists. (Existence of both is also valid.)
 * that, if a field 655 exists, it contains the subfields a, 0, 0 (yes, twice!), and 2 with specific content:
   * a = "Rezension"
   * 0 = (DE-588)4049712-4
