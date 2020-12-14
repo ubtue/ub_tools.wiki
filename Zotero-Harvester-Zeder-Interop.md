@@ -24,7 +24,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 | Print PPN                 | pppn                                                     | 1-1 Mapping                                                                           |
 | Online ISSN               | essn                                                     | 1-1 Mapping (if multiple values are found only the first is taken, delimiter is `;`)                                                                           |
 | Print ISSN                | issn                                                     | 1-1 Mapping (if multiple values are found only the first is taken, delimiter is `;`)                                                                           |
-| Update Window             | freq                                                     | Converted to an admissible range in days for a given year                             |
+| Update Window             | freq                                                     | Converted to an admissible range in days for a given year<br>=> (365 / freq) * 1.5                             |
 | Expected Languages        | sprz                                                     | 1-1 Mapping                                                                           |
 | SSGN                      | ber                                                      | 1-1 Mapping                                                                           |
 | License                   | oacc                                                     | 1-1 Mapping                                                                           |
