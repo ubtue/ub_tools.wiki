@@ -28,6 +28,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 | Expected Languages        | sprz                                                     | 1-1 Mapping                                                                           |
 | SSGN                      | ber                                                      | 1-1 Mapping                                                                           |
 | License                   | oacc                                                     | 1-1 Mapping                                                                           |
+| Selective Evaluation      | ausw                                                     | true if value is "selek"                                                                        |
 
 ## Update (existing journals)
 The Zotero harvester config is automatically updated every evening at 19:00 with the help of the `update_zotero_enhancement_maps.sh` script. Only the following fields are updated:
@@ -37,6 +38,7 @@ The Zotero harvester config is automatically updated every evening at 19:00 with
 - freq
 - license
 - sprz
+- ausw
 - Entry Point URL (fields+priority see above)
 
 The goal is to automatically update as many fields as possible from zeder. However, since lots of config settings have been adjusted manually after syncing, this needs to be done step by step.
