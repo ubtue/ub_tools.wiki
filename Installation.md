@@ -13,9 +13,11 @@ https://raw.githubusercontent.com/ubtue/ub_tools/master/cpp/data/installer/scrip
 
 Das Skript kann z.B. einzeln per curl heruntergeladen und in /tmp ausgeführt werden. Es ist nicht nötig, vorab bereits  ub_tools komplett herunterzuladen. Das Skript erkennt um welches Betriebssystem es sich handelt (CentOS/Ubuntu), installiert die benötigten Pakete und startet dann das ub_tools-interne Installationsprogramm.
 
-`/tmp/install_ubtools.sh ixtheo`
+Alle Parameter werden ans ub_tools Installationsprogramm weitergegeben. Man kann also auch Zusatzparameter wie z.B. `--omit-cronjobs` übergeben um zu verhindern, dass cronjobs eingerichtet werden (z.B. für Entwicklungssysteme).
 
-Alle Parameter werden ans ub_tools Installationsprogramm weitergegeben. Man kann also auch Zusatzparameter wie z.B. `--omit-cronjobs` übergeben um zu verhindern, dass cronjobs eingerichtet werden (z.B. für Entwicklungssysteme). 
+`/tmp/install_ubtools.sh vufind ixtheo --test --omit-cronjobs --omit-systemctl`
+
+Es gibt auch andere Verwendungsmöglichkeiten, mit denen z.B. ausschließlich ub_tools, ein fulltext-backend oder eine andere vufind-Variante mit / ohne cronjobs/systemctl installiert werden kann.
 
 Siehe auch: [Installer (cpp)](https://github.com/ubtue/ub_tools/blob/master/cpp/installer.cc)
 
