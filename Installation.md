@@ -12,6 +12,8 @@ Als schnelles Beispiel für die notwendigen Schritte bei der Installation (insbe
 * [IxTheo-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/ixtheo-ubuntu/Dockerfile)
 * [KrimDok-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/krimdok-ubuntu/Dockerfile)
 
+Beispiele für weitere manuell bereitzustellende Dateien (z.B. `apache config`, `local_overrides`) können im selben Ordner wie das jeweilige Dockerfile eingesehen werden. 
+
 Zu Installation kann folgendes Skript verwendet werden:
 https://raw.githubusercontent.com/ubtue/ub_tools/master/cpp/data/installer/scripts/install_ubtools.sh
 
