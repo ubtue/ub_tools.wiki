@@ -8,6 +8,10 @@ Für die Installation muss zunächst ub_tools als Basissystem installiert werden
 TueFind basiert auf der Open-Source-Suchmaschine VuFind. ub_tools stellt alle Werkzeuge bereit um die Aktualisierung der Bestände und einige spezielle Features von TueFind zu gewährleisten. 
 
 ## Installation
+Als schnelles Beispiel für die notwendigen Schritte bei der Installation (insbesondere für Test/Entwicklungsmaschinen) können folgende Dockerfiles herangezogen werden:
+* [IxTheo-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/ixtheo-ubuntu/Dockerfile)
+* [KrimDok-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/krimdok-ubuntu/Dockerfile)
+
 Zu Installation kann folgendes Skript verwendet werden:
 https://raw.githubusercontent.com/ubtue/ub_tools/master/cpp/data/installer/scripts/install_ubtools.sh
 
@@ -17,9 +21,9 @@ Alle Parameter werden ans ub_tools Installationsprogramm weitergegeben. Man kann
 
 `/tmp/install_ubtools.sh vufind ixtheo --test --omit-cronjobs`
 
-Es gibt auch andere Verwendungsmöglichkeiten, mit denen z.B. ausschließlich ub_tools, ein fulltext-backend oder eine andere vufind-Variante mit / ohne cronjobs/systemctl installiert werden kann.
+Es gibt auch andere Verwendungsmöglichkeiten, mit denen z.B. ausschließlich ub_tools, ein fulltext-backend oder eine andere vufind-Variante mit/ohne cronjobs/systemctl installiert werden kann.
 
-Siehe auch: [Installer (cpp)](https://github.com/ubtue/ub_tools/blob/master/cpp/installer.cc)
+Für erweiterte Optionen, siehe [Installer (cpp)](https://github.com/ubtue/ub_tools/blob/master/cpp/installer.cc).
 
 ### Was passiert im Installationsprozess?
 Eine grobe Liste der Schritte die in install_ubtools.sh und installer.cc gemeinsam durchgeführt werden:
@@ -35,9 +39,7 @@ Eine grobe Liste der Schritte die in install_ubtools.sh und installer.cc gemeins
 
 ## Weitere manuelle Schritte
 
-Beispiele zu weiteren manuellen Schritten die nicht vom Installer durchgeführt werden, können in folgenden Dockerfiles angesehen werden:
-* [IxTheo-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/ixtheo-ubuntu/Dockerfile)
-* [KrimDok-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/krimdok-ubuntu/Dockerfile)
+Beispiele zu den meisten manuellen Schritten die nicht vom Installer durchgeführt werden, können ebenfalls in den Dockerfiles angesehen werden (siehe oben).
 
 Dies umfasst z.B.:
 * Apache-Konfiguration
