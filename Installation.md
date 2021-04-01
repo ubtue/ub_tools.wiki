@@ -15,7 +15,7 @@ Das Skript kann z.B. einzeln per curl heruntergeladen und in /tmp ausgeführt we
 
 Alle Parameter werden ans ub_tools Installationsprogramm weitergegeben. Man kann also auch Zusatzparameter wie z.B. `--omit-cronjobs` übergeben um zu verhindern, dass cronjobs eingerichtet werden (z.B. für Entwicklungssysteme).
 
-`/tmp/install_ubtools.sh vufind ixtheo --test --omit-cronjobs --omit-systemctl`
+`/tmp/install_ubtools.sh vufind ixtheo --test --omit-cronjobs`
 
 Es gibt auch andere Verwendungsmöglichkeiten, mit denen z.B. ausschließlich ub_tools, ein fulltext-backend oder eine andere vufind-Variante mit / ohne cronjobs/systemctl installiert werden kann.
 
