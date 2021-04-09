@@ -7,6 +7,11 @@ Als locale sollte immer `en_US.UTF-8` gesetzt sein, da sonst die cpp-Programme n
 Für die Installation muss zunächst ub_tools als Basissystem installiert werden. Bei Bedarf kann TueFind in der entsprechenden Ausführung (IxTheo/KrimDok) gleich mit installiert werden.
 TueFind basiert auf der Open-Source-Suchmaschine VuFind. ub_tools stellt alle Werkzeuge bereit um die Aktualisierung der Bestände und einige spezielle Features von TueFind zu gewährleisten. 
 
+## Voraussetzungen
+Während der Installation werden auch die Basiskomponenten wie MySQL, Apache etc. installiert. Es sollte also auf dem Rechner insbesondere noch keine MySQL-Installation vorhanden sein, da der Installationsprozess den default root Benutzer mit leerem Passwort voraussetzt. Die Zugangsdaten können selbstverständlich nach erfolgreicher Installation noch nachträglich geändert werden.
+
+Außerdem ist nur eine der auswählbaren Installationsarten möglich. Also beispielsweise kann `krimdok` nicht gemeinsam mit `ixtheo` auf der selben Maschine installiert werden.
+
 ## Installation
 Als schnelles Beispiel für die notwendigen Schritte bei der Installation (insbesondere für Test/Entwicklungsmaschinen) können folgende Dockerfiles herangezogen werden:
 * [IxTheo-Dockerfile](https://github.com/ubtue/ub_tools/blob/master/docker/ixtheo-ubuntu/Dockerfile)
