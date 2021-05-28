@@ -64,8 +64,10 @@ Dies umfasst z.B.:
   * Um Fehlermeldungen der Marc-Pipeline im laufenden Betrieb zu bekommen, sollten [Anpassungen an den E-Mail-Einstellungen](https://github.com/ubtue/ub_tools/wiki/Fehlerbenachrichtigung-einrichten) vorgenommen werden.
 * innodb_file_per_table=ON (für MariaDB)
 * Elasticsearch Konfiguration (bei Bedarf)
-  * Lokale Maschine verwenden oder nicht?
-  * Falls ja => Backup einrichten
+  * Lokale Maschine verwenden oder nicht? Falls ja
+    * installieren
+    * `systemctl enable elasticsearch` nicht vergessen!
+    * Backup einrichten, Infos dazu siehe cpp/elasticsearch/backup
 
 Je nach Betriebssystem müssen Außerdem ggf. weitere Punkte eingerichtet werden, z.B. insbesondere unter CentOS die Konfiguration der Firewall. (Es ist ggf. ratsam die Firewall während der Installation zu deaktivieren, da insbesondere Composer auf eine Vielzahl externer Webseiten zugreift um die benötigten Pakete herunterzuladen.)
 
