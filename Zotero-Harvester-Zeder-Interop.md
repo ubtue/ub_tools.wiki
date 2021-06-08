@@ -18,7 +18,7 @@ When importing a new entry from Zeder, the `zeder_to_zotero_importer` tool attem
 | Zeder Modified Timestamp  | Mtime                                                    | 1-1 Mapping                                                                           |
 | Group                     | -                                                        | Resolved using the source Zeder instance                                              |
 | Entry Point URL           | rss > p_zot2 > url2 > url1<br>rss > url2 > p_zot2 > url1 | Field priority for Zeder instance IXTHEO<br>Field priority for Zeder instance KRIMDOK |
-| Harvester Operation       | rss                                                      | If 'rss' is valid, set to 'RSS'<br>Else set to 'CRAWL'                                |
+| Harvester Operation       | rss                                                      | If 'rss' is valid, set to 'RSS'<br>Else set to 'CRAWL'<br>A manually set value `APIQUERY` in the `zotero_harvester.conf` is _not_ overwritten                                |
 | Upload Operation          | prodf                                                    | If 'prodf' is 'zota' => set to 'LIVE'<br>If 'prode' is 'zotat' or 'zota' => set to 'TEST'<br>Else set to 'NONE'           |
 | Online PPN                | eppn                                                     | 1-1 Mapping                                                                           |
 | Print PPN                 | pppn                                                     | 1-1 Mapping                                                                           |
