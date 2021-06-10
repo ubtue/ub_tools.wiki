@@ -1,3 +1,8 @@
+Im Ubuntu-Installer müssen folgende Optionen gesetzt werden:
+- General type: Satellite system 
+- System mail name: DNS Servername, z.B. sobek.ub.uni-tuebingen.de
+- SMTP relay host: smtpserv.uni-tuebingen.de
+
 Da, wenn Probleme bei den Cron-Jobs auftreten zum Teil nur Emails an
 Root versendet werden, sollte mit Postfix eine E-Mail-Benachrichtigung eingerichtet werden:
 
