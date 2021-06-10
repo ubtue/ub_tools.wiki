@@ -61,7 +61,8 @@ Dies umfasst z.B.:
     <code>alter user 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '\<passwd\>‘; flush privileges;</code>
 * VuFind-Maschinenkonfiguration (local_overrides)
 * Postfix / Mailserver-Konfiguration
-  * Um Fehlermeldungen der Marc-Pipeline im laufenden Betrieb zu bekommen, sollten [Anpassungen an den E-Mail-Einstellungen](https://github.com/ubtue/ub_tools/wiki/Fehlerbenachrichtigung-einrichten) vorgenommen werden.
+  * Die Pipeline-Programme verwenden i.d.R. unser cpp/send_mail-Programm zum Versenden von Mails, das direkt über SMTP mit dem Uni Mailserver kommuniziert
+  * Für PHP-seitigen Mailversand als auch für systemseitige Fehler beim Starten von cronjobs (mails an root@<server>) muss trotzdem ein Postfix-Server eingerichtet werden. Hierzu sollten auch [Anpassungen an den E-Mail-Einstellungen](https://github.com/ubtue/ub_tools/wiki/Fehlerbenachrichtigung-einrichten) vorgenommen werden.
 * innodb_file_per_table=ON (für MariaDB)
 * Elasticsearch Konfiguration (bei Bedarf)
   * Lokale Maschine verwenden oder nicht? Falls ja
