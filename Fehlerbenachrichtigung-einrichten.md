@@ -8,7 +8,7 @@ Root versendet werden, sollte mit Postfix eine E-Mail-Benachrichtigung eingerich
 
 	PROJECT=[ixtheo|krimdok] # Bitte eins wählen!
     yum install postfix
-    echo "root:           $PROJEKT-team@ub.uni-tuebingen.de" >> /etc/aliases
+    echo "root:           $PROJECT-team@ub.uni-tuebingen.de" >> /etc/aliases
     newaliases
     systemctl restart postfix.service
 
