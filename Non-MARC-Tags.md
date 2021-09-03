@@ -26,6 +26,7 @@ BIR    | Bible Ranges | Kommaseparierte Bibelstellenbereiche im Format `XXXXXXXX
 BSP    | Bundle Superior | Uplink auf ein Subskriptionspaket
 CAL    | Canon Law Ranges | Kommaseparierte Codices-Bereiche im Format `XXXXXXXXX_XXXXXXXXX` in $a
 CAN    | Canon Law | A "1" in subfield $a
+ELC    | Elektronisch ja/nein (z.B. online-Artikel) | 
 FUL    | Interne URL zum Import der Volltexte per CGI von MySQL nach Solr | Interne URL (localhost)
 GEO    | Von aus 044 erzeugte geographische, hierarchische Schlagwortketten
 LOK    | Lokalsatz | hängt vom lokalen Tag ab, siehe erstes $0 Feld. Lokalsatz formt Gruppen je nach Institution  "Lokale Blöcke" 
