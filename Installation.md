@@ -69,6 +69,8 @@ Dies umfasst z.B.:
     * installieren
     * `systemctl enable elasticsearch` nicht vergessen!
     * Backup einrichten, Infos dazu siehe cpp/elasticsearch/backup
+* Swapfile Größe prüfen
+  * z.B. unter Ubuntu Standard ca. 2GB (falls es keine Partition gibt), sollte auf 8GB erhöht werden.
 
 Je nach Betriebssystem müssen Außerdem ggf. weitere Punkte eingerichtet werden, z.B. insbesondere unter CentOS die Konfiguration der Firewall. (Es ist ggf. ratsam die Firewall während der Installation zu deaktivieren, da insbesondere Composer auf eine Vielzahl externer Webseiten zugreift um die benötigten Pakete herunterzuladen.)
 
