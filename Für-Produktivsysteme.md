@@ -10,3 +10,5 @@ Außerdem kann es sich aus Gründen der Suchmaschinenoptimierung + Benutzerfreun
 
 Zusätzlich sollte pro VirtualHost ein AliasMatch für die zutreffende robots.txt eingerichtet werden:
 AliasMatch ^/robots.txt$ /usr/local/vufind/public/robots/ixtheo.txt
+
+Falls eine Firewall eingesetzt wird, sollte die BSZ FTP Verbindung geprüft werden. Hierfür ist ggf. die Verwendung des ip_conntrack_ftp Kernel-Modul notwendig (eintragen /etc/modules + reboot).
