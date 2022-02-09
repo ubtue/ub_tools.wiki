@@ -12,3 +12,5 @@ Zusätzlich sollte pro VirtualHost ein AliasMatch für die zutreffende robots.tx
 AliasMatch ^/robots.txt$ /usr/local/vufind/public/robots/ixtheo.txt
 
 Falls eine Firewall eingesetzt wird, sollte die BSZ FTP Verbindung geprüft werden. Hierfür ist ggf. die Verwendung des ip_conntrack_ftp Kernel-Modul notwendig (eintragen /etc/modules + reboot).
+
+Zum Datentransfer vom Test- zum Liveserver ist eine Freischaltung in /etc/hosts.allow sinnvoll.
