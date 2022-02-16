@@ -13,6 +13,6 @@ AliasMatch ^/robots.txt$ /usr/local/vufind/public/robots/ixtheo.txt
 
 In der apache Konfiguration sollte die Option X-Frame-Options auf DENY gesetzt werden (oder zumindest sameorigin, siehe security.conf unter Ubuntu).
 
-Falls eine Firewall eingesetzt wird, sollte die BSZ FTP Verbindung geprüft werden. Hierfür ist ggf. die Verwendung des ip_conntrack_ftp Kernel-Modul notwendig (eintragen /etc/modules + reboot).
+Falls eine Firewall eingesetzt wird, sollte die BSZ FTP Verbindung geprüft werden. Hierfür ist ggf. die Verwendung des ip_conntrack_ftp Kernel-Modul notwendig. Dafür die Datei `/etc/sysctl.d/10-conntrack.conf` anlegen mit folgendem Inhalt: `net.netfilter.nf_conntrack_helper=1` und danach neu starten.
 
 Zum Datentransfer vom Test- zum Liveserver ist eine Freischaltung in /etc/hosts.allow sinnvoll.
