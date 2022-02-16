@@ -18,6 +18,8 @@ Die Option X-Frame-Options sollte auf DENY gesetzt werden (oder zumindest sameor
 
 ### Firewall
 
-Falls eine Firewall eingesetzt wird, sollte die BSZ FTP Verbindung geprüft werden. Hierfür ist ggf. die Verwendung des ip_conntrack_ftp Kernel-Modul notwendig. Dafür die Datei `/etc/sysctl.d/10-conntrack.conf` anlegen mit folgendem Inhalt: `net.netfilter.nf_conntrack_helper=1` und danach neu starten.
+Falls eine Firewall eingesetzt wird, sollte die BSZ FTP Verbindung geprüft werden. Zusätzlich zum Anlegen einer entsprechenden Firewall-Regel für Port 21 ist die Verwendung des ip_conntrack_ftp Kernel-Modul notwendig (für die Zweitverbindung). Um das passende Kernel-Modul permanent zu aktvieren, muss ein Eintrag in `/etc/modules.conf` für `nf_conntrack_ftp` hinzugefügt werden.
+Zusätzlich muss die Datei `/etc/sysctl.d/10-conntrack.conf` angelegt und folgender Inhalt eingefügt werden: `net.netfilter.nf_conntrack_helper=1`.
+Anschließend Maschine neu starten.
 
 Zum Datentransfer vom Test- zum Liveserver ist eine Freischaltung in `/etc/hosts.allow` sinnvoll.
