@@ -1,17 +1,22 @@
+### Logrotate
+
 Für Produktivsysteme muss sichergestellt werden, dass die Anforderungen der aktuellen Datenschutzerklärung eingehalten werden. Z.B. muss logrotate so eingerichtet werden, dass Logdaten nach spätestens 90 Tagen gelöscht werden.
 
-/etc/logrotate.d/httpd => "maxage 90" einfügen
+`/etc/logrotate.d/httpd` => `maxage 90` einfügen
 
-Außerdem kann es sich aus Gründen der Suchmaschinenoptimierung + Benutzerfreundlichkeit lohnen, mod_deflate zu verwenden.
+### Apache
+Aus Gründen der Suchmaschinenoptimierung + Benutzerfreundlichkeit lohnt es sich, mod_deflate zu verwenden.
 
 > AddOutputFilterByType DEFLATE text/html text/css text/javascript text/xml application/javascript application/xml
 
 (XML für Sitemaps)
 
 Zusätzlich sollte pro VirtualHost ein AliasMatch für die zutreffende robots.txt eingerichtet werden:
-AliasMatch ^/robots.txt$ /usr/local/vufind/public/robots/ixtheo.txt
+> AliasMatch ^/robots.txt$ /usr/local/vufind/public/robots/ixtheo.txt
 
-In der apache Konfiguration sollte die Option X-Frame-Options auf DENY gesetzt werden (oder zumindest sameorigin, siehe security.conf unter Ubuntu).
+Die Option X-Frame-Options sollte auf DENY gesetzt werden (oder zumindest sameorigin, siehe security.conf unter Ubuntu).
+
+### Firewall
 
 Falls eine Firewall eingesetzt wird, sollte die BSZ FTP Verbindung geprüft werden. Hierfür ist ggf. die Verwendung des ip_conntrack_ftp Kernel-Modul notwendig. Dafür die Datei `/etc/sysctl.d/10-conntrack.conf` anlegen mit folgendem Inhalt: `net.netfilter.nf_conntrack_helper=1` und danach neu starten.
 
