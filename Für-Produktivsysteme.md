@@ -23,3 +23,12 @@ Zusätzlich muss die Datei `/etc/sysctl.d/10-conntrack.conf` angelegt und folgen
 Anschließend Maschine neu starten.
 
 Zum Datentransfer vom Test- zum Liveserver ist eine Freischaltung in `/etc/hosts.allow` sinnvoll.
+
+### Postfix
+
+Für div. Formulare lohnt es sich, den Uni-Spamfilter zu verwenden. TueFind setzt bei den entsprechenden Mails einen Header. Postfix muss so konfiguriert sein, dass es Mails mit diesem Header an einen anderen Mailserver leitet. Dafür sind folgende Schritte notwendig:
+
+- postfix-pcre installieren, falls noch nicht vorhanden
+- `/etc/postfix/header_dependent_relay` anlegen mit folgendem Inhalt: `/^X-TueFind-Spamfilter:.*enabled.*/       FILTER smtp:[a1541.mx.srv.dfn.de]`
+- In `/etc/postfix/main.cf` folgende Zeile hinzufügen: `header_checks = pcre:/etc/postfix/header_dependent_relay`
+
