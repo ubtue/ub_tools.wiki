@@ -22,7 +22,7 @@ Beispiele für weitere manuell bereitzustellende Dateien (z.B. `apache config`, 
 Zu Installation kann folgendes Skript verwendet werden:
 https://raw.githubusercontent.com/ubtue/ub_tools/master/cpp/data/installer/scripts/install_ubtools.sh
 
-Das Skript kann z.B. einzeln per curl heruntergeladen und in /tmp ausgeführt werden. Es ist nicht nötig, vorab bereits  ub_tools komplett herunterzuladen. Das Skript erkennt um welches Betriebssystem es sich handelt (CentOS/Ubuntu), installiert die benötigten Pakete und startet dann das ub_tools-interne Installationsprogramm.
+Das Skript kann z.B. einzeln per curl heruntergeladen und in /tmp ausgeführt werden. Es ist nicht nötig, vorab bereits  ub_tools komplett herunterzuladen. Das Skript installiert die benötigten Pakete und startet dann das ub_tools-interne Installationsprogramm.
 
 Alle Parameter werden ans ub_tools Installationsprogramm weitergegeben. Man kann also auch Zusatzparameter wie z.B. `--omit-cronjobs` übergeben um zu verhindern, dass cronjobs eingerichtet werden (z.B. für Entwicklungssysteme).
 
@@ -41,7 +41,7 @@ Eine grobe Liste der Schritte die in install_ubtools.sh und installer.cc gemeins
 * Benutzer anlegen (vufind für apache, solr für solr)
 * solr in systemd registrieren
 * IxTheo/KrimDok-spezifische Anpassungen durchführen (z.B. solr/vufind-Konfigurationsdateien anpassen, diverse Umgebungsvariablen setzen, cronjobs einrichten)
-* SELinux-Berechtigungen für verschiedene Verzeichnisse hinzufügen (z.B. vufind cache Verzeichnisse)
+* AppArmor-Berechtigungen hinzufügen
 * make ub_tools (dies erfolgt erst am Schluss, da Abhängigkeiten in /usr/local/vufind benötigt werden)
 
 ## Weitere manuelle Schritte
@@ -72,7 +72,7 @@ Dies umfasst z.B.:
 * Swapfile Größe prüfen
   * z.B. unter Ubuntu Standard ca. 2GB (falls es keine Partition gibt), sollte auf 8GB erhöht werden.
 
-Je nach Betriebssystem müssen Außerdem ggf. weitere Punkte eingerichtet werden, z.B. insbesondere unter CentOS die Konfiguration der Firewall. (Es ist ggf. ratsam die Firewall während der Installation zu deaktivieren, da insbesondere Composer auf eine Vielzahl externer Webseiten zugreift um die benötigten Pakete herunterzuladen.)
+Je nach Betriebssystem müssen Außerdem ggf. weitere Punkte eingerichtet werden, z.B. insbesondere bei VMs im ZDV die Konfiguration der Firewall. (Es ist ggf. ratsam die Firewall während der Installation zu deaktivieren, da insbesondere Composer auf eine Vielzahl externer Webseiten zugreift um die benötigten Pakete herunterzuladen.)
 
 Unter Umständen können bei der Installation Fehler auftreten, die auf das Fehlen von Zertifikaten hinweisen. Dann müssen noch die [Zertifikate eingerichtet werden](https://github.com/ubtue/ub_tools/wiki/Zertifikate). Ein [Neustart der Applikation](https://github.com/ubtue/ub_tools/wiki/Starten-und-Wechseln) sollte danach genügen.
 
