@@ -1,9 +1,3 @@
-### Logrotate
-
-Für Produktivsysteme muss sichergestellt werden, dass die Anforderungen der aktuellen Datenschutzerklärung eingehalten werden. Z.B. muss logrotate so eingerichtet werden, dass Logdaten nach spätestens 90 Tagen gelöscht werden.
-
-`/etc/logrotate.d/httpd` => `maxage 90` einfügen
-
 ### Apache
 Aus Gründen der Suchmaschinenoptimierung + Benutzerfreundlichkeit lohnt es sich, mod_deflate zu verwenden.
 
@@ -32,3 +26,16 @@ Für div. Formulare lohnt es sich, den Uni-Spamfilter zu verwenden. TueFind setz
 - `/etc/postfix/header_dependent_relay` anlegen mit folgendem Inhalt: `/^X-TueFind-Spamfilter:.*enabled.*/       FILTER smtp:[a1541.mx.srv.dfn.de]`
 - In `/etc/postfix/main.cf` folgende Zeile hinzufügen: `header_checks = pcre:/etc/postfix/header_dependent_relay`
 
+## Datenschutz
+### Logrotate
+
+Für Produktivsysteme muss sichergestellt werden, dass die Anforderungen der aktuellen Datenschutzerklärung eingehalten werden. Z.B. muss logrotate so eingerichtet werden, dass Logdaten nach spätestens 90 Tagen gelöscht werden.
+
+`/etc/logrotate.d/httpd` => `maxage 90` einfügen
+
+### Referrer-Policy
+
+`/etc/apache2/conf-available/privacy.conf` anlegen und in `conf-enabled` verlinken
+Inhalt: `Header set Referrer-Policy: "same-origin"`
+
+Prüfen mittels: https://webbkoll.dataskydd.net
