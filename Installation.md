@@ -59,7 +59,7 @@ Dies umfasst z.B.:
   * max_input_vars 100000 (ebenfalls für URL shortener + exporte)
   * memory_limit 256M
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
-  * Root-Passwort setzen: 
+  * Root-Passwort setzen (nur auf Testserver, auf Liveserver sollte man die Standardeinstellung auth_socket belassen): 
     <code>alter user 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '\<passwd\>‘; flush privileges;</code>
 * VuFind-Maschinenkonfiguration (local_overrides)
 * Postfix / Mailserver-Konfiguration
