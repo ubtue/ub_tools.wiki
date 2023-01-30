@@ -73,7 +73,7 @@ Dies umfasst z.B.:
     * `systemctl enable elasticsearch` nicht vergessen!
     * Backup einrichten, Infos dazu siehe cpp/elasticsearch/backup
 * unattended-upgrades
-  * Standardmäßig aktiviert => kann dazu führen dass Systemdienste (z.B. MySQL Server) im laufenden Betrieb neu gestartet werden, wenn es  Sicherheitsupdates gibt. Prüfen ob dies gewünscht ist. Ggf. Mailing einrichten.
+  * Standardmäßig aktiviert => kann dazu führen dass Systemdienste (z.B. MySQL Server) im laufenden Betrieb neu gestartet werden, wenn es  Updates gibt. Prüfen ob dies gewünscht ist (je nach Server). Ggf. auf reine Sicherheitsupdates beschränken + Mailing einrichten.
 * Swapfile Größe prüfen
   * z.B. unter Ubuntu Standard ca. 2GB (falls es keine Partition gibt), sollte auf 8GB erhöht werden.
 
