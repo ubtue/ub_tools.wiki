@@ -64,7 +64,7 @@ Dies umfasst z.B.:
     <code>alter user 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '\<passwd\>‘; flush privileges;</code>
 * VuFind-Maschinenkonfiguration (local_overrides)
 * Postfix / Mailserver-Konfiguration
-  * Die Pipeline-Programme verwenden i.d.R. unser cpp/send_mail-Programm zum Versenden von Mails, das direkt über SMTP mit dem Uni Mailserver kommuniziert
+  * Die Pipeline-Programme verwenden i.d.R. unser cpp/send_email-Programm zum Versenden von Mails, das direkt über SMTP mit dem Uni Mailserver kommuniziert
   * Für PHP-seitigen Mailversand als auch für systemseitige Fehler beim Starten von cronjobs (mails an root@<server>) muss trotzdem ein Postfix-Server eingerichtet werden. Hierzu sollten auch [Anpassungen an den E-Mail-Einstellungen](https://github.com/ubtue/ub_tools/wiki/Fehlerbenachrichtigung-einrichten) vorgenommen werden.
   * Außerdem sollte ein Eintrag in `/etc/aliases` erfolgen, so dass Mails an root stattdessen an z.B. ixtheo-team... oder krimdok-team@... geschickt werden. Das ist notwendig damit wir in bestimmten Fehlerfällen eine Mail-Benachrichtigung erhalten (z.B. fehlerhafter crontab-Eintrag).
 * innodb_file_per_table=ON (für MariaDB)
