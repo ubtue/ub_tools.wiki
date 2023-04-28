@@ -58,6 +58,7 @@ Dies umfasst z.B.:
 * PHP-Konfiguration
   * max_input_vars 100000 (ebenfalls für URL shortener + exporte)
   * memory_limit 256M
+  * upload_max_filesize + post_max_size=100M (Zweitveröffentlichungsservice)
   * PHP >= 8.0: opcache.jit_buffer_size=100M (sonst gilt default 0 und der JIT ist inaktiv)
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
   * Root-Passwort setzen (nur auf Testserver, auf Liveserver sollte man die Standardeinstellung auth_socket belassen): 
