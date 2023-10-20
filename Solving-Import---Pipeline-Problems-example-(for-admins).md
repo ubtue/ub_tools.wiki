@@ -31,3 +31,16 @@ Depending on the system type, you have to navigate either to the `ixtheo` or `kr
 If you go to the corresponding server (in this case sobek) and use crontab -l, you can see when the scripts are scheduled:
 ![grafik](https://github.com/ubtue/ub_tools/assets/26873381/0e7a7223-68cb-4587-8501-cce56d401e57)
 
+In the screenshot you can see the following line:
+`0 3 * * * cd "$BSZ_DATEN" && "$BIN/fetch_marc_updates.py" "$EMAIL" > "$LOG_DIR/fetch_marc_updates.log" 2>&1`
+
+**So this means that the script started at 3:00 which matches the information from the email. Since the latest file has been finished at 3:54, it simply means that the data is ready now and we have to re-run all processes.**
+
+The following processes are the most important processes in the pipeline and belong together:
+
+- `fetch_marc_updates`: This downloads the new differential data from the FTP server
+- `merge_differential_and_full_marc_updates`: This merges the differential data together with the existing data on our server from the previous run.
+- `create_refterm_file`: This analyses the complete merged data and generates temporary files we need for running the pipeline.
+- `initiate_marc_pipeline`: This starts the major process of augmenting the marc data as well as importing all data into the Solr index (can run multiple hours).
+
+Since the error has occurred in the 1st of the 4 scripts, you have to re-run all of them.
