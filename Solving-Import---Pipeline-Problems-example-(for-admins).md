@@ -38,9 +38,19 @@ In the screenshot you can see the following line:
 
 The following processes are the most important processes in the pipeline and belong together:
 
-- `fetch_marc_updates`: This downloads the new differential data from the FTP server
-- `merge_differential_and_full_marc_updates`: This merges the differential data together with the existing data on our server from the previous run.
-- `create_refterm_file`: This analyses the complete merged data and generates temporary files we need for running the pipeline.
-- `initiate_marc_pipeline`: This starts the major process of augmenting the marc data as well as importing all data into the Solr index (can run multiple hours).
+- `fetch_marc_updates.py`: This downloads the new differential data from the FTP server
+- `merge_differential_and_full_marc_updates.sh`: This merges the differential data together with the existing data on our server from the previous run.
+- `create_refterm_file.py`: This analyses the complete merged data and generates temporary files we need for running the pipeline.
+- `initiate_marc_pipeline.py`: This starts the major process of augmenting the marc data as well as importing all data into the Solr index (can run multiple hours).
 
 Since the error has occurred in the 1st of the 4 scripts, you have to re-run all of them.
+
+Do do that, you have to execute the commands from the crontab one by one. Remember that you have to replace the variables with the actual values you can see in the crontab header. Since you also might not want to overwrite existing log files, it is recommended to add suffixes like e.g. ".log.extra". In addition, since you cannot see what's going on while running the program, it is also strongly recommended to open a separate shell window and tail the corresponding log file. Sometimes this is not the same that you wrote in the call, since e.g. initiate_marc_pipeline.py will call another script that writes its own log.
+
+`ls -lrt /usr/local/var/log/tuefind`
+
+and then e.g.
+
+`tail -f /usr/local/var/log/tuefind/krimdok_marc_pipeline.log`
+
+Of course, this was just a brief summary. Many unexpected things can happen during administration. If you run into other error messages, you might even have to take your time & analyze the code of the scripts, try to understand what's going on, and find a proper solution. There can be hundreds of different cases which cannot be fully described in this wiki, so you should also take your time to build up experience across many of our workflows over a longer period of time!
