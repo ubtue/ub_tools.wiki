@@ -45,7 +45,13 @@ The following processes are the most important processes in the pipeline and bel
 
 Since the error has occurred in the 1st of the 4 scripts, you have to re-run all of them.
 
-Do do that, you have to execute the commands from the crontab one by one. Remember that you have to replace the variables with the actual values you can see in the crontab header. Since you also might not want to overwrite existing log files, it is recommended to add suffixes like e.g. ".log.extra". In addition, since you cannot see what's going on while running the program, it is also strongly recommended to open a separate shell window and tail the corresponding log file. Sometimes this is not the same that you wrote in the call, since e.g. initiate_marc_pipeline.py will call another script that writes its own log.
+Do do that, you have to execute the commands from the crontab one by one. Remember that you have to replace the variables with the actual values you can see in the crontab header. Since you also might not want to overwrite existing log files, it is recommended to add suffixes like e.g. ".log.extra". 
+
+A short example regarding the 1st script would be:
+
+`cd /usr/local/ub_tools/bsz_daten && /usr/local/bin/fetch_marc_updates.py krimdok-team@ub.uni-tuebingen.de > /usr/local/var/log/tuefind/fetch_marc_updates.log.extra 2>&1`
+
+In addition, since you cannot see what's going on while running the program, it is also strongly recommended to open a separate shell window and tail the corresponding log file. Sometimes this is not the same that you wrote in the call, since e.g. initiate_marc_pipeline.py will call another script that writes its own log.
 
 `ls -lrt /usr/local/var/log/tuefind`
 
