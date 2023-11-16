@@ -81,7 +81,7 @@ Dies umfasst z.B.:
   * Spamfilter: Damit Mails aus den Feedback-Formularen auf den Liveservern auf Spam geprüft werden werden, müssen diese an einen anderen Mailserver mit erweiterter Spamfilter-Konfiguration gesendet werden. Dafür sind folgende Einstellungen notwendig:
     * main.cf: Folgende Zeile hinzufügen: `header_checks = pcre:/etc/postfix/header_dependent_relay`
     * header_dependent_relay: Anlegen und folgende Zeile einfügen: `/^X-TueFind-Spamfilter:.*enabled.*/         FILTER smtp:[a1541.mx.srv.dfn.de]`
-* innodb_file_per_table=ON (für MariaDB)
+* innodb_file_per_table=ON (ist in MySQL 8 bereits per Default aktiv)
 * Elasticsearch Konfiguration (bei Bedarf)
   * Lokale Maschine verwenden oder nicht? Falls ja
     * installieren
