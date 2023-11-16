@@ -78,7 +78,7 @@ Dies umfasst z.B.:
   * Die Pipeline-Programme verwenden i.d.R. unser cpp/send_email-Programm zum Versenden von Mails, das direkt über SMTP mit dem Uni Mailserver kommuniziert
   * Für PHP-seitigen Mailversand als auch für systemseitige Fehler beim Starten von cronjobs (mails an root@<server>) muss trotzdem ein Postfix-Server eingerichtet werden. Hierzu sollten auch [Anpassungen an den E-Mail-Einstellungen](https://github.com/ubtue/ub_tools/wiki/Fehlerbenachrichtigung-einrichten) vorgenommen werden.
   * Außerdem sollte ein Eintrag in `/etc/aliases` erfolgen, so dass Mails an root stattdessen an z.B. ixtheo-team... oder krimdok-team@... geschickt werden. Das ist notwendig damit wir in bestimmten Fehlerfällen eine Mail-Benachrichtigung erhalten (z.B. fehlerhafter crontab-Eintrag).
-  * Spamfilter: Damit Mails aus den Feedback-Formularen auf den Liveservern richtig angewendet werden, sind weitere Anpassungen notwendig. Die Mails werden dann an einen anderen Mailserver gesendet, der eine andere Spamfilter-Konfiguration hat.
+  * Spamfilter: Damit Mails aus den Feedback-Formularen auf den Liveservern auf Spam geprüft werden werden, müssen diese an einen anderen Mailserver mit erweiterter Spamfilter-Konfiguration gesendet werden. Dafür sind folgende Einstellungen notwendig:
     * main.cf: Folgende Zeile hinzufügen: `header_checks = pcre:/etc/postfix/header_dependent_relay`
     * header_dependent_relay: Anlegen und folgende Zeile einfügen: `/^X-TueFind-Spamfilter:.*enabled.*/         FILTER smtp:[a1541.mx.srv.dfn.de]`
 * innodb_file_per_table=ON (für MariaDB)
