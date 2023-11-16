@@ -59,7 +59,17 @@ Dies umfasst z.B.:
   * max_input_vars 100000 (ebenfalls für URL shortener + exporte)
   * memory_limit 256M
   * upload_max_filesize + post_max_size=100M (Zweitveröffentlichungsservice)
-  * PHP >= 8.0: opcache.jit_buffer_size=100M (sonst gilt default 0 und der JIT ist inaktiv. JIT testen wir aber noch, ggf. reicht das noch nicht aus.)
+  * PHP >= 8.0: JIT
+    * Aufgrund seltsamer Bugs muss dies sowohl in der php.ini als auch in der opcache.ini korrekt eingestellt werden, damit es korrekt funktioniert. Siehe auch dieser Artikel: [Enable-PHP8-2-Jit-on-Ubuntu](https://xydida.com/2023/4/15/PHP/Enable-PHP8-2-Jit-on-Ubuntu/)
+    * php.ini (Sektion [opcache]): 
+      * `opcache.enable=1`
+      * `opcache.jit=1255`
+      * `opcache.jit_buffer_size=100M`
+    * opcache.ini
+      * Falls `opcache.jit=off` hier auftaucht => Zeile entfernen
+      * `opcache.jit=1255`
+      * `opcache.jit_buffer_size=100M`
+    * Danach in `phpinfo()` prüfen ob der JIT auch tatsächlich aktiv ist (Abschnitt "Zend OPcache" Eintrag "JIT" muss auf "On" stehen)
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
   * Root-Passwort setzen (nur auf Testserver, auf Liveserver sollte man die Standardeinstellung auth_socket belassen): 
     <code>alter user 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '\<passwd\>‘; flush privileges;</code>
