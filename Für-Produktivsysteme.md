@@ -38,4 +38,7 @@ Für Produktivsysteme muss sichergestellt werden, dass die Anforderungen der akt
 `/etc/apache2/conf-available/privacy.conf` anlegen und in `conf-enabled` verlinken
 Inhalt: `Header set Referrer-Policy: "same-origin"`
 
+Ggf. muss davor mod_headers aktiviert werden, damit die o.g. Konfiguration überhaupt in Apache ausführbar ist:
+`a2enmod headers`
+
 Prüfen mittels: https://webbkoll.dataskydd.net
