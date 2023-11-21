@@ -10,6 +10,8 @@ Zusätzlich sollte pro VirtualHost ein AliasMatch für die zutreffende robots.tx
 
 Die Option X-Frame-Options sollte auf DENY gesetzt werden (oder zumindest sameorigin, siehe security.conf unter Ubuntu).
 
+Falls WebDAV betrieben werden soll, muss `/var/lib/dav` für Benutzer vufind und 700 Zugriffsrechten angelegt werden. Weiterhin muss `auth_digest` aktiviert werden (`a2enmod auth_digest`).
+
 ### Firewall
 
 Falls eine Firewall eingesetzt wird, sollte die BSZ FTP Verbindung geprüft werden. Zusätzlich zum Anlegen einer entsprechenden Firewall-Regel für Port 21 ist die Verwendung des ip_conntrack_ftp Kernel-Modul notwendig (für die Zweitverbindung). Um das passende Kernel-Modul permanent zu aktvieren, muss ein Eintrag in `/etc/modules.conf` für `nf_conntrack_ftp` hinzugefügt werden.
