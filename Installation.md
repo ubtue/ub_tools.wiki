@@ -80,6 +80,7 @@ Dies umfasst z.B.:
   * Außerdem sollte ein Eintrag in `/etc/aliases` erfolgen, so dass Mails an root stattdessen an z.B. ixtheo-team... oder krimdok-team@... geschickt werden. Das ist notwendig damit wir in bestimmten Fehlerfällen eine Mail-Benachrichtigung erhalten (z.B. fehlerhafter crontab-Eintrag).
   * Spamfilter: Damit Mails aus den Feedback-Formularen auf den Liveservern auf Spam geprüft werden werden, müssen diese an einen anderen Mailserver mit erweiterter Spamfilter-Konfiguration gesendet werden. Dafür sind folgende Einstellungen notwendig:
     * main.cf: Folgende Zeile hinzufügen: `header_checks = pcre:/etc/postfix/header_dependent_relay`
+      * Hinweis: Dafür muss eine Extension installiert werden: `apt install postfix-pcre`
     * header_dependent_relay: Anlegen und folgende Zeile einfügen: `/^X-TueFind-Spamfilter:.*enabled.*/         FILTER smtp:[a1541.mx.srv.dfn.de]`
 * innodb_file_per_table=ON (ist in MySQL 8 bereits per Default aktiv)
 * Elasticsearch Konfiguration (bei Bedarf)
