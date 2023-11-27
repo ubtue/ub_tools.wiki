@@ -46,6 +46,18 @@ Löschen einer SLM-Policy
 curl -g -s -XDELETE -H "Content-Type: application/json" 'http://localhost:9200/_slm/policy/fulltext-snapshots'
 ```
 
+### Fixing nach dem Umkopieren
+Beim Umkopieren des Index bei Migrationen kann ein inkonsistenter Zustand entstehen, wenn das Bakcupverzeichnis nicht mitübertragen wird.
+Ein konsistenter Zustand kann dann durch durch Löschen und Wiederanlegen von Policy und Repository erfolgen:
+
+```
+curl -g -s -XDELETE -H "Content-Type: application/json" 'http://localhost:9200/_slm/policy/fulltext-snapshots'
+curl -X DELETE "localhost:9200/_snapshot/es_backup?pretty"
+curl -g -XPUT  -H  "Content-Type: application/json" 'http://localhost:9200/_snapshot/es_backup' -d '{  "type": "fs",  "settings": 
+    "location": "/usr/local/es_backup" } }'
+curl -g -s -XPUT -H "Content-Type: application/json" http://localhost:9200/_slm/policy/fulltext-snapshots -d '{ "schedule": "0 0 19 * * ?", "name": "<fulltext-snap-{now/d{yyMMdd}}>", "repository": "es_backup", "config" : { "indices" : [ "full_text_cache", "full_text_cache_html", "full_text_cache_urls" ] }, "retention": {  "expire_after": "10d", "min_count": 7, "max_count": 10 } }'
+```
+
 
 
 
