@@ -20,6 +20,7 @@ Siehe [BSZ Wiki](https://wiki.bsz-bw.de/doku.php?id=v-team:daten:datendienste:ma
 Tag    |Beschreibung|Inhalt
 -------|-------------|-----
 490$x  | ISSN | ISSN
+AKB    | Albert-Krebs-Bibliothek | Informationen zur Verfügbarkeit, insb. für Artikel (übernommen vom übergeordneten Werk)
 BEA    | Beacon Link | Link auf externe Resource aus einem Beacon File
 BIB    | Bible Studies | A "1" in subfield $a
 BIR    | Bible Ranges | Kommaseparierte Bibelstellenbereiche im Format `XXXXXXXX_XXXXXXXX` in $a
