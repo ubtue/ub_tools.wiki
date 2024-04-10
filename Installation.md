@@ -73,7 +73,7 @@ Dies umfasst z.B.:
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
   * Root-Passwort setzen (nur auf Testserver, auf Liveserver sollte man die Standardeinstellung auth_socket belassen): 
     <code>alter user 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '\<passwd\>‘; flush privileges;</code>
-  * `/etc/mysql/mysql.conf.d/mysqld.conf`: `innodb_buffer_pool_size=256M`
+  * `/etc/mysql/mysql.conf.d/mysqld.conf`: `innodb_buffer_pool_size=512M`
 * VuFind-Maschinenkonfiguration (local_overrides)
 * Postfix / Mailserver-Konfiguration
   * Die Pipeline-Programme verwenden i.d.R. unser cpp/send_email-Programm zum Versenden von Mails, das direkt über SMTP mit dem Uni Mailserver kommuniziert
