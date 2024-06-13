@@ -90,7 +90,18 @@ Dies umfasst z.B.:
     * `systemctl enable elasticsearch` nicht vergessen!
     * Backup einrichten, Infos dazu siehe cpp/elasticsearch/backup
 * unattended-upgrades
-  * Standardmäßig aktiviert => kann dazu führen dass Systemdienste (z.B. MySQL Server) im laufenden Betrieb neu gestartet werden, wenn es  Updates gibt. Prüfen ob dies gewünscht ist (je nach Server). Ggf. auf reine Sicherheitsupdates beschränken + Mailing einrichten.
+  * Standardmäßig aktiviert => kann dazu führen dass Systemdienste (z.B. MySQL Server) im laufenden Betrieb neu gestartet werden, wenn es  Updates gibt. Prüfen ob dies gewünscht ist (je nach Server). Ggf. auf reine Sicherheitsupdates beschränken + Mailing einrichten. Außerdem Ausführungszeit verschieben, damit es nicht läuft während die Pipelines laufen:
+```
+systemctl edit apt-daily-upgrade.timer
+
+[Timer]
+OnCalendar=*-*-* 18:20
+RandomizedDelaySec=10m
+Persistent=true
+
+systemctl restart apt-daily-upgrade.timer
+```
+
 * Swapfile Größe prüfen
   * z.B. unter Ubuntu Standard ca. 2GB (falls es keine Partition gibt), sollte auf 8GB erhöht werden.
 * ModSecurity installieren (wird derzeit noch geprüft ob es auf den Produktivservern sinnvoll ist)
