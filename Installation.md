@@ -72,7 +72,7 @@ Dies umfasst z.B.:
     * Danach apache (bzw php-fpm / falls zutreffend) neu starten + in `phpinfo()` prüfen ob der JIT auch tatsächlich aktiv ist (Abschnitt "Zend OPcache" Eintrag "JIT" muss auf "On" stehen)
     * FPM-spezifisch
       * siehe https://tideways.com/profiler/blog/an-introduction-to-php-fpm-tuning
-      * `pm.max_children=20`
+      * Insb. Anpassungen für `pm.max_children`, `pm.start_servers`, `pm.min_spare_servers`, `pm.max_spare_servers` abhängig von den Systemressourcen (ub16 braucht höhere Einstellungen als ub15)
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
   * Root-Passwort setzen (nur auf Testserver, auf Liveserver sollte man die Standardeinstellung auth_socket belassen): 
     <code>alter user 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '\<passwd\>‘; flush privileges;</code>
