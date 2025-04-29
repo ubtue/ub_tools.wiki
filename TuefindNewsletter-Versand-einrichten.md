@@ -4,7 +4,7 @@ Für den Versand von Newslettern an User, die das in ihrem Konto abonniert haben
 Für die Aktierung des Users und des Script erfolgt folgendender Eintrag in  `/etc/aliases`:
 
 ```
-tuefind_mailing_list_forwarder: "| /usr/local/ub_tools/cpp/tuefind_mailing_list_forwarder.sh
+tuefind_mailing_list_forwarder: "| /usr/local/ub_tools/cpp/tuefind_mailing_list_forwarder.sh"
 ```
 Anschließend wird die Konfiguration durch
 ```
@@ -16,7 +16,10 @@ als root aktiv geschaltet.
 Fetchmail wird als Dienst betrieben: Nach der Installation durch `apt install fetchmail` kann folgende Datei als Muster für `/etc/fetchmailrc` dienen.
 
 ```
-poll exchange.uni-tuebingen.de proto IMAP
+set daemon        300
+set syslog
+set postmaster    root
+poll mailserv.uni-tuebingen.de proto pop3
     user USER with password PASSWORD is tuefind_mailing_list_forwarder here
     ssl
     keep
