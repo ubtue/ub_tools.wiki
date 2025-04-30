@@ -22,10 +22,11 @@ set postmaster    root
 poll mailserv.uni-tuebingen.de proto pop3
     user USER with password PASSWORD is tuefind_mailing_list_forwarder here
     ssl
-    keep
     fetchlimit 1
     smtpaddress localhost
     smtphost localhost
 ```
 Anschließend wird in `/etc/default/fetchmail` `START_DAEMON=yes` eingetragen und der Dienst mit `systemctl enable fetchmail` und `systemctl start fetchmail` aktiviert.
+
+_Anmerkung:_ Der normalerweise übliche Parameter `keep` in `/etc/fetchmailrc` sollte nicht verwendet werden, um zu verhindern, dass es bei einer erneuten Installation von fetchmail auf einem anderen System zu einem erneuten Versand der Newsletter kommt._. Stattdessen, sollten über Filterregeln im Webmailer Kopien in einem anderen Ordner als Inbox aufbewahrt werden.
 
