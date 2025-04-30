@@ -28,5 +28,12 @@ poll mailserv.uni-tuebingen.de proto pop3
 ```
 Anschließend wird in `/etc/default/fetchmail` `START_DAEMON=yes` eingetragen und der Dienst mit `systemctl enable fetchmail` und `systemctl start fetchmail` aktiviert.
 
-_Anmerkung:_ Der normalerweise übliche Parameter `keep` in `/etc/fetchmailrc` sollte nicht verwendet werden, um zu verhindern, dass es bei einer erneuten Installation von fetchmail auf einem anderen System zu einem erneuten Versand der Newsletter kommt._. Stattdessen, sollten über Filterregeln im Webmailer Kopien in einem anderen Ordner als Inbox aufbewahrt werden.
+_Anmerkung:_ Der normalerweise übliche Parameter `keep` in `/etc/fetchmailrc` sollte nicht verwendet werden, um zu verhindern, dass es bei einer erneuten Installation von fetchmail auf einem anderen System zu einem erneuten Versand der Newsletter kommt. Stattdessen, sollten über Filterregeln im Webmailer Kopien in einem anderen Ordner als Inbox aufbewahrt werden. 
+
+### Webmailersetup
+Im Webmailer des Newsletter-Accounts sollten folgende Filterregeln hinzugefügt werden:
+ - Ein Ablehnen aller Mails, die nicht von vordefinierten Absenderadressen kommen
+ - Das Kopieren von zulässigen eingehenden Mails in einen weiteren Ordner neben Inbox, um trotz des Entfernens aus Inbox beim Abrufen durch `fetchmail` ein "Archiv" zu haben.
+
+
 
