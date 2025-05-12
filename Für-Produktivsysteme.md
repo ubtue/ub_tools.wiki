@@ -15,6 +15,10 @@ Falls WebDAV betrieben werden soll, muss `/var/lib/dav` für Benutzer vufind und
 Falls `modsecurity` aktiv ist, muss zur Vermeidung von "false positives" in `/etc/apache2/mods-enabled/security2.conf` die Regel
 `SecRuleRemoveById 980130 932115 949110` hinzugefügt werden.
 
+### Solr
+
+Es sollte sichergestellt sein, dass in `/usr/local/vufind/solr/vendor/server/resources/log4j2.xml` `<SizeBasedTriggeringPolicy>` und `<DefaultRolloverStrategy>`  so gesetzt werden, dass das Logging einen ausreichend langen Zeitraum abdeckt.
+
 ### Firewall
 
 Falls eine Firewall eingesetzt wird, sollte die BSZ FTP Verbindung geprüft werden. Zusätzlich zum Anlegen einer entsprechenden Firewall-Regel für Port 21 ist die Verwendung des ip_conntrack_ftp Kernel-Modul notwendig (für die Zweitverbindung). Um das passende Kernel-Modul permanent zu aktvieren, muss ein Eintrag in `/etc/modules.conf` für `nf_conntrack_ftp` hinzugefügt werden.
