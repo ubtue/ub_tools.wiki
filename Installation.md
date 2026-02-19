@@ -64,13 +64,13 @@ Dies umfasst z.B.:
     * PHP => 8.5: (Opcache im Kern integriert)
       * php.ini: Sektion `[opcache]`
       * `opcache.jit=tracing` (alternativ 1255)
-      * `opcache.jit_buffer_size=128M`
+      * `opcache.jit_buffer_size=128M` (default 64M)
     * PHP >= 8.0 <= 8.4: (separates Opcache Modul)
       * Aufgrund seltsamer Bugs muss dies sowohl in der php.ini als auch in der opcache.ini konfiguriert werden, damit es korrekt funktioniert. Siehe auch dieser Artikel: [Enable-PHP8-2-Jit-on-Ubuntu](https://xydida.com/2023/4/15/PHP/Enable-PHP8-2-Jit-on-Ubuntu/)
       * php.ini (Sektion [opcache]): 
         * `opcache.enable=1`
         * `opcache.jit=1255`
-        * `opcache.jit_buffer_size=100M` (default 64M)
+        * `opcache.jit_buffer_size=100M` (default -1, muss explizit gesetzt werden sonst ist JIT nicht aktiv!)
       * opcache.ini
         * Falls `opcache.jit=off` hier auftaucht => Zeile entfernen
         * `opcache.jit=1255`
