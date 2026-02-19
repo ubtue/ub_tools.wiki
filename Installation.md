@@ -60,6 +60,7 @@ Dies umfasst z.B.:
   * `memory_limit 256M`
   * `upload_max_filesize=100M` und `post_max_size=100M` (Self-Archiving Service)
   * Opcache + JIT
+    * Nach der Konfiguration per phpinfo() prüfen ob es tatsächlich aktiv ist! (`Zend OPcache -> `Jit` == 'On')
     * PHP => 8.5: (Opcache im Kern integriert)
       * php.ini: Sektion `[opcache]`
       * `opcache.jit=tracing` (alternativ 1255)
@@ -69,11 +70,11 @@ Dies umfasst z.B.:
       * php.ini (Sektion [opcache]): 
         * `opcache.enable=1`
         * `opcache.jit=1255`
-        * `opcache.jit_buffer_size=100M`
+        * `opcache.jit_buffer_size=100M` (default 64M)
       * opcache.ini
         * Falls `opcache.jit=off` hier auftaucht => Zeile entfernen
         * `opcache.jit=1255`
-        * `opcache.jit_buffer_size=100M`
+        * `opcache.jit_buffer_size=100M` (default -1, muss explizit gesetzt werden sonst ist JIT nicht aktiv!)
     * Danach apache (bzw php-fpm / falls zutreffend) neu starten + in `phpinfo()` prüfen ob der JIT auch tatsächlich aktiv ist (Abschnitt "Zend OPcache" Eintrag "JIT" muss auf "On" stehen)
     * FPM-spezifisch
       * siehe https://tideways.com/profiler/blog/an-introduction-to-php-fpm-tuning
