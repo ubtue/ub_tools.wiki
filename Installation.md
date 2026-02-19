@@ -53,22 +53,27 @@ Beispiele zu den meisten manuellen Schritten die nicht vom Installer durchgefüh
 Dies umfasst z.B.:
 * Apache-Konfiguration
   * Allgemein (VirtualHosts, Deflate, etc.)
-  * LimitRequestLine 65536 (längerer URLs erlauben, z.B. für URL Shortener)
+  * `LimitRequestLine 65536` (längerer URLs erlauben, z.B. für URL Shortener)
   * Passwortschutz für cgi-bin (z.B. .htaccess bzw. .htpasswd)
 * PHP-Konfiguration
-  * max_input_vars 100000 (ebenfalls für URL shortener + exporte)
-  * memory_limit 256M
-  * upload_max_filesize + post_max_size=100M (Zweitveröffentlichungsservice)
-  * PHP >= 8.0: JIT / Opcache
-    * Aufgrund seltsamer Bugs muss dies sowohl in der php.ini als auch in der opcache.ini korrekt eingestellt werden, damit es korrekt funktioniert. Siehe auch dieser Artikel: [Enable-PHP8-2-Jit-on-Ubuntu](https://xydida.com/2023/4/15/PHP/Enable-PHP8-2-Jit-on-Ubuntu/)
-    * php.ini (Sektion [opcache]): 
-      * `opcache.enable=1`
-      * `opcache.jit=1255`
-      * `opcache.jit_buffer_size=100M`
-    * opcache.ini
-      * Falls `opcache.jit=off` hier auftaucht => Zeile entfernen
-      * `opcache.jit=1255`
-      * `opcache.jit_buffer_size=100M`
+  * `max_input_vars 100000` (ebenfalls für URL shortener + exporte)
+  * `memory_limit 256M`
+  * `upload_max_filesize=100M` und `post_max_size=100M` (Self-Archiving Service)
+  * Opcache + JIT
+    * PHP => 8.5: (Opcache im Kern integriert)
+      * php.ini: Sektion `[opcache]`
+      * `opcache.jit=tracing` (alternativ 1255)
+      * `opcache.jit_buffer_size=128M`
+    * PHP >= 8.0 <= 8.4: (separates Opcache Modul)
+      * Aufgrund seltsamer Bugs muss dies sowohl in der php.ini als auch in der opcache.ini konfiguriert werden, damit es korrekt funktioniert. Siehe auch dieser Artikel: [Enable-PHP8-2-Jit-on-Ubuntu](https://xydida.com/2023/4/15/PHP/Enable-PHP8-2-Jit-on-Ubuntu/)
+      * php.ini (Sektion [opcache]): 
+        * `opcache.enable=1`
+        * `opcache.jit=1255`
+        * `opcache.jit_buffer_size=100M`
+      * opcache.ini
+        * Falls `opcache.jit=off` hier auftaucht => Zeile entfernen
+        * `opcache.jit=1255`
+        * `opcache.jit_buffer_size=100M`
     * Danach apache (bzw php-fpm / falls zutreffend) neu starten + in `phpinfo()` prüfen ob der JIT auch tatsächlich aktiv ist (Abschnitt "Zend OPcache" Eintrag "JIT" muss auf "On" stehen)
     * FPM-spezifisch
       * siehe https://tideways.com/profiler/blog/an-introduction-to-php-fpm-tuning
