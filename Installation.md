@@ -79,6 +79,7 @@ Dies umfasst z.B.:
     * FPM-spezifisch
       * siehe https://tideways.com/profiler/blog/an-introduction-to-php-fpm-tuning
       * Insb. Anpassungen für `pm.max_children`, `pm.start_servers`, `pm.min_spare_servers`, `pm.max_spare_servers` abhängig von den Systemressourcen (ub16 braucht höhere Einstellungen als ub15)
+      * Systemd file anpassen, siehe [ubtue/tuefind#3671](https://github.com/ubtue/tuefind/issues/3671)
 * Mysql-Konfiguration (+Anlegen der VuFind-Datenbank)
   * Root-Passwort setzen (nur auf Testserver, auf Liveserver sollte man die Standardeinstellung auth_socket belassen): 
     <code>alter user 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '\<passwd\>‘; flush privileges;</code>
